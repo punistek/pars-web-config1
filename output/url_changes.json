@@ -1,1698 +1,2961 @@
 {
-  "updated_at_utc": "2026-12-04T20:44:04+00:00",
+  "updated_at_utc": "2026-12-05T07:36:57+00:00",
   "source": "https://www2.vavoo.to/live2/index?output=m3u8",
-  "unchanged": 10071,
-  "changed": 1,
-  "new": 411,
-  "removed": 336,
-  "changes": [
-    {
-      "name": "TNT COMEDY HD+ (1)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/1800539046.m3u8",
-      "new_url": "https://vavoo.to/live2/play3/2363898479.m3u8"
-    }
-  ],
+  "unchanged": 9893,
+  "changed": 0,
+  "new": 308,
+  "removed": 590,
+  "changes": [],
   "removed_entries": [
     {
-      "name": "24 KITCHEN (7)",
+      "name": "ALAM (360P) [NOT 24/7] (1)",
       "group": "Albania",
-      "old_url": "https://vavoo.to/live2/play3/1845492017.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/2249421712.m3u8"
     },
     {
-      "name": "EKHBARIYA (FHD) (1)",
+      "name": "ALBDREAMS TV (6)",
       "group": "Albania",
-      "old_url": "https://vavoo.to/live2/play3/3272334314.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/11015353.m3u8"
     },
     {
-      "name": "EURO AL (7)",
+      "name": "ALB ISLAM (1)",
       "group": "Albania",
-      "old_url": "https://vavoo.to/live2/play3/254610265.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/1779579735.m3u8"
     },
     {
-      "name": "FALCON CINEMA ADVENTURE (6)",
+      "name": "ATV (7)",
       "group": "Albania",
-      "old_url": "https://vavoo.to/live2/play3/714283801.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/4162907038.m3u8"
     },
     {
-      "name": "FLUTRA (6)",
+      "name": "DARK STUPCAT EGJELI (6)",
       "group": "Albania",
-      "old_url": "https://vavoo.to/live2/play3/2991919499.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/2879292858.m3u8"
     },
     {
-      "name": "KLAN KOSOVA (1)",
+      "name": "HAYAT TV (720P) (1)",
       "group": "Albania",
-      "old_url": "https://vavoo.to/live2/play3/3040065660.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/1022337640.m3u8"
     },
     {
-      "name": "KUJTESA SPORT 2 [LIVE DURING EVENTS ONLY] (7)",
+      "name": "HAYAT TV (720P) (BACKUP) (1)",
       "group": "Albania",
-      "old_url": "https://vavoo.to/live2/play3/440689150.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/4205048814.m3u8"
     },
     {
-      "name": "RTK 4 (6)",
+      "name": "HBO 3 (6)",
       "group": "Albania",
-      "old_url": "https://vavoo.to/live2/play3/3705811720.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/431438664.m3u8"
     },
     {
-      "name": "RTV ARBERIA 4 (7)",
+      "name": "JAZEERA DOCUMENTARY (270P) [GEO-BLOCKED] (1)",
       "group": "Albania",
-      "old_url": "https://vavoo.to/live2/play3/3280492680.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/3957914671.m3u8"
     },
     {
-      "name": "WEBSTAR CHUCHU (7)",
+      "name": "KS PREMIERE 3 (6)",
       "group": "Albania",
-      "old_url": "https://vavoo.to/live2/play3/847809641.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/4207982193.m3u8"
     },
     {
-      "name": "2M MONDE (360P) (1)",
+      "name": "ON TV (6)",
+      "group": "Albania",
+      "old_url": "https://vavoo.to/live2/play3/2531706920.m3u8"
+    },
+    {
+      "name": "OPOJA TV (1)",
+      "group": "Albania",
+      "old_url": "https://vavoo.to/live2/play3/2685175241.m3u8"
+    },
+    {
+      "name": "ORA NEWS (7)",
+      "group": "Albania",
+      "old_url": "https://vavoo.to/live2/play3/4001707878.m3u8"
+    },
+    {
+      "name": "RROKUM TV (1)",
+      "group": "Albania",
+      "old_url": "https://vavoo.to/live2/play3/1335753847.m3u8"
+    },
+    {
+      "name": "RROKUM TV HD (1)",
+      "group": "Albania",
+      "old_url": "https://vavoo.to/live2/play3/1849114921.m3u8"
+    },
+    {
+      "name": "RTSH KUKESI (6)",
+      "group": "Albania",
+      "old_url": "https://vavoo.to/live2/play3/1276376252.m3u8"
+    },
+    {
+      "name": "RTV SHARRI (1)",
+      "group": "Albania",
+      "old_url": "https://vavoo.to/live2/play3/2144127034.m3u8"
+    },
+    {
+      "name": "SUPER SPORT 1 (7)",
+      "group": "Albania",
+      "old_url": "https://vavoo.to/live2/play3/785975158.m3u8"
+    },
+    {
+      "name": "TRING KIDS (7)",
+      "group": "Albania",
+      "old_url": "https://vavoo.to/live2/play3/3865243659.m3u8"
+    },
+    {
+      "name": "المعيقلي القران كاملا (1)",
       "group": "Arabia",
-      "old_url": "https://vavoo.to/live2/play3/1898402275.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/3528534328.m3u8"
     },
     {
-      "name": "ALBAEENAH IRAQ (1)",
+      "name": "ABU DHABI SPORT ASIA 1 (1)",
       "group": "Arabia",
-      "old_url": "https://vavoo.to/live2/play3/2484780131.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/3742208214.m3u8"
     },
     {
-      "name": "ALGERIE 3 (1)",
+      "name": "AFC NO LOGO (1)",
       "group": "Arabia",
-      "old_url": "https://vavoo.to/live2/play3/1748607805.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/2255542168.m3u8"
     },
     {
-      "name": "ALGERIE 4 (1)",
+      "name": "AL-ANBAR (1)",
       "group": "Arabia",
-      "old_url": "https://vavoo.to/live2/play3/3659104045.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/2232445384.m3u8"
     },
     {
-      "name": "ALGERIE 5 QURAN (1)",
+      "name": "ALERTH ALNABAWI CHANNEL (576P) (1)",
       "group": "Arabia",
-      "old_url": "https://vavoo.to/live2/play3/3396988961.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/2933686104.m3u8"
     },
     {
-      "name": "AL KASS SPORTS 1 (1)",
+      "name": "ALFA MUSALSALAT 2 HD (1)",
       "group": "Arabia",
-      "old_url": "https://vavoo.to/live2/play3/2153971898.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/982223163.m3u8"
     },
     {
-      "name": "AL KASS SPORTS 2 (1)",
+      "name": "ALFA MUSALSALAT HD (1)",
       "group": "Arabia",
-      "old_url": "https://vavoo.to/live2/play3/3351476842.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/2397827261.m3u8"
     },
     {
-      "name": "AL-NAHAR ONE (1)",
+      "name": "ALFORAT TV (FHD) (1)",
       "group": "Arabia",
-      "old_url": "https://vavoo.to/live2/play3/1338306287.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/501483461.m3u8"
     },
     {
-      "name": "AL SHARQIYA (1)",
+      "name": "(ALGERIA) CNA TV (1)",
       "group": "Arabia",
-      "old_url": "https://vavoo.to/live2/play3/2650879358.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/907894234.m3u8"
     },
     {
-      "name": "ARRYADIA (1)",
+      "name": "ALHURRA IRAQ (720P) (1)",
       "group": "Arabia",
-      "old_url": "https://vavoo.to/live2/play3/405401808.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/2524747407.m3u8"
     },
     {
-      "name": "ARRYADIA HD LIVE (1)",
+      "name": "AL JANOUBIA TNT (1)",
       "group": "Arabia",
-      "old_url": "https://vavoo.to/live2/play3/1820559821.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/2882391785.m3u8"
     },
     {
-      "name": "BEIN AFC3 HD (1)",
+      "name": "ALKOFIYA.PALESTINE (1)",
       "group": "Arabia",
-      "old_url": "https://vavoo.to/live2/play3/1881267840.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/701093558.m3u8"
     },
     {
-      "name": "BEIN PREMUIM2 HD (1)",
+      "name": "ALMASSAR AL OULA (1)",
       "group": "Arabia",
-      "old_url": "https://vavoo.to/live2/play3/3873504397.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/1475861853.m3u8"
     },
     {
-      "name": "BEINSPORT AR 2 PREMIUM (1)",
+      "name": "ALMOURABITOUNE (1)",
       "group": "Arabia",
-      "old_url": "https://vavoo.to/live2/play3/3208808207.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/2520837067.m3u8"
     },
     {
-      "name": "BEINSPORT AR 3 (1)",
+      "name": "AL NAHAR (1)",
       "group": "Arabia",
-      "old_url": "https://vavoo.to/live2/play3/1153237835.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/3523698763.m3u8"
     },
     {
-      "name": "BEIN SPORTS 13 HD (1)",
+      "name": "AL QUDS.PALESTINE (1)",
       "group": "Arabia",
-      "old_url": "https://vavoo.to/live2/play3/209496647.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/3391998326.m3u8"
     },
     {
-      "name": "BEIN SPORTS 1 HD LOCAL (1)",
+      "name": "ALRESALAH (1)",
       "group": "Arabia",
-      "old_url": "https://vavoo.to/live2/play3/2052437989.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/2872347824.m3u8"
     },
     {
-      "name": "BEIN SPORTS 1 PREMIUM LOW (1)",
+      "name": "AL SAFWA UHD (1)",
       "group": "Arabia",
-      "old_url": "https://vavoo.to/live2/play3/1582724745.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/3456759072.m3u8"
     },
     {
-      "name": "BEIN SPORTS 2 (1)",
+      "name": "AMERICA TV (6)",
       "group": "Arabia",
-      "old_url": "https://vavoo.to/live2/play3/451029796.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/3475642461.m3u8"
     },
     {
-      "name": "BEIN SPORTS 2 HD LOCAL (1)",
+      "name": "B4U PLUS (1)",
       "group": "Arabia",
-      "old_url": "https://vavoo.to/live2/play3/104108606.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/2227202428.m3u8"
     },
     {
-      "name": "BEIN SPORTS 2 PREMIUM 1080 LOCAL (1)",
+      "name": "BEIN MOVIES 2 HD (1)",
       "group": "Arabia",
-      "old_url": "https://vavoo.to/live2/play3/2550120923.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/3059294091.m3u8"
     },
     {
-      "name": "BEIN SPORTS 2 PREMIUM 1MB (1)",
+      "name": "BEIN SPORTS 11 HD (1)",
       "group": "Arabia",
-      "old_url": "https://vavoo.to/live2/play3/1706763551.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/1314499898.m3u8"
     },
     {
-      "name": "BEIN SPORTS 3 FHD (1)",
+      "name": "BEIN SPORTS 1 PREMIUM (BACKUP 2) (1)",
       "group": "Arabia",
-      "old_url": "https://vavoo.to/live2/play3/953732566.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/3914011783.m3u8"
     },
     {
-      "name": "BEIN SPORTS 8 (1)",
+      "name": "BEIN SPORTS 4 (1)",
       "group": "Arabia",
-      "old_url": "https://vavoo.to/live2/play3/1347564421.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/2510478980.m3u8"
     },
     {
-      "name": "BEIN SPORTS AFC 2 FHD (1)",
+      "name": "BEIN SPORTS 5 HD LOCAL (1)",
       "group": "Arabia",
-      "old_url": "https://vavoo.to/live2/play3/1936942728.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/1677277438.m3u8"
     },
     {
-      "name": "BEIN SPORTS AFC 3 HD (1)",
+      "name": "BEIN SPORTS 7 (1)",
       "group": "Arabia",
-      "old_url": "https://vavoo.to/live2/play3/2708600773.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/3523388500.m3u8"
     },
     {
-      "name": "BEIN SPORTS FHD 7 (1)",
+      "name": "BEIN SPORTS 7 HD LOCAL (1)",
       "group": "Arabia",
-      "old_url": "https://vavoo.to/live2/play3/1286141507.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/2190998611.m3u8"
     },
     {
-      "name": "BEIN SPORTS PREMIUM 3 FHD (1)",
+      "name": "BEIN SPORTS HD (1)",
       "group": "Arabia",
-      "old_url": "https://vavoo.to/live2/play3/592662692.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/1056614008.m3u8"
     },
     {
-      "name": "DISCOVERY SC HD (1)",
+      "name": "BEIN SPORTS NBA (1)",
       "group": "Arabia",
-      "old_url": "https://vavoo.to/live2/play3/3210620198.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/2345915610.m3u8"
     },
     {
-      "name": "DISNEY HD (1)",
+      "name": "BEIN SPORTS NBA HD (1)",
       "group": "Arabia",
-      "old_url": "https://vavoo.to/live2/play3/3384534969.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/1940803043.m3u8"
     },
     {
-      "name": "KSA SSC 4 (1)",
+      "name": "BEIN SPORTS PREMIUM 2 FHD (1)",
       "group": "Arabia",
-      "old_url": "https://vavoo.to/live2/play3/3630260843.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/875054311.m3u8"
     },
     {
-      "name": "MYHD-MBC 2 HD (1)",
+      "name": "BOOMERANG (6)",
       "group": "Arabia",
-      "old_url": "https://vavoo.to/live2/play3/1064183629.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/2693339522.m3u8"
     },
     {
-      "name": "SEMSEM (1)",
+      "name": "CANAL 2 DE USHUAIA (1)",
       "group": "Arabia",
-      "old_url": "https://vavoo.to/live2/play3/4021765690.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/173872721.m3u8"
     },
     {
-      "name": "[SPO] ABU DHABI SPORTS 1 HD (1)",
+      "name": "CARTOON NETWORK (1)",
       "group": "Arabia",
-      "old_url": "https://vavoo.to/live2/play3/3729559690.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/3898974313.m3u8"
     },
     {
-      "name": "TRT ARABI (6)",
+      "name": "CARTOON NETWORK ARABIC (6)",
       "group": "Arabia",
-      "old_url": "https://vavoo.to/live2/play3/437022670.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/615230777.m3u8"
     },
     {
-      "name": "CINE+ SELECT 1 (7)",
-      "group": "Balkans",
-      "old_url": "https://vavoo.to/live2/play3/2523260552.m3u8"
+      "name": "DUBAI ZAMAN (1)",
+      "group": "Arabia",
+      "old_url": "https://vavoo.to/live2/play3/1253852198.m3u8"
     },
     {
-      "name": "CINESTAR TV PREMIERE 1 (6)",
-      "group": "Balkans",
-      "old_url": "https://vavoo.to/live2/play3/3576189761.m3u8"
+      "name": "ESPN 2 (6)",
+      "group": "Arabia",
+      "old_url": "https://vavoo.to/live2/play3/1544538923.m3u8"
     },
     {
-      "name": "DISNEY CHANNEL (1)",
-      "group": "Balkans",
-      "old_url": "https://vavoo.to/live2/play3/3093326914.m3u8"
+      "name": "ETEJAH TV (1)",
+      "group": "Arabia",
+      "old_url": "https://vavoo.to/live2/play3/1257970279.m3u8"
     },
     {
-      "name": "ELITA8 LIVE 2 (6)",
-      "group": "Balkans",
-      "old_url": "https://vavoo.to/live2/play3/3498246128.m3u8"
+      "name": "FX (1)",
+      "group": "Arabia",
+      "old_url": "https://vavoo.to/live2/play3/1563109250.m3u8"
     },
     {
-      "name": "HBO 2 (7)",
-      "group": "Balkans",
-      "old_url": "https://vavoo.to/live2/play3/2315061688.m3u8"
-    },
-    {
-      "name": "HBO 2 HD (1)",
-      "group": "Balkans",
-      "old_url": "https://vavoo.to/live2/play3/2249984707.m3u8"
+      "name": "GOLF CHANNEL (6)",
+      "group": "Arabia",
+      "old_url": "https://vavoo.to/live2/play3/1282850324.m3u8"
     },
     {
       "name": "HBO (6)",
-      "group": "Balkans",
-      "old_url": "https://vavoo.to/live2/play3/3988502808.m3u8"
+      "group": "Arabia",
+      "old_url": "https://vavoo.to/live2/play3/2756114088.m3u8"
     },
     {
-      "name": "NICKELODEON HR (7)",
-      "group": "Balkans",
-      "old_url": "https://vavoo.to/live2/play3/1246262761.m3u8"
+      "name": "IRAQIA SPORT (1)",
+      "group": "Arabia",
+      "old_url": "https://vavoo.to/live2/play3/1900168517.m3u8"
     },
     {
-      "name": "PINK BH (7)",
-      "group": "Balkans",
-      "old_url": "https://vavoo.to/live2/play3/1354766451.m3u8"
+      "name": "JEEM TV (1)",
+      "group": "Arabia",
+      "old_url": "https://vavoo.to/live2/play3/2392616813.m3u8"
     },
     {
-      "name": "PINK FILM (7)",
-      "group": "Balkans",
-      "old_url": "https://vavoo.to/live2/play3/1153957703.m3u8"
+      "name": "KSA| KSA SPORTS +1 (1)",
+      "group": "Arabia",
+      "old_url": "https://vavoo.to/live2/play3/671825934.m3u8"
     },
     {
-      "name": "PINK HITS 2 (7)",
-      "group": "Balkans",
-      "old_url": "https://vavoo.to/live2/play3/1635528611.m3u8"
+      "name": "[KSA] KSA SSC 5 (1)",
+      "group": "Arabia",
+      "old_url": "https://vavoo.to/live2/play3/3694181.m3u8"
     },
     {
-      "name": "PINK MOVIES (7)",
-      "group": "Balkans",
-      "old_url": "https://vavoo.to/live2/play3/2309986692.m3u8"
+      "name": "[KSA] KSA SSC 7 (1)",
+      "group": "Arabia",
+      "old_url": "https://vavoo.to/live2/play3/2063076613.m3u8"
     },
     {
-      "name": "PINK PREMIUM (7)",
-      "group": "Balkans",
-      "old_url": "https://vavoo.to/live2/play3/2853021043.m3u8"
+      "name": "KSA SSC 5 (1)",
+      "group": "Arabia",
+      "old_url": "https://vavoo.to/live2/play3/3842067419.m3u8"
     },
     {
-      "name": "PINK SCI-FI & FANTASY (7)",
-      "group": "Balkans",
-      "old_url": "https://vavoo.to/live2/play3/559958860.m3u8"
+      "name": "KSA SSC 6 (1)",
+      "group": "Arabia",
+      "old_url": "https://vavoo.to/live2/play3/2728472843.m3u8"
     },
     {
-      "name": "PINK SERIJE (7)",
-      "group": "Balkans",
-      "old_url": "https://vavoo.to/live2/play3/3210378316.m3u8"
+      "name": "MBC 1 USA (FHD) (1)",
+      "group": "Arabia",
+      "old_url": "https://vavoo.to/live2/play3/3441997029.m3u8"
     },
     {
-      "name": "PINK SOAP (7)",
-      "group": "Balkans",
-      "old_url": "https://vavoo.to/live2/play3/933410271.m3u8"
+      "name": "MBC PLUS DRAMA (FHD) (1)",
+      "group": "Arabia",
+      "old_url": "https://vavoo.to/live2/play3/1610271116.m3u8"
     },
     {
-      "name": "PINK WORLD CINEMA (7)",
-      "group": "Balkans",
-      "old_url": "https://vavoo.to/live2/play3/3844486588.m3u8"
+      "name": "M TUNISIA (1)",
+      "group": "Arabia",
+      "old_url": "https://vavoo.to/live2/play3/762506689.m3u8"
     },
     {
-      "name": "PINK ZABAVA (7)",
-      "group": "Balkans",
-      "old_url": "https://vavoo.to/live2/play3/3496156646.m3u8"
+      "name": "NILE FAMILY (1)",
+      "group": "Arabia",
+      "old_url": "https://vavoo.to/live2/play3/2355088008.m3u8"
     },
     {
-      "name": "ZADRUGA 4 (7)",
-      "group": "Balkans",
-      "old_url": "https://vavoo.to/live2/play3/2399508677.m3u8"
+      "name": "ON TIME SPORTS 3FHD (1)",
+      "group": "Arabia",
+      "old_url": "https://vavoo.to/live2/play3/1849627972.m3u8"
     },
     {
-      "name": "WORLD FIGHT CHANNEL (7)",
+      "name": "ON TIME SPORTS 3HD (1)",
+      "group": "Arabia",
+      "old_url": "https://vavoo.to/live2/play3/2528665419.m3u8"
+    },
+    {
+      "name": "OSN KIDS ZONE ARABIC (1)",
+      "group": "Arabia",
+      "old_url": "https://vavoo.to/live2/play3/2445001371.m3u8"
+    },
+    {
+      "name": "OSN MOVIES MIX HD (1)",
+      "group": "Arabia",
+      "old_url": "https://vavoo.to/live2/play3/3057248871.m3u8"
+    },
+    {
+      "name": "OSN WOMEN (1)",
+      "group": "Arabia",
+      "old_url": "https://vavoo.to/live2/play3/1186763913.m3u8"
+    },
+    {
+      "name": "PALESTINE.NEWS (1)",
+      "group": "Arabia",
+      "old_url": "https://vavoo.to/live2/play3/3353688593.m3u8"
+    },
+    {
+      "name": "PANORAMA FILM (1)",
+      "group": "Arabia",
+      "old_url": "https://vavoo.to/live2/play3/1832985884.m3u8"
+    },
+    {
+      "name": "[SPO] AL KASS SPORTS 3 (1)",
+      "group": "Arabia",
+      "old_url": "https://vavoo.to/live2/play3/1427354463.m3u8"
+    },
+    {
+      "name": "TCM (1)",
+      "group": "Arabia",
+      "old_url": "https://vavoo.to/live2/play3/1072782016.m3u8"
+    },
+    {
+      "name": "TOKTOK CIMA (1)",
+      "group": "Arabia",
+      "old_url": "https://vavoo.to/live2/play3/1320330705.m3u8"
+    },
+    {
+      "name": "TV MANÁ ARGENTINA (1)",
+      "group": "Arabia",
+      "old_url": "https://vavoo.to/live2/play3/1907104154.m3u8"
+    },
+    {
+      "name": "TV MANÁ ARGENTINA (6)",
+      "group": "Arabia",
+      "old_url": "https://vavoo.to/live2/play3/688299588.m3u8"
+    },
+    {
+      "name": "UNIVERSAL COMEDY (6)",
+      "group": "Arabia",
+      "old_url": "https://vavoo.to/live2/play3/935699407.m3u8"
+    },
+    {
+      "name": "WWE (1)",
+      "group": "Arabia",
+      "old_url": "https://vavoo.to/live2/play3/2788051729.m3u8"
+    },
+    {
+      "name": "YEMEN (1)",
+      "group": "Arabia",
+      "old_url": "https://vavoo.to/live2/play3/360609133.m3u8"
+    },
+    {
+      "name": "BHT 1 (7)",
+      "group": "Balkans",
+      "old_url": "https://vavoo.to/live2/play3/2942971146.m3u8"
+    },
+    {
+      "name": "BRAVO MUSIC (7)",
+      "group": "Balkans",
+      "old_url": "https://vavoo.to/live2/play3/1791418334.m3u8"
+    },
+    {
+      "name": "CINE+ SELECT 4 (7)",
+      "group": "Balkans",
+      "old_url": "https://vavoo.to/live2/play3/1585801720.m3u8"
+    },
+    {
+      "name": "CINE+ SELECT 6 (7)",
+      "group": "Balkans",
+      "old_url": "https://vavoo.to/live2/play3/608516760.m3u8"
+    },
+    {
+      "name": "CINESTAR COMEDY (7)",
+      "group": "Balkans",
+      "old_url": "https://vavoo.to/live2/play3/1202980829.m3u8"
+    },
+    {
+      "name": "DISCOVERY WORLD (6)",
+      "group": "Balkans",
+      "old_url": "https://vavoo.to/live2/play3/3759973215.m3u8"
+    },
+    {
+      "name": "FILMBOX (6)",
+      "group": "Balkans",
+      "old_url": "https://vavoo.to/live2/play3/3850560185.m3u8"
+    },
+    {
+      "name": "GRAND TV (7)",
+      "group": "Balkans",
+      "old_url": "https://vavoo.to/live2/play3/1537612094.m3u8"
+    },
+    {
+      "name": "HBO (7)",
+      "group": "Balkans",
+      "old_url": "https://vavoo.to/live2/play3/2424553859.m3u8"
+    },
+    {
+      "name": "IDJ KIDS (7)",
+      "group": "Balkans",
+      "old_url": "https://vavoo.to/live2/play3/2494427928.m3u8"
+    },
+    {
+      "name": "KLASIK TV (7)",
+      "group": "Balkans",
+      "old_url": "https://vavoo.to/live2/play3/2775951753.m3u8"
+    },
+    {
+      "name": "NETIP NETFLIX (6)",
+      "group": "Balkans",
+      "old_url": "https://vavoo.to/live2/play3/78698057.m3u8"
+    },
+    {
+      "name": "PINK CLASSIC (BACKUP) (7)",
+      "group": "Balkans",
+      "old_url": "https://vavoo.to/live2/play3/1913230329.m3u8"
+    },
+    {
+      "name": "PINK FOLK 2 (7)",
+      "group": "Balkans",
+      "old_url": "https://vavoo.to/live2/play3/4156595885.m3u8"
+    },
+    {
+      "name": "PINK HORROR (7)",
+      "group": "Balkans",
+      "old_url": "https://vavoo.to/live2/play3/317628120.m3u8"
+    },
+    {
+      "name": "PINK PLUS (7)",
+      "group": "Balkans",
+      "old_url": "https://vavoo.to/live2/play3/1461883644.m3u8"
+    },
+    {
+      "name": "PINK SHOW (7)",
+      "group": "Balkans",
+      "old_url": "https://vavoo.to/live2/play3/2049914417.m3u8"
+    },
+    {
+      "name": "RTV LUKAVAC (6)",
+      "group": "Balkans",
+      "old_url": "https://vavoo.to/live2/play3/3669524951.m3u8"
+    },
+    {
+      "name": "AXN WHITE (6)",
       "group": "Bulgaria",
-      "old_url": "https://vavoo.to/live2/play3/1799700824.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/299373377.m3u8"
     },
     {
-      "name": "SPORT KLUB 10 (6)",
+      "name": "BTV STORY (6)",
+      "group": "Bulgaria",
+      "old_url": "https://vavoo.to/live2/play3/3679243852.m3u8"
+    },
+    {
+      "name": "DESTINATIONS (7)",
+      "group": "Bulgaria",
+      "old_url": "https://vavoo.to/live2/play3/508166537.m3u8"
+    },
+    {
+      "name": "DISCOVERY SCIENCE (7)",
+      "group": "Bulgaria",
+      "old_url": "https://vavoo.to/live2/play3/609687320.m3u8"
+    },
+    {
+      "name": "FIGHTBOX (6)",
+      "group": "Bulgaria",
+      "old_url": "https://vavoo.to/live2/play3/3033048372.m3u8"
+    },
+    {
+      "name": "DOCUBOX (6)",
       "group": "Croatia",
-      "old_url": "https://vavoo.to/live2/play3/3517959567.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/2995435119.m3u8"
     },
     {
-      "name": "AF: NOLLYWOOD (1)",
+      "name": "6TER FHD (1)",
       "group": "France",
-      "old_url": "https://vavoo.to/live2/play3/435250608.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/4239659507.m3u8"
     },
     {
-      "name": "AMAZON PRIME 5 HD+ (1)",
+      "name": "AMAZON PRIME 6 HD (1)",
       "group": "France",
-      "old_url": "https://vavoo.to/live2/play3/795341786.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/3625241895.m3u8"
     },
     {
-      "name": "AMAZON PRIME 6 HD+ (1)",
+      "name": "AMAZON PRIME 7 HD (1)",
       "group": "France",
-      "old_url": "https://vavoo.to/live2/play3/384487199.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/348048825.m3u8"
     },
     {
-      "name": "AMAZON PRIME 8 HD+ (1)",
+      "name": "AMAZON PRIME 7 HD+ (1)",
       "group": "France",
-      "old_url": "https://vavoo.to/live2/play3/3727168653.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/26336092.m3u8"
     },
     {
-      "name": "ANIMAUX (1)",
+      "name": "AMAZON PRIME 7 [LIVE DURING EVENTS ONLY] (7)",
       "group": "France",
-      "old_url": "https://vavoo.to/live2/play3/1553062354.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/1768063540.m3u8"
     },
     {
-      "name": "CA: CANAL D (1)",
+      "name": "AUTO MOTO HD (7)",
       "group": "France",
-      "old_url": "https://vavoo.to/live2/play3/469192959.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/1110040958.m3u8"
     },
     {
-      "name": "CANAL+ LIVE 9 (6)",
+      "name": "BOING HD (7)",
       "group": "France",
-      "old_url": "https://vavoo.to/live2/play3/3470317665.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/1437877006.m3u8"
     },
     {
-      "name": "CANAL PLAY 1 (6)",
+      "name": "CANAL+ CINEMA (6)",
       "group": "France",
-      "old_url": "https://vavoo.to/live2/play3/962706596.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/3980730104.m3u8"
     },
     {
-      "name": "CANAL PLAY 3 (6)",
+      "name": "CANAL D (6)",
       "group": "France",
-      "old_url": "https://vavoo.to/live2/play3/1134686148.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/2351267513.m3u8"
     },
     {
-      "name": "CANAL + SPORTS 1 HD (7)",
+      "name": "CANAL FAMILY HD (1)",
       "group": "France",
-      "old_url": "https://vavoo.to/live2/play3/2307221187.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/1441897533.m3u8"
     },
     {
-      "name": "CINE+ FESTIVAL (6)",
+      "name": "CANAL HD (1)",
       "group": "France",
-      "old_url": "https://vavoo.to/live2/play3/399822143.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/2641610486.m3u8"
     },
     {
-      "name": "CINE MAX (1)",
+      "name": "CANAL+ LIVE 3 (6)",
       "group": "France",
-      "old_url": "https://vavoo.to/live2/play3/2506540325.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/2221457600.m3u8"
     },
     {
-      "name": "DAZN ELEVENT1. HD (7)",
+      "name": "CANALPLAY 13 (6)",
       "group": "France",
-      "old_url": "https://vavoo.to/live2/play3/1676882744.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/1870288222.m3u8"
     },
     {
-      "name": "DISNEY CINEMA HD (7)",
+      "name": "CANALPLAY 16 (6)",
       "group": "France",
-      "old_url": "https://vavoo.to/live2/play3/3133227367.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/2811943470.m3u8"
     },
     {
-      "name": "FASHION TV FASHION MAGAZINES (6)",
+      "name": "CANAL+ SPORT 3 HD (1)",
       "group": "France",
-      "old_url": "https://vavoo.to/live2/play3/1322028385.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/554541779.m3u8"
     },
     {
-      "name": "LIGUE1+ 4 (6)",
+      "name": "CANAL+ TOP 14 HD (1)",
       "group": "France",
-      "old_url": "https://vavoo.to/live2/play3/3428172224.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/3509459643.m3u8"
     },
     {
-      "name": "MULTISPORTS 4 HD (1)",
+      "name": "CHERIE 25 (6)",
       "group": "France",
-      "old_url": "https://vavoo.to/live2/play3/1515319166.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/1969703046.m3u8"
     },
     {
-      "name": "MULTISPORTS 5 HD (1)",
+      "name": "CINE FAMIZ (6)",
       "group": "France",
-      "old_url": "https://vavoo.to/live2/play3/2533093344.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/2082280504.m3u8"
     },
     {
-      "name": "MY CUISINE (1)",
+      "name": "CINE PREMIER (6)",
       "group": "France",
-      "old_url": "https://vavoo.to/live2/play3/2550219127.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/4222031196.m3u8"
     },
     {
-      "name": "NAT GEO (6)",
+      "name": "DAZN 2 (6)",
       "group": "France",
-      "old_url": "https://vavoo.to/live2/play3/1341169782.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/2466604565.m3u8"
     },
     {
-      "name": "NRJ 12 (1)",
+      "name": "DAZN LIGUE 1 LIVE 5 FHD (1)",
       "group": "France",
-      "old_url": "https://vavoo.to/live2/play3/4195100803.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/601261176.m3u8"
     },
     {
-      "name": "PIWI+ (1)",
+      "name": "DAZN LIGUE 1 LIVE 5 SD (1)",
       "group": "France",
-      "old_url": "https://vavoo.to/live2/play3/912390098.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/2757347699.m3u8"
     },
     {
-      "name": "PTV (6)",
+      "name": "DAZN LIGUE 1 LIVE 8 HD (1)",
       "group": "France",
-      "old_url": "https://vavoo.to/live2/play3/1829882294.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/1447898874.m3u8"
     },
     {
-      "name": "RAKUTEN SERIE CRIME (7)",
+      "name": "DAZN LIGUE 1 LIVE 8 SD (1)",
       "group": "France",
-      "old_url": "https://vavoo.to/live2/play3/4171934323.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/1063050402.m3u8"
     },
     {
-      "name": "RAKUTEN SPOTLIGHT FRANCE (7)",
+      "name": "DAZN LIGUE 1 LIVE 9 FHD (1)",
       "group": "France",
-      "old_url": "https://vavoo.to/live2/play3/780409303.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/3319953260.m3u8"
     },
     {
-      "name": "RMC SPORT 15 (7)",
+      "name": "DISCOVERY SCIENCE (6)",
       "group": "France",
-      "old_url": "https://vavoo.to/live2/play3/2687744596.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/1092400111.m3u8"
     },
     {
-      "name": "RMC SPORT 3 HD (1)",
+      "name": "EQUIDIA HD (7)",
       "group": "France",
-      "old_url": "https://vavoo.to/live2/play3/1229896586.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/3860273832.m3u8"
     },
     {
-      "name": "RTL TVI (6)",
+      "name": "GAME ONE (1)",
       "group": "France",
-      "old_url": "https://vavoo.to/live2/play3/1639407481.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/959272147.m3u8"
     },
     {
-      "name": "TV FRANCOPHONIE (6)",
+      "name": "L EQUIPE LIVE 2 (1)",
       "group": "France",
-      "old_url": "https://vavoo.to/live2/play3/1478717698.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/4013971573.m3u8"
     },
     {
-      "name": "ZOUK TV (6)",
+      "name": "MULTISPORT 4 (7)",
       "group": "France",
-      "old_url": "https://vavoo.to/live2/play3/1049090436.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/2961771314.m3u8"
     },
     {
-      "name": "DAZN EVENT 15 (7)",
-      "group": "France Sport",
-      "old_url": "https://vavoo.to/live2/play3/673919102.m3u8"
+      "name": "MULTISPORTS 1 (6)",
+      "group": "France",
+      "old_url": "https://vavoo.to/live2/play3/2244945267.m3u8"
     },
     {
-      "name": "DAZN EVENT 20 (7)",
-      "group": "France Sport",
-      "old_url": "https://vavoo.to/live2/play3/1717554592.m3u8"
+      "name": "MULTISPORTS 1 HD (1)",
+      "group": "France",
+      "old_url": "https://vavoo.to/live2/play3/313647386.m3u8"
     },
     {
-      "name": "LIGUE 11 HD (7)",
-      "group": "France Sport",
-      "old_url": "https://vavoo.to/live2/play3/220110979.m3u8"
+      "name": "MULTISPORTS 1 HD (7)",
+      "group": "France",
+      "old_url": "https://vavoo.to/live2/play3/3870314171.m3u8"
     },
     {
-      "name": "LIGUE 2 FHD (7)",
-      "group": "France Sport",
-      "old_url": "https://vavoo.to/live2/play3/1826935852.m3u8"
+      "name": "MULTISPORTS 4 (6)",
+      "group": "France",
+      "old_url": "https://vavoo.to/live2/play3/1294969347.m3u8"
     },
     {
-      "name": "LIGUE 3 FHD (7)",
-      "group": "France Sport",
-      "old_url": "https://vavoo.to/live2/play3/2074067055.m3u8"
+      "name": "MULTISPORTS 6 (6)",
+      "group": "France",
+      "old_url": "https://vavoo.to/live2/play3/938473827.m3u8"
     },
     {
-      "name": "LIGUE 5 FHD (7)",
-      "group": "France Sport",
-      "old_url": "https://vavoo.to/live2/play3/142981605.m3u8"
+      "name": "MYZEN TV (6)",
+      "group": "France",
+      "old_url": "https://vavoo.to/live2/play3/2233165627.m3u8"
     },
     {
-      "name": "LIGUE 6 FHD (7)",
-      "group": "France Sport",
-      "old_url": "https://vavoo.to/live2/play3/822641952.m3u8"
+      "name": "NRJ 12 (6)",
+      "group": "France",
+      "old_url": "https://vavoo.to/live2/play3/2127716293.m3u8"
     },
     {
-      "name": "LIGUE 7 FHD (7)",
-      "group": "France Sport",
-      "old_url": "https://vavoo.to/live2/play3/645108067.m3u8"
+      "name": "OLYMPIA TV (6)",
+      "group": "France",
+      "old_url": "https://vavoo.to/live2/play3/816662552.m3u8"
     },
     {
-      "name": "LIGUE 8 FHD (7)",
-      "group": "France Sport",
-      "old_url": "https://vavoo.to/live2/play3/4190789298.m3u8"
+      "name": "PARAMOUNT CHANNEL FHD (7)",
+      "group": "France",
+      "old_url": "https://vavoo.to/live2/play3/4154938214.m3u8"
     },
     {
-      "name": "LIGUE 9 FHD (7)",
-      "group": "France Sport",
-      "old_url": "https://vavoo.to/live2/play3/4004596465.m3u8"
+      "name": "RAKUTEN TV TOP FILMS FRANCE (6)",
+      "group": "France",
+      "old_url": "https://vavoo.to/live2/play3/1161344402.m3u8"
     },
     {
-      "name": "ALTENBURG TV (6)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/2096245163.m3u8"
+      "name": "RMC SPORT 2 (6)",
+      "group": "France",
+      "old_url": "https://vavoo.to/live2/play3/600432825.m3u8"
     },
     {
-      "name": "AMASIA (6)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/4267600696.m3u8"
+      "name": "RMC SPORT 6 (7)",
+      "group": "France",
+      "old_url": "https://vavoo.to/live2/play3/3667084567.m3u8"
     },
     {
-      "name": "ARISTO TV (6)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/914582715.m3u8"
+      "name": "RMC SPORT 8 (7)",
+      "group": "France",
+      "old_url": "https://vavoo.to/live2/play3/1705245558.m3u8"
     },
     {
-      "name": "BLUE SPORT 4 FHD (1)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/3002748088.m3u8"
+      "name": "RMC SPORT LIVE 11 HD (1)",
+      "group": "France",
+      "old_url": "https://vavoo.to/live2/play3/3041190071.m3u8"
     },
     {
-      "name": "BLUETV ACTION 2 ʜᴅ (1)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/1135050852.m3u8"
+      "name": "RMC SPORT LIVE 5 HD (BACKUP) (1)",
+      "group": "France",
+      "old_url": "https://vavoo.to/live2/play3/4171564526.m3u8"
     },
     {
-      "name": "BLUETV BOLLYWOOD ʜᴅ (1)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/1996843166.m3u8"
-    },
-    {
-      "name": "BLUETV DRAMA ʜᴅ (1)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/3248359584.m3u8"
-    },
-    {
-      "name": "BLUETV HORROR 1 ʜᴅ (1)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/1357175213.m3u8"
-    },
-    {
-      "name": "BLUETV SCIENCE-FICTION ʜᴅ (1)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/238647737.m3u8"
-    },
-    {
-      "name": "BLUETV THRILLER ʜᴅ (1)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/2482888149.m3u8"
-    },
-    {
-      "name": "BOOMERANG (BACKUP 2) (1)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/325322989.m3u8"
-    },
-    {
-      "name": "CARTOON NETWORK HD (1)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/4121674834.m3u8"
-    },
-    {
-      "name": "CINEDOME CINEMA (6)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/898111808.m3u8"
-    },
-    {
-      "name": "CINEDOME FILMAX FAMILY (6)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/287503823.m3u8"
-    },
-    {
-      "name": "CINEDOME FILMAX JASON STATHAM (6)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/3403016754.m3u8"
-    },
-    {
-      "name": "CINEDOME FILMAX STAR WARS (6)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/3360791325.m3u8"
-    },
-    {
-      "name": "CINEDOME MARVEL (6)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/4185419520.m3u8"
-    },
-    {
-      "name": "DAS ERSTE [SAT] [] (6)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/2595606142.m3u8"
-    },
-    {
-      "name": "DAZN 1 FHD (1)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/1346436847.m3u8"
-    },
-    {
-      "name": "DAZN EVENT 11 HD (1)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/4260379221.m3u8"
-    },
-    {
-      "name": "DISNEY CINEMAGIC (1)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/2117081170.m3u8"
-    },
-    {
-      "name": "DOKUMENTATION (1)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/1964743431.m3u8"
-    },
-    {
-      "name": "DR2 (1)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/4278260050.m3u8"
-    },
-    {
-      "name": "DYN EVENT INFO CHANNEL [] (6)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/2110172001.m3u8"
-    },
-    {
-      "name": "EAGLE MASHA UND DER B HD (1)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/2694157128.m3u8"
-    },
-    {
-      "name": "EAGLE PEPPA WUTZ HD (1)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/3346505044.m3u8"
-    },
-    {
-      "name": "EAGLE PJ MASKS HD (1)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/349803180.m3u8"
-    },
-    {
-      "name": "E! ENTERTAINMENT (7)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/4141730817.m3u8"
-    },
-    {
-      "name": "ESPORTS1 HD (1)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/918731060.m3u8"
-    },
-    {
-      "name": "EUROSPORT 1 (6)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/1222315896.m3u8"
-    },
-    {
-      "name": "EUROSPORT 2 HEVC (1)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/2747818556.m3u8"
-    },
-    {
-      "name": "EUROSPORT 360 HD 14 (1)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/278913068.m3u8"
-    },
-    {
-      "name": "EUROSPORT 360 HD 15 (1)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/771738012.m3u8"
-    },
-    {
-      "name": "FEUERWEHRMANN SAM TV (1)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/3117831607.m3u8"
-    },
-    {
-      "name": "FILMAX KIDS 3 (1)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/477869204.m3u8"
-    },
-    {
-      "name": "FUSSBALL TV 1 (6)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/3617943990.m3u8"
-    },
-    {
-      "name": "HAMBURG 1 (6)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/3075499603.m3u8"
-    },
-    {
-      "name": "KABEL 1 (7)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/3390031045.m3u8"
-    },
-    {
-      "name": "KABEL 1 DOKU (7)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/2372195442.m3u8"
-    },
-    {
-      "name": "KANAL 5 (1)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/1022014852.m3u8"
-    },
-    {
-      "name": "KIKA HEVC (1)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/3645283043.m3u8"
-    },
-    {
-      "name": "KINDER SENDER (1)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/1057265460.m3u8"
-    },
-    {
-      "name": "KINOWELT TV (1)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/497585717.m3u8"
-    },
-    {
-      "name": "MAGENTA SPORT 13 (6)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/308408190.m3u8"
-    },
-    {
-      "name": "MAGENTA SPORT 3 (6)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/3059390165.m3u8"
-    },
-    {
-      "name": "MAGENTA SPORT 7 (6)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/1138372629.m3u8"
-    },
-    {
-      "name": "MAGENTA SPORT GOLF 2 (6)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/2838824376.m3u8"
-    },
-    {
-      "name": "MOVIEDOME (6)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/2881146903.m3u8"
-    },
-    {
-      "name": "MR. BEAN (1)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/375558930.m3u8"
-    },
-    {
-      "name": "MÜNCHEN TV (6)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/1640371259.m3u8"
-    },
-    {
-      "name": "MYTEAMTV 7 (6)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/2498016177.m3u8"
-    },
-    {
-      "name": "NICK JUNIOR (6)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/3564160163.m3u8"
-    },
-    {
-      "name": "OK KASSEL (6)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/2955766070.m3u8"
-    },
-    {
-      "name": "ORF 3 HEVC (1)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/3544015076.m3u8"
-    },
-    {
-      "name": "PARANORMAL (6)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/3316507594.m3u8"
-    },
-    {
-      "name": "PLUTO TV MTV (6)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/3512714670.m3u8"
-    },
-    {
-      "name": "PLUTO TV N24 DOKU (6)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/3140579410.m3u8"
-    },
-    {
-      "name": "PLUTO TV NICK (6)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/2317754713.m3u8"
-    },
-    {
-      "name": "POPCORN SELECT 9 (6)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/1918942502.m3u8"
-    },
-    {
-      "name": "PRIME (6)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/2151250011.m3u8"
-    },
-    {
-      "name": "PROSIEBEN HEVC (1)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/4202773226.m3u8"
-    },
-    {
-      "name": "QVC 2 HD (1)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/2479977622.m3u8"
-    },
-    {
-      "name": "QVC GERMANY (6)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/1075168802.m3u8"
-    },
-    {
-      "name": "RAKUTEN TV COMEDY MOVIES GERMANY (6)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/113200138.m3u8"
-    },
-    {
-      "name": "RBB BERLIN (6)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/3149750020.m3u8"
-    },
-    {
-      "name": "REGIO TV SCHWABEN (6)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/3424006335.m3u8"
-    },
-    {
-      "name": "RFO (6)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/2875034634.m3u8"
-    },
-    {
-      "name": "RHEINMAIN TV (6)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/3556880534.m3u8"
-    },
-    {
-      "name": "RNF (1)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/2202614857.m3u8"
-    },
-    {
-      "name": "RTL+ EVENT 5 (6)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/462395340.m3u8"
-    },
-    {
-      "name": "RTL+ EVENT 8 (6)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/3810481021.m3u8"
-    },
-    {
-      "name": "RTL+ LIVE 6 (1)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/1179245902.m3u8"
-    },
-    {
-      "name": "RTL+ SPORT EVENT 1 (BACKUP) (1)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/840010332.m3u8"
-    },
-    {
-      "name": "RTL+ SPORT EVENT 6 [LIVE DURING EVENTS ONLY] (7)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/4082280569.m3u8"
-    },
-    {
-      "name": "RTL+ SPORT EVENT 8 [LIVE DURING EVENTS ONLY] (7)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/2721946647.m3u8"
-    },
-    {
-      "name": "RTL+ SPORT EVENT 9 [LIVE DURING EVENTS ONLY] (7)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/2899997894.m3u8"
-    },
-    {
-      "name": "SIXX HEVC (1)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/3689801660.m3u8"
-    },
-    {
-      "name": "SKY BOX BOLLYWOOD (6)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/634011442.m3u8"
-    },
-    {
-      "name": "SKY BOX BOLLYWOOD HD (1)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/3362263722.m3u8"
-    },
-    {
-      "name": "SKY BOX PREMIEREN 12 HD (1)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/2640214062.m3u8"
-    },
-    {
-      "name": "SKY BOX PREMIEREN 18 HD (1)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/211707110.m3u8"
-    },
-    {
-      "name": "SKY BOX PREMIEREN 20 HD (1)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/3874898838.m3u8"
-    },
-    {
-      "name": "SKY BOX PREMIEREN 8 HD (1)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/2131167186.m3u8"
-    },
-    {
-      "name": "SKY BOX PREMIEREN 9 HD (1)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/3014461260.m3u8"
-    },
-    {
-      "name": "SKY BUNDESLIGA 4 [SPIELTAG] (6)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/3181386177.m3u8"
-    },
-    {
-      "name": "SKY CINEMA 1+ (7)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/2735828708.m3u8"
-    },
-    {
-      "name": "SKY CINEMA ACTION RAW (1)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/1854447542.m3u8"
-    },
-    {
-      "name": "SKY CINEMA HIGHLIGHTS (6)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/824805225.m3u8"
-    },
-    {
-      "name": "SKY COMEDY HD RAW (1)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/1977732328.m3u8"
-    },
-    {
-      "name": "SKY CRIME (6)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/4064931426.m3u8"
-    },
-    {
-      "name": "SKY JUNIOR (1)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/446346560.m3u8"
-    },
-    {
-      "name": "SKY SELECT PREMIERE 12 (6)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/533016403.m3u8"
-    },
-    {
-      "name": "SKY SELECT PREMIERE 13 (6)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/581240547.m3u8"
-    },
-    {
-      "name": "SKY SELECT PREMIERE 15 (6)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/2917528387.m3u8"
-    },
-    {
-      "name": "SKY SELECT PREMIERE 17 (6)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/3609567267.m3u8"
-    },
-    {
-      "name": "SKY SPORT 10 HD (1)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/872699913.m3u8"
-    },
-    {
-      "name": "SKY SPORT 1 HEVC (1)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/3818247654.m3u8"
-    },
-    {
-      "name": "SKY SPORT 7 HD (BACKUP) (1)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/3519632036.m3u8"
-    },
-    {
-      "name": "SKY SPORT EXTREME SPORTS (1)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/4168541238.m3u8"
-    },
-    {
-      "name": "SONY ANIXE (1)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/3694545318.m3u8"
-    },
-    {
-      "name": "SPORTDEUTSCHLAND EVENT 26 (1)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/850102218.m3u8"
-    },
-    {
-      "name": "SRF (6)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/2558371138.m3u8"
-    },
-    {
-      "name": "SUPER RTL RAW (1)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/3228886319.m3u8"
-    },
-    {
-      "name": "TELEKOM 3 BUNDESLIGA 2 (1)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/4253369031.m3u8"
+      "name": "SQOOL (6)",
+      "group": "France",
+      "old_url": "https://vavoo.to/live2/play3/3101417495.m3u8"
     },
     {
       "name": "TRAVELXP (6)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/3367058532.m3u8"
+      "group": "France",
+      "old_url": "https://vavoo.to/live2/play3/2490776741.m3u8"
     },
     {
-      "name": "VOX (7)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/3622161112.m3u8"
+      "name": "TV5 MONDE (6)",
+      "group": "France",
+      "old_url": "https://vavoo.to/live2/play3/1722328543.m3u8"
     },
     {
-      "name": "V SPORT GOLF (1)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/343931295.m3u8"
+      "name": "TV5 MONDE FRANCE BELGIQUE SUISSE MONACO (6)",
+      "group": "France",
+      "old_url": "https://vavoo.to/live2/play3/876332684.m3u8"
     },
     {
-      "name": "WDR FERNSEHEN AACHEN (6)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/4027035620.m3u8"
+      "name": "TV BREIZH (1)",
+      "group": "France",
+      "old_url": "https://vavoo.to/live2/play3/36354660.m3u8"
     },
     {
-      "name": "WDR FERNSEHEN BIELEFELD (6)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/640496589.m3u8"
+      "name": "TVM 3 FHD (7)",
+      "group": "France",
+      "old_url": "https://vavoo.to/live2/play3/1836452993.m3u8"
     },
     {
-      "name": "WDR FERNSEHEN BONN (6)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/4063058230.m3u8"
+      "name": "WASABI LA CHAÎNE ANIME (6)",
+      "group": "France",
+      "old_url": "https://vavoo.to/live2/play3/3905978606.m3u8"
     },
     {
-      "name": "WDR FERNSEHEN DORTMUND (6)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/317792582.m3u8"
+      "name": "DAZN EVENT 14 (7)",
+      "group": "France Sport",
+      "old_url": "https://vavoo.to/live2/play3/357243342.m3u8"
     },
     {
-      "name": "WDR FERNSEHEN SIEGEN (6)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/1487086919.m3u8"
+      "name": "DAZN EVENT 16 (7)",
+      "group": "France Sport",
+      "old_url": "https://vavoo.to/live2/play3/1871399598.m3u8"
     },
     {
-      "name": "WDR FERNSEHEN WUPPERTAL (6)",
-      "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/3516038946.m3u8"
+      "name": "DAZN EVENT 18 (7)",
+      "group": "France Sport",
+      "old_url": "https://vavoo.to/live2/play3/3501978831.m3u8"
     },
     {
-      "name": "WELT HD (BACKUP) (1)",
+      "name": "ALEX BERLIN (6)",
       "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/1524668098.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/1783241050.m3u8"
     },
     {
-      "name": "YU-GI-OH! (6)",
+      "name": "BIBEL TV HD (1)",
       "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/4010734712.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/2588386669.m3u8"
     },
     {
-      "name": "ZDF HD+ (1)",
+      "name": "BLUE SPORT DIRECT 5 HD (1)",
       "group": "Germany",
-      "old_url": "https://vavoo.to/live2/play3/2866292554.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/469218889.m3u8"
     },
     {
-      "name": "ÈTV MARCHE (6)",
+      "name": "BLUETV 4K ABENTEUER (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/3609692090.m3u8"
+    },
+    {
+      "name": "BLUETV 4K ACTION (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/3241315611.m3u8"
+    },
+    {
+      "name": "BLUETV 4K BOLLYWOOD (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/3384694759.m3u8"
+    },
+    {
+      "name": "BLUETV 4K DRAMA (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/3938261779.m3u8"
+    },
+    {
+      "name": "BLUETV 4K FAMILIE (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/517883717.m3u8"
+    },
+    {
+      "name": "BLUETV 4K FANTASY (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/2791794116.m3u8"
+    },
+    {
+      "name": "BLUETV 4K HORROR (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/3719687925.m3u8"
+    },
+    {
+      "name": "BLUETV 4K KOM DIE (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/935907078.m3u8"
+    },
+    {
+      "name": "BLUETV 4K LIEBESFILM (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/3489538564.m3u8"
+    },
+    {
+      "name": "BLUETV 4K THRILLER (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/1587625851.m3u8"
+    },
+    {
+      "name": "BLUETV ABENTEUER ʜᴅ (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/2551196858.m3u8"
+    },
+    {
+      "name": "BLUETV FAMILIE 2 ʜᴅ (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/3598525543.m3u8"
+    },
+    {
+      "name": "BLUETV HISTORIE ʜᴅ (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/2151832622.m3u8"
+    },
+    {
+      "name": "BLUETV KOMODIE ʜᴅ (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/2188397967.m3u8"
+    },
+    {
+      "name": "CINEDOME FILMAX ANIMATION (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/1191389220.m3u8"
+    },
+    {
+      "name": "CINEDOME FILMAX BOLLYWOOD 2 (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/844772564.m3u8"
+    },
+    {
+      "name": "CINEDOME FILMAX BOLLYWOOD (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/1326319080.m3u8"
+    },
+    {
+      "name": "CINEDOME FILMAX DENZEL WASHINGTON (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/2660224676.m3u8"
+    },
+    {
+      "name": "CINEDOME FILMAX JEAN CLAUDE VAN DAMME (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/3537055457.m3u8"
+    },
+    {
+      "name": "CINEDOME FILMAX LEONARDO DICAPRIO (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/1039622497.m3u8"
+    },
+    {
+      "name": "CINEDOME FILMAX MARVEL (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/1388349602.m3u8"
+    },
+    {
+      "name": "CINEDOME FILMAX SYLVESTER STALLONE (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/2075303878.m3u8"
+    },
+    {
+      "name": "CINEDOME FILMAX TOM CRUISE (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/3302097478.m3u8"
+    },
+    {
+      "name": "CINEDOME FILMAX WILL SMITH (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/3193816439.m3u8"
+    },
+    {
+      "name": "CRIME+ INVESTIGATION (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/4240478721.m3u8"
+    },
+    {
+      "name": "DAZN 12(MATCH TIME) HD (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/4283648988.m3u8"
+    },
+    {
+      "name": "DAZN 1 HD (BACKUP) (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/1772165478.m3u8"
+    },
+    {
+      "name": "DAZN 1 (MATCH TIME) HD (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/3579549301.m3u8"
+    },
+    {
+      "name": "DAZN 8 (MATCH TIME) HD (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/1869814941.m3u8"
+    },
+    {
+      "name": "DAZN BAR 2 [] (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/3647775466.m3u8"
+    },
+    {
+      "name": "DAZN LFC TV HD (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/2833035201.m3u8"
+    },
+    {
+      "name": "DB LIGA 5 FHD (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/1276086529.m3u8"
+    },
+    {
+      "name": "DB LIGA 9 FHD (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/2856024597.m3u8"
+    },
+    {
+      "name": "DELUXE LOUNGE (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/3638874712.m3u8"
+    },
+    {
+      "name": "DEUTSCHE SINEMA (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/364770966.m3u8"
+    },
+    {
+      "name": "DISCOVERY RAW (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/198543361.m3u8"
+    },
+    {
+      "name": "DOKUSAT (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/1325745142.m3u8"
+    },
+    {
+      "name": "DYN SPORT 14 (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/3410581238.m3u8"
+    },
+    {
+      "name": "DYN SPORT 18 (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/247053303.m3u8"
+    },
+    {
+      "name": "DYN SPORT 21 (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/2235411240.m3u8"
+    },
+    {
+      "name": "DYN SPORT 22 (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/3265122808.m3u8"
+    },
+    {
+      "name": "DYN SPORT 23 (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/4294834248.m3u8"
+    },
+    {
+      "name": "DYN SPORT 25 (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/1891438056.m3u8"
+    },
+    {
+      "name": "DYN SPORT 5 (7)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/3908157967.m3u8"
+    },
+    {
+      "name": "EB COLLECTION TERMINATOR (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/761029313.m3u8"
+    },
+    {
+      "name": "EUROSPORT 1 HD (BACKUP 3) (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/1613711614.m3u8"
+    },
+    {
+      "name": "EUROSPORT 2 RAW (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/2981865552.m3u8"
+    },
+    {
+      "name": "EUROSPORT 360 HD 10 (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/3844032236.m3u8"
+    },
+    {
+      "name": "EUROSPORT 360 HD 1 (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/334800555.m3u8"
+    },
+    {
+      "name": "EUROSPORT 360 HD 11 (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/3632230236.m3u8"
+    },
+    {
+      "name": "EUROSPORT 360 HD 12 (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/2682197388.m3u8"
+    },
+    {
+      "name": "EUROSPORT 360 HD 13 (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/2730441788.m3u8"
+    },
+    {
+      "name": "EUROSPORT 360 HD 2 (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/1414847611.m3u8"
+    },
+    {
+      "name": "EUROSPORT 360 HD 3 (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/1765078475.m3u8"
+    },
+    {
+      "name": "EUROSPORT 360 HD 4 (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/3675531739.m3u8"
+    },
+    {
+      "name": "EUROSPORT 360 HD 6 (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/2715056827.m3u8"
+    },
+    {
+      "name": "EUROSPORT 360 HD 7 (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/2629063435.m3u8"
+    },
+    {
+      "name": "EUROSPORT 360 HD 8 (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/518309082.m3u8"
+    },
+    {
+      "name": "EUROSPORT 360 HD 9 (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/595914090.m3u8"
+    },
+    {
+      "name": "FUSSBALL TV 2 UHD (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/1054023930.m3u8"
+    },
+    {
+      "name": "HISTORY [SAT] [] (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/1053833984.m3u8"
+    },
+    {
+      "name": "HR FERNSEHEN (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/866580164.m3u8"
+    },
+    {
+      "name": "L-TV (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/2442901321.m3u8"
+    },
+    {
+      "name": "MAGENTA SPORT 14 (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/2688627566.m3u8"
+    },
+    {
+      "name": "MAGENTA SPORT 15 (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/2636192478.m3u8"
+    },
+    {
+      "name": "MAGENTA SPORT 1 (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/3432695221.m3u8"
+    },
+    {
+      "name": "MAGENTA SPORT 9 (7)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/1536830889.m3u8"
+    },
+    {
+      "name": "MUSIK (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/3030555861.m3u8"
+    },
+    {
+      "name": "MYTEAMTV 5 (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/3995394257.m3u8"
+    },
+    {
+      "name": "N24 DOKU (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/1567866372.m3u8"
+    },
+    {
+      "name": "NAT GEO HEVC (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/3972345543.m3u8"
+    },
+    {
+      "name": "✦ ✦ NETFLIX STORE ✦ ✦ (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/690278183.m3u8"
+    },
+    {
+      "name": "OK 54 (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/2908327966.m3u8"
+    },
+    {
+      "name": "OK KAISERSLAUTERN (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/1122893142.m3u8"
+    },
+    {
+      "name": "RAKUTEN TV DRAMA MOVIES GERMANY (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/3542781020.m3u8"
+    },
+    {
+      "name": "RAKUTEN TV ROMANCE MOVIES GERMANY (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/1490031901.m3u8"
+    },
+    {
+      "name": "RTL+ LIVE 5 (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/32090014.m3u8"
+    },
+    {
+      "name": "RTL+ SPORT EVENT 10 [LIVE DURING EVENTS ONLY] (7)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/1530516890.m3u8"
+    },
+    {
+      "name": "RTL+ SPORT EVENT 3 (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/1065842008.m3u8"
+    },
+    {
+      "name": "RTL+ SPORT EVENT 3 (BACKUP) (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/3548335857.m3u8"
+    },
+    {
+      "name": "RTL+ SPORT EVENT 5 (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/2965864696.m3u8"
+    },
+    {
+      "name": "RTL+ SPORT EVENT 5 [LIVE DURING EVENTS ONLY] (7)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/3766128906.m3u8"
+    },
+    {
+      "name": "RTL+ SPORT EVENT 7 [LIVE DURING EVENTS ONLY] (7)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/4256514216.m3u8"
+    },
+    {
+      "name": "SKY ATLANTIC (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/1213433745.m3u8"
+    },
+    {
+      "name": "SKY BOX ABENTEUER (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/995356527.m3u8"
+    },
+    {
+      "name": "SKY BOX ABENTEUER HD (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/2766619048.m3u8"
+    },
+    {
+      "name": "SKY BOX ACTION (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/3239972643.m3u8"
+    },
+    {
+      "name": "SKY BOX ACTION HD (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/3949554214.m3u8"
+    },
+    {
+      "name": "SKY BOX DOCU (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/1835349795.m3u8"
+    },
+    {
+      "name": "SKY BOX DOCU HD (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/821753191.m3u8"
+    },
+    {
+      "name": "SKY BOX DRAMA HD (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/3739835247.m3u8"
+    },
+    {
+      "name": "SKY BOX FAMILIE (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/2094158619.m3u8"
+    },
+    {
+      "name": "SKY BOX FAMILIE HD (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/911872184.m3u8"
+    },
+    {
+      "name": "SKY BOX FANTASY (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/3295375770.m3u8"
+    },
+    {
+      "name": "SKY BOX FANTASY HD (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/3282185407.m3u8"
+    },
+    {
+      "name": "SKY BOX HISTORIE (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/4272100834.m3u8"
+    },
+    {
+      "name": "SKY BOX HORROR (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/3717819597.m3u8"
+    },
+    {
+      "name": "SKY BOX KARATE (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/327889861.m3u8"
+    },
+    {
+      "name": "SKY BOX KOMODIE (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/1544513871.m3u8"
+    },
+    {
+      "name": "SKY BOX KOMODIE HD (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/2149902052.m3u8"
+    },
+    {
+      "name": "SKY BOX KRIEGSFILM (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/1835191283.m3u8"
+    },
+    {
+      "name": "SKY BOX KRIEGSFILM HD (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/2307006284.m3u8"
+    },
+    {
+      "name": "SKY BOX LIEBESFILM (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/1940254837.m3u8"
+    },
+    {
+      "name": "SKY BOX LIEBESFILM HD (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/1435025483.m3u8"
+    },
+    {
+      "name": "SKY BOX MYSTERY (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/2981061970.m3u8"
+    },
+    {
+      "name": "SKY BOX MYSTERY HD (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/4005116622.m3u8"
+    },
+    {
+      "name": "SKY BOX PREMIEREN 13 HD (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/1374976176.m3u8"
+    },
+    {
+      "name": "SKY BOX PREMIEREN 14 HD (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/1529967017.m3u8"
+    },
+    {
+      "name": "SKY BOX PREMIEREN 1 (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/204441399.m3u8"
+    },
+    {
+      "name": "SKY BOX PREMIEREN 16 HD (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/420771540.m3u8"
+    },
+    {
+      "name": "SKY BOX PREMIEREN 19 HD (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/3224659064.m3u8"
+    },
+    {
+      "name": "SKY BOX PREMIEREN 1 HD (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/1615338745.m3u8"
+    },
+    {
+      "name": "SKY BOX PREMIEREN 3 HD (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/577575812.m3u8"
+    },
+    {
+      "name": "SKY BOX PREMIEREN 4 (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/3301902407.m3u8"
+    },
+    {
+      "name": "SKY BOX PREMIEREN 5 (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/4189004279.m3u8"
+    },
+    {
+      "name": "SKY BOX PREMIEREN 5 HD (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/3825340931.m3u8"
+    },
+    {
+      "name": "SKY BOX PREMIEREN 6 (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/3188677415.m3u8"
+    },
+    {
+      "name": "SKY BOX PREMIEREN 6 HD (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/1787631072.m3u8"
+    },
+    {
+      "name": "SKY BOX SCI-FI HD (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/607841075.m3u8"
+    },
+    {
+      "name": "SKY BOX THRILLER (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/2552156126.m3u8"
+    },
+    {
+      "name": "SKY BOX THRILLER HD (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/2077545130.m3u8"
+    },
+    {
+      "name": "SKY BOX WESTERN (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/312792041.m3u8"
+    },
+    {
+      "name": "SKY BOX WESTERN HD (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/50330410.m3u8"
+    },
+    {
+      "name": "SKY CINEMA (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/1914097970.m3u8"
+    },
+    {
+      "name": "SKY CINEMA ACTION HEVC (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/3934131782.m3u8"
+    },
+    {
+      "name": "SKY CINEMA FAMILY HEVC (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/4279471443.m3u8"
+    },
+    {
+      "name": "SKY CINEMA PREMIEREN HEVC (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/764818202.m3u8"
+    },
+    {
+      "name": "SKY CINEMA SPECIAL RAW (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/381833024.m3u8"
+    },
+    {
+      "name": "SKY COMEDY (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/2337929760.m3u8"
+    },
+    {
+      "name": "SKY COMEDY HD (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/3449280759.m3u8"
+    },
+    {
+      "name": "SKY KRIMI (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/2355208571.m3u8"
+    },
+    {
+      "name": "SKY ONE HD (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/1674044754.m3u8"
+    },
+    {
+      "name": "SKY SELECT 7 (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/575189945.m3u8"
+    },
+    {
+      "name": "SKY SELECT PREMIERE 19 (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/1746214466.m3u8"
+    },
+    {
+      "name": "SKY SELECT PREMIERE 6 (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/262958410.m3u8"
+    },
+    {
+      "name": "SKY SELECT PREMIERE VITRINE (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/1046985832.m3u8"
+    },
+    {
+      "name": "SKY SERIEN & SHOWS (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/873142600.m3u8"
+    },
+    {
+      "name": "SKY SERIEN & SHOWS FHD (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/313699292.m3u8"
+    },
+    {
+      "name": "SKY SERIEN & SHOWS HD (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/3353964677.m3u8"
+    },
+    {
+      "name": "SKY SERIEN&SHOWS HD+ (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/3301503585.m3u8"
+    },
+    {
+      "name": "SKY SPORT 1 RAW (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/856102074.m3u8"
+    },
+    {
+      "name": "SONNENKLAR TV (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/3495440592.m3u8"
+    },
+    {
+      "name": "SPORTDEUTSCHLAND EVENT 10 (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/998179012.m3u8"
+    },
+    {
+      "name": "SPORTDEUTSCHLAND EVENT 12 (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/1103057828.m3u8"
+    },
+    {
+      "name": "SPORTDEUTSCHLAND EVENT 13 (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/2095020564.m3u8"
+    },
+    {
+      "name": "SPORTDEUTSCHLAND EVENT 14 (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/3472860676.m3u8"
+    },
+    {
+      "name": "SPORTDEUTSCHLAND EVENT 15 (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/4087320500.m3u8"
+    },
+    {
+      "name": "SPORTDEUTSCHLAND EVENT 17 (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/2304761044.m3u8"
+    },
+    {
+      "name": "SPORTDEUTSCHLAND EVENT 18 (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/185551621.m3u8"
+    },
+    {
+      "name": "SPORTDEUTSCHLAND EVENT 19 (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/913269429.m3u8"
+    },
+    {
+      "name": "SPORTDEUTSCHLAND EVENT 20 (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/3186324074.m3u8"
+    },
+    {
+      "name": "SPORTDEUTSCHLAND EVENT 2 (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/2408329622.m3u8"
+    },
+    {
+      "name": "SPORTDEUTSCHLAND EVENT 21 (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/2156616666.m3u8"
+    },
+    {
+      "name": "SPORTDEUTSCHLAND EVENT 23 (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/4199221434.m3u8"
+    },
+    {
+      "name": "SPORTDEUTSCHLAND EVENT 24 (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/1215026346.m3u8"
+    },
+    {
+      "name": "SPORTDEUTSCHLAND EVENT 25 (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/1963719962.m3u8"
+    },
+    {
+      "name": "SPORTDEUTSCHLAND EVENT 29 (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/2969243675.m3u8"
+    },
+    {
+      "name": "SPORTDEUTSCHLAND EVENT 30 (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/1991745999.m3u8"
+    },
+    {
+      "name": "SPORTDEUTSCHLAND EVENT 3 (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/3001817126.m3u8"
+    },
+    {
+      "name": "SPORTDEUTSCHLAND EVENT 31 (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/1272416383.m3u8"
+    },
+    {
+      "name": "SPORTDEUTSCHLAND EVENT 34 (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/2201421583.m3u8"
+    },
+    {
+      "name": "SPORTDEUTSCHLAND EVENT 35 (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/3193384639.m3u8"
+    },
+    {
+      "name": "SPORTDEUTSCHLAND EVENT 36 (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/4193735791.m3u8"
+    },
+    {
+      "name": "SPORTDEUTSCHLAND EVENT 37 (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/3298262495.m3u8"
+    },
+    {
+      "name": "SPORTDEUTSCHLAND EVENT 39 (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/2074592190.m3u8"
+    },
+    {
+      "name": "SPORTDEUTSCHLAND EVENT 40 (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/1806864759.m3u8"
+    },
+    {
+      "name": "SPORTDEUTSCHLAND EVENT 4 (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/13419574.m3u8"
+    },
+    {
+      "name": "SPORTDEUTSCHLAND EVENT 5 (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/1034743174.m3u8"
+    },
+    {
+      "name": "SPORTDEUTSCHLAND EVENT 6 (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/2047645526.m3u8"
+    },
+    {
+      "name": "SPORTDEUTSCHLAND EVENT 7 (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/1198309094.m3u8"
+    },
+    {
+      "name": "SPORTDEUTSCHLAND EVENT 8 (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/3309054263.m3u8"
+    },
+    {
+      "name": "SPORTDEUTSCHLAND EVENT 9 (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/4166779015.m3u8"
+    },
+    {
+      "name": "S. SPORT 1 FHD (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/173311091.m3u8"
+    },
+    {
+      "name": "S. SPORT 4 FHD (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/1086570812.m3u8"
+    },
+    {
+      "name": "S. SPORT 6 FHD (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/1849027002.m3u8"
+    },
+    {
+      "name": "S. SPORT 6 HD (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/2621743435.m3u8"
+    },
+    {
+      "name": "S. SPORT LIGA UHD (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/1418511445.m3u8"
+    },
+    {
+      "name": "STAR WARS CHANNEL (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/2382681410.m3u8"
+    },
+    {
+      "name": "TASTEMADE (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/3126933663.m3u8"
+    },
+    {
+      "name": "TNT COMEDY HD+ (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/2363898479.m3u8"
+    },
+    {
+      "name": "WDR 1 LIVE (6)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/640709849.m3u8"
+    },
+    {
+      "name": "WORLD POKER TOUR (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/2954521895.m3u8"
+    },
+    {
+      "name": "ZDF RAW (1)",
+      "group": "Germany",
+      "old_url": "https://vavoo.to/live2/play3/93943991.m3u8"
+    },
+    {
+      "name": "70-80.IT (6)",
       "group": "Italy",
-      "old_url": "https://vavoo.to/live2/play3/3069499316.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/3701871205.m3u8"
     },
     {
-      "name": "GOLD TV (6)",
+      "name": "BIANCONERA JUVENTUS TV (7)",
       "group": "Italy",
-      "old_url": "https://vavoo.to/live2/play3/2854396316.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/829225574.m3u8"
     },
     {
-      "name": "REI TV (6)",
+      "name": "BYOBLU (6)",
       "group": "Italy",
-      "old_url": "https://vavoo.to/live2/play3/3075118500.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/2826111812.m3u8"
     },
     {
-      "name": "RETE VENETA (7)",
+      "name": "CASA ITALIA 53 (6)",
       "group": "Italy",
-      "old_url": "https://vavoo.to/live2/play3/1118453149.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/3041825455.m3u8"
     },
     {
-      "name": "SKY PRIMAFILA 13 (6)",
+      "name": "DISCOVERY SCIENCE (6)",
       "group": "Italy",
-      "old_url": "https://vavoo.to/live2/play3/3104809373.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/528430841.m3u8"
     },
     {
-      "name": "SPORT ITALIA (7)",
+      "name": "ETV RETE 7 (7)",
       "group": "Italy",
-      "old_url": "https://vavoo.to/live2/play3/2881739927.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/1493820217.m3u8"
     },
     {
-      "name": "TELETUTTO (6)",
+      "name": "GAMBERO ROSSO HD (7)",
       "group": "Italy",
-      "old_url": "https://vavoo.to/live2/play3/3271666551.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/2373121667.m3u8"
     },
     {
-      "name": "TG NORBA 24 (7)",
+      "name": "GIALLO (6)",
       "group": "Italy",
-      "old_url": "https://vavoo.to/live2/play3/3413557893.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/2373936189.m3u8"
     },
     {
-      "name": "VIDEOSTAR TV (6)",
+      "name": "HISTORY (6)",
       "group": "Italy",
-      "old_url": "https://vavoo.to/live2/play3/2499488584.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/317837654.m3u8"
     },
     {
-      "name": "VIDEOTOLENTINO (6)",
+      "name": "IMAS TV (6)",
       "group": "Italy",
-      "old_url": "https://vavoo.to/live2/play3/2015312510.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/2073068994.m3u8"
     },
     {
-      "name": "DAZN SOPORT 3 HD (7)",
+      "name": "NAT GEO WILD (7)",
+      "group": "Italy",
+      "old_url": "https://vavoo.to/live2/play3/3229664409.m3u8"
+    },
+    {
+      "name": "PAROLE DI VITA (6)",
+      "group": "Italy",
+      "old_url": "https://vavoo.to/live2/play3/1727695336.m3u8"
+    },
+    {
+      "name": "RADIO IGLESIAS SARDEGNA (7)",
+      "group": "Italy",
+      "old_url": "https://vavoo.to/live2/play3/1119525899.m3u8"
+    },
+    {
+      "name": "RAI 2 (6)",
+      "group": "Italy",
+      "old_url": "https://vavoo.to/live2/play3/1939210164.m3u8"
+    },
+    {
+      "name": "RAI 2 (7)",
+      "group": "Italy",
+      "old_url": "https://vavoo.to/live2/play3/246253359.m3u8"
+    },
+    {
+      "name": "RAI ITALIA (6)",
+      "group": "Italy",
+      "old_url": "https://vavoo.to/live2/play3/374675593.m3u8"
+    },
+    {
+      "name": "RAKUTEN COMEDY MOVIES (7)",
+      "group": "Italy",
+      "old_url": "https://vavoo.to/live2/play3/1109372778.m3u8"
+    },
+    {
+      "name": "RAKUTEN TV ACTION MOVIES ITALY (6)",
+      "group": "Italy",
+      "old_url": "https://vavoo.to/live2/play3/605745046.m3u8"
+    },
+    {
+      "name": "RAKUTEN TV ASIAN CINEMA ITALY (6)",
+      "group": "Italy",
+      "old_url": "https://vavoo.to/live2/play3/3214597554.m3u8"
+    },
+    {
+      "name": "RAKUTEN TV COMEDY MOVIES ITALY (6)",
+      "group": "Italy",
+      "old_url": "https://vavoo.to/live2/play3/1810817472.m3u8"
+    },
+    {
+      "name": "RAKUTEN TV CRIME SERIES ITALY (6)",
+      "group": "Italy",
+      "old_url": "https://vavoo.to/live2/play3/2528607377.m3u8"
+    },
+    {
+      "name": "RAKUTEN TV FAMILY MOVIES ITALY (6)",
+      "group": "Italy",
+      "old_url": "https://vavoo.to/live2/play3/3789878889.m3u8"
+    },
+    {
+      "name": "RAKUTEN TV ROMANCE MOVIES ITALY (6)",
+      "group": "Italy",
+      "old_url": "https://vavoo.to/live2/play3/3147240888.m3u8"
+    },
+    {
+      "name": "RAKUTEN TV SCI-FI ITALY (6)",
+      "group": "Italy",
+      "old_url": "https://vavoo.to/live2/play3/93275560.m3u8"
+    },
+    {
+      "name": "RAKUTEN TV TOP MOVIES ITALY (6)",
+      "group": "Italy",
+      "old_url": "https://vavoo.to/live2/play3/2181370916.m3u8"
+    },
+    {
+      "name": "SKY PRIMAFILA 1 (6)",
+      "group": "Italy",
+      "old_url": "https://vavoo.to/live2/play3/1944682394.m3u8"
+    },
+    {
+      "name": "SKY PRIMAFILA 4 (6)",
+      "group": "Italy",
+      "old_url": "https://vavoo.to/live2/play3/3137990890.m3u8"
+    },
+    {
+      "name": "TELECITTA (6)",
+      "group": "Italy",
+      "old_url": "https://vavoo.to/live2/play3/2676235978.m3u8"
+    },
+    {
+      "name": "TELE PAVIA (BACKUP) (7)",
+      "group": "Italy",
+      "old_url": "https://vavoo.to/live2/play3/2588652431.m3u8"
+    },
+    {
+      "name": "TELESPAZIO TV (6)",
+      "group": "Italy",
+      "old_url": "https://vavoo.to/live2/play3/386765643.m3u8"
+    },
+    {
+      "name": "TRSPORT (6)",
+      "group": "Italy",
+      "old_url": "https://vavoo.to/live2/play3/361314062.m3u8"
+    },
+    {
+      "name": "BVN (7)",
       "group": "Netherlands",
-      "old_url": "https://vavoo.to/live2/play3/1371781997.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/23491229.m3u8"
     },
     {
-      "name": "EXTREME SPORTS CHANNEL (6)",
+      "name": "IDEAAL TV (6)",
       "group": "Netherlands",
-      "old_url": "https://vavoo.to/live2/play3/3322172799.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/1302816819.m3u8"
     },
     {
-      "name": "RTV PARKSTAD (7)",
+      "name": "MTV 24 MUSIC (7)",
       "group": "Netherlands",
-      "old_url": "https://vavoo.to/live2/play3/1291072245.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/3006800428.m3u8"
     },
     {
-      "name": "VIAPLAY 19 (7)",
+      "name": "NICK MUSIC (7)",
       "group": "Netherlands",
-      "old_url": "https://vavoo.to/live2/play3/2216604738.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/1137374425.m3u8"
     },
     {
-      "name": "VIAPLAY 3 (7)",
+      "name": "NPO POLITIEK (6)",
       "group": "Netherlands",
-      "old_url": "https://vavoo.to/live2/play3/3238577452.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/4288638811.m3u8"
     },
     {
-      "name": "ACTIVE FAMILY (1)",
+      "name": "PEBBLE TV (7)",
+      "group": "Netherlands",
+      "old_url": "https://vavoo.to/live2/play3/3800386636.m3u8"
+    },
+    {
+      "name": "RTV ARNHEM (6)",
+      "group": "Netherlands",
+      "old_url": "https://vavoo.to/live2/play3/2748829730.m3u8"
+    },
+    {
+      "name": "RTV PARKSTAD (6)",
+      "group": "Netherlands",
+      "old_url": "https://vavoo.to/live2/play3/2900932425.m3u8"
+    },
+    {
+      "name": "VIAPLAY 10 (7)",
+      "group": "Netherlands",
+      "old_url": "https://vavoo.to/live2/play3/2299450931.m3u8"
+    },
+    {
+      "name": "VIAPLAY 11 (7)",
+      "group": "Netherlands",
+      "old_url": "https://vavoo.to/live2/play3/3027173251.m3u8"
+    },
+    {
+      "name": "VIAPLAY 14 (7)",
+      "group": "Netherlands",
+      "old_url": "https://vavoo.to/live2/play3/2089709811.m3u8"
+    },
+    {
+      "name": "VIAPLAY 15 (7)",
+      "group": "Netherlands",
+      "old_url": "https://vavoo.to/live2/play3/1106139459.m3u8"
+    },
+    {
+      "name": "VIAPLAY 17 (7)",
+      "group": "Netherlands",
+      "old_url": "https://vavoo.to/live2/play3/992872995.m3u8"
+    },
+    {
+      "name": "VIAPLAY 18 (7)",
+      "group": "Netherlands",
+      "old_url": "https://vavoo.to/live2/play3/3112082930.m3u8"
+    },
+    {
+      "name": "VIAPLAY 20 (7)",
+      "group": "Netherlands",
+      "old_url": "https://vavoo.to/live2/play3/261792925.m3u8"
+    },
+    {
+      "name": "VIAPLAY 21 (7)",
+      "group": "Netherlands",
+      "old_url": "https://vavoo.to/live2/play3/855280941.m3u8"
+    },
+    {
+      "name": "VIAPLAY 23 (7)",
+      "group": "Netherlands",
+      "old_url": "https://vavoo.to/live2/play3/1211817549.m3u8"
+    },
+    {
+      "name": "VIAPLAY 26 (7)",
+      "group": "Netherlands",
+      "old_url": "https://vavoo.to/live2/play3/2161791293.m3u8"
+    },
+    {
+      "name": "VIAPLAY 27 (7)",
+      "group": "Netherlands",
+      "old_url": "https://vavoo.to/live2/play3/3183114381.m3u8"
+    },
+    {
+      "name": "VIAPLAY 30 (7)",
+      "group": "Netherlands",
+      "old_url": "https://vavoo.to/live2/play3/3301340984.m3u8"
+    },
+    {
+      "name": "VIAPLAY 6 (7)",
+      "group": "Netherlands",
+      "old_url": "https://vavoo.to/live2/play3/166218332.m3u8"
+    },
+    {
+      "name": "VIAPLAY 7 (7)",
+      "group": "Netherlands",
+      "old_url": "https://vavoo.to/live2/play3/881353708.m3u8"
+    },
+    {
+      "name": "VIAPLAY F1 OLAV MOL (6)",
+      "group": "Netherlands",
+      "old_url": "https://vavoo.to/live2/play3/897447105.m3u8"
+    },
+    {
+      "name": "ZIGGO SPORT TENNIS (7)",
+      "group": "Netherlands",
+      "old_url": "https://vavoo.to/live2/play3/2639599751.m3u8"
+    },
+    {
+      "name": "BBC BRIT POLSKA (1)",
       "group": "Poland",
-      "old_url": "https://vavoo.to/live2/play3/2855812815.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/4177182029.m3u8"
     },
     {
-      "name": "BBC LIFESTYLE (6)",
+      "name": "CANAL+ EXTRA 5 (1)",
       "group": "Poland",
-      "old_url": "https://vavoo.to/live2/play3/520666681.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/99421072.m3u8"
     },
     {
-      "name": "CNN (1)",
+      "name": "CANAL+ EXTRA 6 (1)",
       "group": "Poland",
-      "old_url": "https://vavoo.to/live2/play3/3240539113.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/1112371520.m3u8"
     },
     {
-      "name": "COMEDY CENTRAL EXTRA (1)",
+      "name": "CANAL+ EXTRA 6 (6)",
       "group": "Poland",
-      "old_url": "https://vavoo.to/live2/play3/3678094141.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/1170190908.m3u8"
     },
     {
-      "name": "DLA CIEBIE TV (1)",
+      "name": "CANAL+ EXTRA 7 (1)",
       "group": "Poland",
-      "old_url": "https://vavoo.to/live2/play3/446595360.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/2133678320.m3u8"
     },
     {
-      "name": "ELEVEN SPORTS 3 (6)",
+      "name": "CANAL+ EXTRA 7 (6)",
       "group": "Poland",
-      "old_url": "https://vavoo.to/live2/play3/2187318934.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/2027920268.m3u8"
     },
     {
-      "name": "EUROSPORT 4 (1)",
+      "name": "CBS EUROPA (6)",
       "group": "Poland",
-      "old_url": "https://vavoo.to/live2/play3/3756256117.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/1257087524.m3u8"
     },
     {
-      "name": "FUNBOX UHD (1)",
+      "name": "ELEVEN SPORTS 1 POLSKA UHD (1)",
       "group": "Poland",
-      "old_url": "https://vavoo.to/live2/play3/957215414.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/4048036984.m3u8"
     },
     {
-      "name": "FUNBOX UHD (6)",
+      "name": "ENGLISH CLUB TV (1)",
       "group": "Poland",
-      "old_url": "https://vavoo.to/live2/play3/1910932053.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/3749144802.m3u8"
     },
     {
-      "name": "KABARET TV (1)",
+      "name": "ENGLISH CLUB TV (6)",
       "group": "Poland",
-      "old_url": "https://vavoo.to/live2/play3/285256891.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/3435997044.m3u8"
     },
     {
-      "name": "STUDIOMED TV HD (1)",
+      "name": "EURONEWS (1)",
       "group": "Poland",
-      "old_url": "https://vavoo.to/live2/play3/1601605182.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/2350450160.m3u8"
     },
     {
-      "name": "TELEWIZJA BIZNESOWA (1)",
+      "name": "FILMAX UHD (1)",
       "group": "Poland",
-      "old_url": "https://vavoo.to/live2/play3/1655585392.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/1991948157.m3u8"
     },
     {
-      "name": "TV KUJAWY (1)",
+      "name": "FILMAX UHD (6)",
       "group": "Poland",
-      "old_url": "https://vavoo.to/live2/play3/1419506954.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/1045546910.m3u8"
     },
     {
-      "name": "TVP 3 BYDGOSZCZ (1)",
+      "name": "GAMETOON (1)",
       "group": "Poland",
-      "old_url": "https://vavoo.to/live2/play3/880488915.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/58252725.m3u8"
     },
     {
-      "name": "TVP 3 KRAKOW (1)",
+      "name": "KSW PPV (MATCH TIME) (6)",
       "group": "Poland",
-      "old_url": "https://vavoo.to/live2/play3/1038176076.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/2158024132.m3u8"
     },
     {
-      "name": "WP TV (6)",
+      "name": "MYZEN POLSKA 4K (1)",
       "group": "Poland",
-      "old_url": "https://vavoo.to/live2/play3/3578999179.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/1196876842.m3u8"
     },
     {
-      "name": "SIC INTERNACIONAL (6)",
+      "name": "NUTA GOLD (1)",
+      "group": "Poland",
+      "old_url": "https://vavoo.to/live2/play3/1961566147.m3u8"
+    },
+    {
+      "name": "POLSAT SPORT 3 (1)",
+      "group": "Poland",
+      "old_url": "https://vavoo.to/live2/play3/7435314.m3u8"
+    },
+    {
+      "name": "PULS (1)",
+      "group": "Poland",
+      "old_url": "https://vavoo.to/live2/play3/2041112111.m3u8"
+    },
+    {
+      "name": "SPORTOWA TV (1)",
+      "group": "Poland",
+      "old_url": "https://vavoo.to/live2/play3/764437142.m3u8"
+    },
+    {
+      "name": "SPORTOWA TV (6)",
+      "group": "Poland",
+      "old_url": "https://vavoo.to/live2/play3/1591065190.m3u8"
+    },
+    {
+      "name": "TELETOON+ (1)",
+      "group": "Poland",
+      "old_url": "https://vavoo.to/live2/play3/3279257548.m3u8"
+    },
+    {
+      "name": "TVP 1 HD (1)",
+      "group": "Poland",
+      "old_url": "https://vavoo.to/live2/play3/2312587144.m3u8"
+    },
+    {
+      "name": "TVP 3 GDANSK (6)",
+      "group": "Poland",
+      "old_url": "https://vavoo.to/live2/play3/2365273211.m3u8"
+    },
+    {
+      "name": "TVP 3 KATOWICE (1)",
+      "group": "Poland",
+      "old_url": "https://vavoo.to/live2/play3/1258032234.m3u8"
+    },
+    {
+      "name": "TVP 3 KIELCE (1)",
+      "group": "Poland",
+      "old_url": "https://vavoo.to/live2/play3/1065068301.m3u8"
+    },
+    {
+      "name": "TVP 3 KRAKOW (6)",
+      "group": "Poland",
+      "old_url": "https://vavoo.to/live2/play3/3391191242.m3u8"
+    },
+    {
+      "name": "TVP HISTORIA 2 (1)",
+      "group": "Poland",
+      "old_url": "https://vavoo.to/live2/play3/2935313555.m3u8"
+    },
+    {
+      "name": "TVP NAKUA (1)",
+      "group": "Poland",
+      "old_url": "https://vavoo.to/live2/play3/1231665794.m3u8"
+    },
+    {
+      "name": "TVR (1)",
+      "group": "Poland",
+      "old_url": "https://vavoo.to/live2/play3/701164508.m3u8"
+    },
+    {
+      "name": "ELEVEN SPORTS 6 HD (BACKUP) (1)",
       "group": "Portugal",
-      "old_url": "https://vavoo.to/live2/play3/1987468951.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/1783116785.m3u8"
     },
     {
-      "name": "BBC EARTH (7)",
+      "name": "2020 FILM (7)",
       "group": "Romania",
-      "old_url": "https://vavoo.to/live2/play3/502532410.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/704539726.m3u8"
     },
     {
-      "name": "CANAL 33 (7)",
+      "name": "6 TV (7)",
       "group": "Romania",
-      "old_url": "https://vavoo.to/live2/play3/3979512919.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/2359203330.m3u8"
     },
     {
-      "name": "COMEDY EST (7)",
+      "name": "ARDEAL TV (7)",
       "group": "Romania",
-      "old_url": "https://vavoo.to/live2/play3/4042981340.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/3491626627.m3u8"
     },
     {
-      "name": "E! (7)",
+      "name": "CINEMA DRAMA (7)",
       "group": "Romania",
-      "old_url": "https://vavoo.to/live2/play3/1158929782.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/1184365288.m3u8"
     },
     {
-      "name": "EMI TV (7)",
+      "name": "COMEDYEST HD (1)",
       "group": "Romania",
-      "old_url": "https://vavoo.to/live2/play3/2050981665.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/2425261898.m3u8"
     },
     {
-      "name": "I.UMOR-S09 (7)",
+      "name": "DIVA (1)",
       "group": "Romania",
-      "old_url": "https://vavoo.to/live2/play3/1258507228.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/765940213.m3u8"
     },
     {
-      "name": "PLUS SUCEAVA (7)",
+      "name": "HELLO TASTE (7)",
       "group": "Romania",
-      "old_url": "https://vavoo.to/live2/play3/2896054554.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/83636965.m3u8"
     },
     {
-      "name": "PRIMA SPORT 2 [LIVE DURING EVENTS ONLY] (7)",
+      "name": "ID INVESTIGATION DISCOVERY HD (1)",
       "group": "Romania",
-      "old_url": "https://vavoo.to/live2/play3/277417803.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/3422154030.m3u8"
     },
     {
-      "name": "TNT (7)",
+      "name": "LAS FIERBINTI SERIA 19 (7)",
       "group": "Romania",
-      "old_url": "https://vavoo.to/live2/play3/457519026.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/3432824947.m3u8"
     },
     {
-      "name": "МАТЧ! ФУТБОЛ 1 HD (1)",
+      "name": "L.UMOR-S11 (7)",
+      "group": "Romania",
+      "old_url": "https://vavoo.to/live2/play3/881638869.m3u8"
+    },
+    {
+      "name": "MDI TV (7)",
+      "group": "Romania",
+      "old_url": "https://vavoo.to/live2/play3/3310061966.m3u8"
+    },
+    {
+      "name": "MEDIA SUD (7)",
+      "group": "Romania",
+      "old_url": "https://vavoo.to/live2/play3/2745420672.m3u8"
+    },
+    {
+      "name": "MOOZ RO (1)",
+      "group": "Romania",
+      "old_url": "https://vavoo.to/live2/play3/3546223306.m3u8"
+    },
+    {
+      "name": "NET (7)",
+      "group": "Romania",
+      "old_url": "https://vavoo.to/live2/play3/2989235441.m3u8"
+    },
+    {
+      "name": "ORANGE SPORT 2 (7)",
+      "group": "Romania",
+      "old_url": "https://vavoo.to/live2/play3/2580171593.m3u8"
+    },
+    {
+      "name": "TELEKOM SPORT 2 (7)",
+      "group": "Romania",
+      "old_url": "https://vavoo.to/live2/play3/2995572930.m3u8"
+    },
+    {
+      "name": "ВАШ УСПЕХ (1)",
       "group": "Russia",
-      "old_url": "https://vavoo.to/live2/play3/4071606722.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/1398960656.m3u8"
     },
     {
-      "name": "КИНОСВИДАНИЕ (7)",
+      "name": "ЗВЕЗДА (1)",
       "group": "Russia",
-      "old_url": "https://vavoo.to/live2/play3/865114032.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/1337037105.m3u8"
     },
     {
-      "name": "HAWE (7)",
+      "name": "КИНОСЕМЬЯ (1)",
       "group": "Russia",
-      "old_url": "https://vavoo.to/live2/play3/3623634431.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/7825875.m3u8"
     },
     {
-      "name": "ILLUSION (7)",
+      "name": "КИНОСЕРИЯ (1)",
       "group": "Russia",
-      "old_url": "https://vavoo.to/live2/play3/2377462763.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/2489244500.m3u8"
     },
     {
-      "name": "ISTORIYA (7)",
+      "name": "КУХНЯ ТВ (1)",
       "group": "Russia",
-      "old_url": "https://vavoo.to/live2/play3/643398876.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/3537953706.m3u8"
     },
     {
-      "name": "KINOKOMEDIA (7)",
+      "name": "МУЛЬТИЛАНДИЯ (1)",
       "group": "Russia",
-      "old_url": "https://vavoo.to/live2/play3/2253851442.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/2642703898.m3u8"
     },
     {
-      "name": "KINO KOMEDIJA (7)",
+      "name": "НТВ СТИЛЬ (1)",
       "group": "Russia",
-      "old_url": "https://vavoo.to/live2/play3/110753114.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/2627196410.m3u8"
     },
     {
-      "name": "KINOPREMIERA (7)",
+      "name": "РАДОСТЬ МОЯ (1)",
       "group": "Russia",
-      "old_url": "https://vavoo.to/live2/play3/2470244776.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/468878553.m3u8"
     },
     {
-      "name": "KINOSVIDANIE (7)",
+      "name": "РУССКИЙ ДЕТЕКТИВ (1)",
       "group": "Russia",
-      "old_url": "https://vavoo.to/live2/play3/2945916376.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/1863005721.m3u8"
     },
     {
-      "name": "KOMEDIJA TV (7)",
+      "name": "СУББОТА! (1)",
       "group": "Russia",
-      "old_url": "https://vavoo.to/live2/play3/1171526072.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/936965913.m3u8"
     },
     {
-      "name": "MAMA (7)",
+      "name": "365 ДНЕЙ ТВ (1)",
       "group": "Russia",
-      "old_url": "https://vavoo.to/live2/play3/3369192614.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/2815985947.m3u8"
     },
     {
-      "name": "MATCH (MAT4) (7)",
+      "name": "365 DAYS (7)",
       "group": "Russia",
-      "old_url": "https://vavoo.to/live2/play3/3439044659.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/3879975969.m3u8"
     },
     {
-      "name": "MATCH SPORTS [LIVE DURING EVENTS ONLY] (7)",
+      "name": "A 2 (7)",
       "group": "Russia",
-      "old_url": "https://vavoo.to/live2/play3/513586767.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/3433129355.m3u8"
     },
     {
-      "name": "АРСЕНАЛ (MATCH TIME) (7)",
+      "name": "ABTO 24 (7)",
       "group": "Russia",
-      "old_url": "https://vavoo.to/live2/play3/3807934386.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/1021671027.m3u8"
     },
     {
-      "name": "PARAMOUNT CHANNEL (1)",
+      "name": "BELARUS 1 (7)",
       "group": "Russia",
-      "old_url": "https://vavoo.to/live2/play3/3733187162.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/102807674.m3u8"
     },
     {
-      "name": "PERVIY (7)",
+      "name": "BELARUS 2 (7)",
       "group": "Russia",
-      "old_url": "https://vavoo.to/live2/play3/1459109869.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/1098957482.m3u8"
     },
     {
-      "name": "RED (7)",
+      "name": "ТЕЛЕКАНАЛ FAN (1)",
       "group": "Russia",
-      "old_url": "https://vavoo.to/live2/play3/3023857758.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/3947732081.m3u8"
     },
     {
-      "name": "RUSSIA COMEDY (7)",
+      "name": "ID (1)",
       "group": "Russia",
-      "old_url": "https://vavoo.to/live2/play3/1556048326.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/1255037843.m3u8"
     },
     {
-      "name": ".SCI‑FI (1)",
-      "group": "Russia",
-      "old_url": "https://vavoo.to/live2/play3/885844520.m3u8"
-    },
-    {
-      "name": "SHANSON TV (7)",
-      "group": "Russia",
-      "old_url": "https://vavoo.to/live2/play3/2283174119.m3u8"
-    },
-    {
-      "name": "STAR TB (7)",
-      "group": "Russia",
-      "old_url": "https://vavoo.to/live2/play3/1226383418.m3u8"
-    },
-    {
-      "name": "THT MUSIC (7)",
-      "group": "Russia",
-      "old_url": "https://vavoo.to/live2/play3/2045635278.m3u8"
-    },
-    {
-      "name": "TRAVEL ADVENTURE (7)",
-      "group": "Russia",
-      "old_url": "https://vavoo.to/live2/play3/1396764297.m3u8"
-    },
-    {
-      "name": "VIASAT 1000 ACTION (7)",
-      "group": "Russia",
-      "old_url": "https://vavoo.to/live2/play3/405326144.m3u8"
-    },
-    {
-      "name": "VIASAT SPORT EAST (7)",
-      "group": "Russia",
-      "old_url": "https://vavoo.to/live2/play3/3174271118.m3u8"
-    },
-    {
-      "name": "BEIN SPORTS N (6)",
+      "name": "CANAL 33 MADRID (6)",
       "group": "Spain",
-      "old_url": "https://vavoo.to/live2/play3/3580225131.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/940352071.m3u8"
     },
     {
-      "name": "ESPN 3 (6)",
+      "name": "CANAL PANDA (6)",
       "group": "Spain",
-      "old_url": "https://vavoo.to/live2/play3/700041261.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/2717687042.m3u8"
     },
     {
-      "name": "MOVISTAR LA LIGA (BACKUP) (1)",
+      "name": "LOGOS TV SALUD (6)",
       "group": "Spain",
-      "old_url": "https://vavoo.to/live2/play3/2652614938.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/1079029460.m3u8"
     },
     {
-      "name": "MOVISTAR LIGA DE CAMPEONES 3 HD (ONLY EVENT) (1)",
+      "name": "RAKUTEN TV TOP MOVIES SPAIN (6)",
       "group": "Spain",
-      "old_url": "https://vavoo.to/live2/play3/2761614279.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/241855934.m3u8"
     },
     {
-      "name": "MOVISTAR LIGA DE CAMPEONES 4 HD (ONLY EVENT) (1)",
+      "name": "SYFY HD (1)",
       "group": "Spain",
-      "old_url": "https://vavoo.to/live2/play3/3447547295.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/3126656022.m3u8"
     },
     {
-      "name": "4K TR: ENGLISH CLUB TV (1)",
+      "name": "VAMOS BAR 2 HD (1)",
+      "group": "Spain",
+      "old_url": "https://vavoo.to/live2/play3/154698207.m3u8"
+    },
+    {
+      "name": "24 HABER HD+ SD (1)",
       "group": "Turkey",
-      "old_url": "https://vavoo.to/live2/play3/925055356.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/3828793616.m3u8"
     },
     {
-      "name": "4K TR: EXXEN TV (1)",
+      "name": "ALANYA POSTA TV (6)",
       "group": "Turkey",
-      "old_url": "https://vavoo.to/live2/play3/194469526.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/2873030028.m3u8"
     },
     {
-      "name": "ALEM FM RADYOLAND (1)",
+      "name": "ANAKKALE BOĞAZ TV (1)",
       "group": "Turkey",
-      "old_url": "https://vavoo.to/live2/play3/1908714253.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/1943578223.m3u8"
     },
     {
-      "name": "ALEM RADYO (1)",
+      "name": "BEIN MOVIES FAMILY (6)",
       "group": "Turkey",
-      "old_url": "https://vavoo.to/live2/play3/809445873.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/2485199152.m3u8"
     },
     {
-      "name": "BEIN SPORTS 5 SD (1)",
+      "name": "BEIN SERIES DRAMA (6)",
       "group": "Turkey",
-      "old_url": "https://vavoo.to/live2/play3/3391353734.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/3413672103.m3u8"
     },
     {
-      "name": "BEIN SPORTS HABER RAW (1)",
+      "name": "BEIN SPORTS 2 HD (1)",
       "group": "Turkey",
-      "old_url": "https://vavoo.to/live2/play3/1646632825.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/2851539143.m3u8"
     },
     {
-      "name": "BLOOMBERG HT HD+ SD (1)",
+      "name": "CAN TV (6)",
       "group": "Turkey",
-      "old_url": "https://vavoo.to/live2/play3/2563486225.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/3900702315.m3u8"
     },
     {
-      "name": "ENO WESTERN (6)",
+      "name": "CINEMAXIMUM 10 ʜᴅ (1)",
       "group": "Turkey",
-      "old_url": "https://vavoo.to/live2/play3/1329952795.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/1009549075.m3u8"
     },
     {
-      "name": "LALEGUL TV (1)",
+      "name": "CINEMAXIMUM 1 ʜᴅ (1)",
       "group": "Turkey",
-      "old_url": "https://vavoo.to/live2/play3/2236287946.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/2323247791.m3u8"
     },
     {
-      "name": "⚜ ⚜ NETFLIX MOVIES ⚜ ⚜ (1)",
+      "name": "CINEMAXIMUM 2 ʜᴅ (1)",
       "group": "Turkey",
-      "old_url": "https://vavoo.to/live2/play3/3416743954.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/328963246.m3u8"
     },
     {
-      "name": "SHOW RADYO (1)",
+      "name": "CINEMAXIMUM 4 ʜᴅ (1)",
       "group": "Turkey",
-      "old_url": "https://vavoo.to/live2/play3/3509899144.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/4214120173.m3u8"
     },
     {
-      "name": "SHOW RADYO T RK E POP (1)",
+      "name": "CINEMAXIMUM 8 ʜᴅ (1)",
       "group": "Turkey",
-      "old_url": "https://vavoo.to/live2/play3/1252306835.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/4046769194.m3u8"
     },
     {
-      "name": "TABII SPOR 5 UHD (1)",
+      "name": "CINEMAXIMUM BILIMKURGU ʜᴅ (1)",
       "group": "Turkey",
-      "old_url": "https://vavoo.to/live2/play3/3839332198.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/91605144.m3u8"
     },
     {
-      "name": "TRT 1 (7)",
+      "name": "CINEMAXIMUM DRAM ʜᴅ (1)",
       "group": "Turkey",
-      "old_url": "https://vavoo.to/live2/play3/115261333.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/2936937751.m3u8"
     },
     {
-      "name": "ARY DIGITAL (1)",
-      "group": "United Kingdom",
-      "old_url": "https://vavoo.to/live2/play3/3735119877.m3u8"
+      "name": "CINEMAXIMUM KORKU ʜᴅ (1)",
+      "group": "Turkey",
+      "old_url": "https://vavoo.to/live2/play3/3137399142.m3u8"
     },
     {
-      "name": "ASTRO PREMIER LEAGUE (7)",
-      "group": "United Kingdom",
-      "old_url": "https://vavoo.to/live2/play3/16183629.m3u8"
+      "name": "CINEMAXIMUM ROMANTIK ʜᴅ (1)",
+      "group": "Turkey",
+      "old_url": "https://vavoo.to/live2/play3/1642556261.m3u8"
     },
     {
-      "name": "BARROW A.F.C. (7)",
-      "group": "United Kingdom",
-      "old_url": "https://vavoo.to/live2/play3/1568776223.m3u8"
+      "name": "CINEMAXIMUM SU ʜᴅ (1)",
+      "group": "Turkey",
+      "old_url": "https://vavoo.to/live2/play3/3653679102.m3u8"
     },
     {
-      "name": "BBC ONE LON (1)",
-      "group": "United Kingdom",
-      "old_url": "https://vavoo.to/live2/play3/325194110.m3u8"
+      "name": "CINEVERSE V ZYON 2 (1)",
+      "group": "Turkey",
+      "old_url": "https://vavoo.to/live2/play3/3349408178.m3u8"
     },
     {
-      "name": "BBC ONE WEST (1)",
-      "group": "United Kingdom",
-      "old_url": "https://vavoo.to/live2/play3/1174226171.m3u8"
+      "name": "CINEVERSE V ZYON 4 (1)",
+      "group": "Turkey",
+      "old_url": "https://vavoo.to/live2/play3/1222843410.m3u8"
     },
     {
-      "name": "BRADFORD CITY A.F.C. (7)",
-      "group": "United Kingdom",
-      "old_url": "https://vavoo.to/live2/play3/1258560611.m3u8"
+      "name": "DISNEY XD HD (1)",
+      "group": "Turkey",
+      "old_url": "https://vavoo.to/live2/play3/3422853680.m3u8"
     },
     {
-      "name": "CHAMPS BIRMINGHAM CITY (7)",
-      "group": "United Kingdom",
-      "old_url": "https://vavoo.to/live2/play3/1158631707.m3u8"
+      "name": "EXXEN TV SPOR 1 HD (1)",
+      "group": "Turkey",
+      "old_url": "https://vavoo.to/live2/play3/1204200801.m3u8"
     },
     {
-      "name": "CHAMPS IPSWICH TOWN F.C. (7)",
-      "group": "United Kingdom",
-      "old_url": "https://vavoo.to/live2/play3/611001567.m3u8"
+      "name": "GUNEYDOGU (7)",
+      "group": "Turkey",
+      "old_url": "https://vavoo.to/live2/play3/454047044.m3u8"
     },
     {
-      "name": "CHAMPS NORWICH CITY (7)",
-      "group": "United Kingdom",
-      "old_url": "https://vavoo.to/live2/play3/3129746969.m3u8"
+      "name": "HABER T RK HD+ SD (1)",
+      "group": "Turkey",
+      "old_url": "https://vavoo.to/live2/play3/3225335454.m3u8"
     },
     {
-      "name": "CHAMPS PORTSMOUTH FC (7)",
-      "group": "United Kingdom",
-      "old_url": "https://vavoo.to/live2/play3/3069626938.m3u8"
+      "name": "KRAL POP HD+ (1)",
+      "group": "Turkey",
+      "old_url": "https://vavoo.to/live2/play3/4012432749.m3u8"
     },
     {
-      "name": "CLUBLAND TV (7)",
-      "group": "United Kingdom",
-      "old_url": "https://vavoo.to/live2/play3/624682025.m3u8"
+      "name": "KRAL TV (7)",
+      "group": "Turkey",
+      "old_url": "https://vavoo.to/live2/play3/1131281902.m3u8"
     },
     {
-      "name": "EPL 03 15:00 WEST HAM UNITED VS CRYSTAL PALACE (7)",
-      "group": "United Kingdom",
-      "old_url": "https://vavoo.to/live2/play3/851393698.m3u8"
+      "name": "KUKULI TV (1)",
+      "group": "Turkey",
+      "old_url": "https://vavoo.to/live2/play3/2594585028.m3u8"
     },
     {
-      "name": "EUROSPORT 1 HD (1)",
-      "group": "United Kingdom",
-      "old_url": "https://vavoo.to/live2/play3/2737624792.m3u8"
+      "name": "MAX VIZYON 1 (6)",
+      "group": "Turkey",
+      "old_url": "https://vavoo.to/live2/play3/3792548191.m3u8"
     },
     {
-      "name": "HIGH STREET TV 3 (7)",
-      "group": "United Kingdom",
-      "old_url": "https://vavoo.to/live2/play3/3698698224.m3u8"
+      "name": "NR1 (7)",
+      "group": "Turkey",
+      "old_url": "https://vavoo.to/live2/play3/1104536008.m3u8"
     },
     {
-      "name": "ITV 2 (7)",
-      "group": "United Kingdom",
-      "old_url": "https://vavoo.to/live2/play3/493678771.m3u8"
+      "name": "POWER TURK HD (1)",
+      "group": "Turkey",
+      "old_url": "https://vavoo.to/live2/play3/714196738.m3u8"
     },
     {
-      "name": "PARAMOUNT (1)",
-      "group": "United Kingdom",
-      "old_url": "https://vavoo.to/live2/play3/704024972.m3u8"
+      "name": "SALON 2 (6)",
+      "group": "Turkey",
+      "old_url": "https://vavoo.to/live2/play3/3645943584.m3u8"
     },
     {
-      "name": "RACING POST TV HD (7)",
-      "group": "United Kingdom",
-      "old_url": "https://vavoo.to/live2/play3/2212089895.m3u8"
+      "name": "SHOW TV SD (1)",
+      "group": "Turkey",
+      "old_url": "https://vavoo.to/live2/play3/2112025777.m3u8"
     },
     {
-      "name": "SKY MOVIES HITS (7)",
-      "group": "United Kingdom",
-      "old_url": "https://vavoo.to/live2/play3/3918468582.m3u8"
+      "name": "SINEVIZYON 1 (7)",
+      "group": "Turkey",
+      "old_url": "https://vavoo.to/live2/play3/3562169936.m3u8"
     },
     {
-      "name": "SKY STORE PREMIERE 24 ᴴᴰ (7)",
-      "group": "United Kingdom",
-      "old_url": "https://vavoo.to/live2/play3/1505443856.m3u8"
+      "name": "S-SPORT+1 MAC SAATI (1)",
+      "group": "Turkey",
+      "old_url": "https://vavoo.to/live2/play3/2559756791.m3u8"
     },
     {
-      "name": "SKY STORE PREMIERE 2 ᴴᴰ (7)",
-      "group": "United Kingdom",
-      "old_url": "https://vavoo.to/live2/play3/3936934889.m3u8"
+      "name": "S SPORT+5 MAC SAATI (1)",
+      "group": "Turkey",
+      "old_url": "https://vavoo.to/live2/play3/3760487764.m3u8"
     },
     {
-      "name": "SPFL 02 (MATCH TIME) (7)",
-      "group": "United Kingdom",
-      "old_url": "https://vavoo.to/live2/play3/2450110007.m3u8"
+      "name": "T.A.Y TV (1)",
+      "group": "Turkey",
+      "old_url": "https://vavoo.to/live2/play3/3633765645.m3u8"
     },
     {
-      "name": "SPFL 06 (MATCH TIME) (7)",
-      "group": "United Kingdom",
-      "old_url": "https://vavoo.to/live2/play3/2577490225.m3u8"
+      "name": "TIVIBU SPOR 2 HD (7)",
+      "group": "Turkey",
+      "old_url": "https://vavoo.to/live2/play3/4151534486.m3u8"
     },
     {
-      "name": "SPFL 07 (MATCH TIME) (7)",
-      "group": "United Kingdom",
-      "old_url": "https://vavoo.to/live2/play3/1995691984.m3u8"
+      "name": "TIVIBU SPOR 4 (6)",
+      "group": "Turkey",
+      "old_url": "https://vavoo.to/live2/play3/1343303170.m3u8"
     },
     {
-      "name": "SPFL 08 (MATCH TIME) (7)",
-      "group": "United Kingdom",
-      "old_url": "https://vavoo.to/live2/play3/2156688312.m3u8"
+      "name": "TIVIBU SPOR 4 HD (1)",
+      "group": "Turkey",
+      "old_url": "https://vavoo.to/live2/play3/3307062704.m3u8"
     },
     {
-      "name": "STV (1)",
-      "group": "United Kingdom",
-      "old_url": "https://vavoo.to/live2/play3/3791194058.m3u8"
+      "name": "TRABZON HABER 61 TV HD (1)",
+      "group": "Turkey",
+      "old_url": "https://vavoo.to/live2/play3/1840643644.m3u8"
     },
     {
-      "name": "TNT SPORT 5 HD (1)",
-      "group": "United Kingdom",
-      "old_url": "https://vavoo.to/live2/play3/23810086.m3u8"
+      "name": "TRT BELGESEL RAW (1)",
+      "group": "Turkey",
+      "old_url": "https://vavoo.to/live2/play3/836826697.m3u8"
     },
     {
-      "name": "VIAPLAY EVENT 12 (7)",
+      "name": "ABSOLUTE (1)",
       "group": "United Kingdom",
-      "old_url": "https://vavoo.to/live2/play3/3559451492.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/3636946399.m3u8"
     },
     {
-      "name": "VIAPLAY EVENT 1 (7)",
+      "name": "AL JAZEERA HD (1)",
       "group": "United Kingdom",
-      "old_url": "https://vavoo.to/live2/play3/1608977213.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/1505679638.m3u8"
     },
     {
-      "name": "VIAPLAY EVENT 8 (7)",
+      "name": "BBC FOUR (1)",
       "group": "United Kingdom",
-      "old_url": "https://vavoo.to/live2/play3/1391946060.m3u8"
+      "old_url": "https://vavoo.to/live2/play3/1088372685.m3u8"
+    },
+    {
+      "name": "BBC ONE LONDON (1)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/2407028793.m3u8"
+    },
+    {
+      "name": "BEIN SPORTS LA LIGA (1)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/1338646069.m3u8"
+    },
+    {
+      "name": "BEIN SPORTS USA (7)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/2404725296.m3u8"
+    },
+    {
+      "name": "CELEBRATION TV (1)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/3405837852.m3u8"
+    },
+    {
+      "name": "CHAMPS PRESTON NORTH END F.C. (7)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/2094262013.m3u8"
+    },
+    {
+      "name": "CHAMPS QUEENS PARK RANGERS F.C. (7)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/1185663501.m3u8"
+    },
+    {
+      "name": "EMAN CHANNEL (1)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/850366022.m3u8"
+    },
+    {
+      "name": "EPL 04 (7)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/3058239090.m3u8"
+    },
+    {
+      "name": "EPL 07 20:00 FULHAM VS BRENTFORD (7)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/3899631659.m3u8"
+    },
+    {
+      "name": "FIGHT BOX (1)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/3184592879.m3u8"
+    },
+    {
+      "name": "GEO NEWS (1)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/3964039568.m3u8"
+    },
+    {
+      "name": "GILLINGHAM F.C. (7)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/1126064331.m3u8"
+    },
+    {
+      "name": "GREAT!ACTION+1 (1)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/3655354868.m3u8"
+    },
+    {
+      "name": "GREAT! CLASS+1 (1)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/3366704125.m3u8"
+    },
+    {
+      "name": "GRIMSBY TOWN F.C. (7)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/2913295050.m3u8"
+    },
+    {
+      "name": "HIGH STREET TV 2 (1)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/465385516.m3u8"
+    },
+    {
+      "name": "HI-IMPACT TV (1)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/3990894854.m3u8"
+    },
+    {
+      "name": "HORROR CHANNEL (1)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/2158910006.m3u8"
+    },
+    {
+      "name": "HUB PREMIER 11 (7)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/1455319830.m3u8"
+    },
+    {
+      "name": "HUB PREMIER 8 (7)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/3728111092.m3u8"
+    },
+    {
+      "name": "HUB PREMIER 9 (7)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/3814087748.m3u8"
+    },
+    {
+      "name": "HUDDERSFIELD TOWN A.F.C. (7)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/983460834.m3u8"
+    },
+    {
+      "name": "INSPIRATION TV (1)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/1008690180.m3u8"
+    },
+    {
+      "name": "ION TV (7)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/3988653376.m3u8"
+    },
+    {
+      "name": "IQRA TV (1)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/3330435563.m3u8"
+    },
+    {
+      "name": "ISLAM TV (1)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/4201520029.m3u8"
+    },
+    {
+      "name": "ITV WALES (1)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/115774605.m3u8"
+    },
+    {
+      "name": "KERRANG! (1)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/3198823032.m3u8"
+    },
+    {
+      "name": "KIDS (1)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/3867370270.m3u8"
+    },
+    {
+      "name": "KIDS 4 (7)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/2773487987.m3u8"
+    },
+    {
+      "name": "LEGEND XTRA (7)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/1651012234.m3u8"
+    },
+    {
+      "name": "LINCOLN CITY F.C. (7)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/1973360352.m3u8"
+    },
+    {
+      "name": "LIVE 360 (1)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/224571242.m3u8"
+    },
+    {
+      "name": "MATV NATIONAL (1)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/1454132915.m3u8"
+    },
+    {
+      "name": "MIRAMAX MOVIES (7)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/2306714772.m3u8"
+    },
+    {
+      "name": "MTA-MUSLIM TV (1)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/238118749.m3u8"
+    },
+    {
+      "name": "MUTV FC (1)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/2630500553.m3u8"
+    },
+    {
+      "name": "NAT GEO (7)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/637829164.m3u8"
+    },
+    {
+      "name": "NDTV 24X7 (1)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/1859540444.m3u8"
+    },
+    {
+      "name": "NEW VISION TV (1)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/2246485017.m3u8"
+    },
+    {
+      "name": "NOOR TV (1)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/2036686557.m3u8"
+    },
+    {
+      "name": "NOW 70S (1)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/2046052389.m3u8"
+    },
+    {
+      "name": "NOW SPORTS 1 (7)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/267676869.m3u8"
+    },
+    {
+      "name": "PCNE CHINESE (1)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/2478771195.m3u8"
+    },
+    {
+      "name": "PETERBOROUGH UNITED F.C. (7)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/1530271692.m3u8"
+    },
+    {
+      "name": "PICK (1)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/2328339096.m3u8"
+    },
+    {
+      "name": "PICK+1 (1)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/2854656717.m3u8"
+    },
+    {
+      "name": "PLANET ROCK (1)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/826945096.m3u8"
+    },
+    {
+      "name": "PORT VALE F.C. (7)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/3358895979.m3u8"
+    },
+    {
+      "name": "PTV GLOBAL (1)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/269935491.m3u8"
+    },
+    {
+      "name": "REVELATION (1)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/3554227516.m3u8"
+    },
+    {
+      "name": "SALFORD CITY F.C. (7)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/3729887141.m3u8"
+    },
+    {
+      "name": "SKY SHOWCASE (1)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/4231850871.m3u8"
+    },
+    {
+      "name": "SKY SPORTS MIX FHD (7)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/3590944939.m3u8"
+    },
+    {
+      "name": "SPFL 04 (MATCH TIME) (7)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/2624916146.m3u8"
+    },
+    {
+      "name": "SPFL 05 (MATCH TIME) (7)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/1931983955.m3u8"
+    },
+    {
+      "name": "STEVENAGE F.C. (7)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/4134181795.m3u8"
+    },
+    {
+      "name": "THANE (1)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/1030793801.m3u8"
+    },
+    {
+      "name": "THATS TV GOLD (1)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/2131677357.m3u8"
+    },
+    {
+      "name": "THE CRAFT STORE (1)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/2650971678.m3u8"
+    },
+    {
+      "name": "TRACE HITS (1)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/522332954.m3u8"
+    },
+    {
+      "name": "TRACE VAULT (1)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/3604478810.m3u8"
+    },
+    {
+      "name": "VIAPLAY EVENT 14 (7)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/1533550276.m3u8"
+    },
+    {
+      "name": "VIAPLAY EVENT 15 (7)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/1711814516.m3u8"
+    },
+    {
+      "name": "VIAPLAY EVENT 2 (7)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/407335405.m3u8"
+    },
+    {
+      "name": "VIAPLAY EVENT 9 (7)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/1872183548.m3u8"
+    },
+    {
+      "name": "WALSALL F.C. (7)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/1496570910.m3u8"
+    },
+    {
+      "name": "WORD NETWORK (1)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/1785681333.m3u8"
+    },
+    {
+      "name": "WRN EUROPE (1)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/2555371518.m3u8"
+    },
+    {
+      "name": "WYCOMBE WANDERERS (7)",
+      "group": "United Kingdom",
+      "old_url": "https://vavoo.to/live2/play3/3272488923.m3u8"
     }
   ]
 }
