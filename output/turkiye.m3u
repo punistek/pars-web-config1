@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="24.tr" tvg-name="24 (7)" tvg-logo="" group-title="Turkey",24 (7)
+https://vavoo.to/live2/play3/1702937932.m3u8
 #EXTINF:-1 tvg-id="24Kitchen.tr" tvg-name="24 KITCHEN (7)" tvg-logo="" group-title="Turkey",24 KITCHEN (7)
 https://vavoo.to/live2/play3/3329504843.m3u8
 #EXTINF:-1 tvg-id="360.tr" tvg-name="360 (7)" tvg-logo="https://i.imgur.com/agn47sQ.png" group-title="Turkey",360 (7)
@@ -21,12 +23,8 @@ https://vavoo.to/live2/play3/1782534194.m3u8
 https://vavoo.to/live2/play3/4093001640.m3u8
 #EXTINF:-1 tvg-id="AkitTV.tr" tvg-name="AKIT TV (7)" tvg-logo="https://i.imgur.com/oGto929.png" group-title="Turkey",AKIT TV (7)
 https://vavoo.to/live2/play3/1862240206.m3u8
-#EXTINF:-1 tvg-id="AksuTvKMaras.tr" tvg-name="AKSU TV K MARAS (7)" tvg-logo="" group-title="Turkey",AKSU TV K MARAS (7)
-https://vavoo.to/live2/play3/2914289476.m3u8
 #EXTINF:-1 tvg-id="AltasTvOrdu.tr" tvg-name="ALTAS TV ORDU (7)" tvg-logo="" group-title="Turkey",ALTAS TV ORDU (7)
 https://vavoo.to/live2/play3/730257349.m3u8
-#EXTINF:-1 tvg-id="AnadoluDernek.tr" tvg-name="ANADOLU DERNEK (7)" tvg-logo="" group-title="Turkey",ANADOLU DERNEK (7)
-https://vavoo.to/live2/play3/1468389014.m3u8
 #EXTINF:-1 tvg-id="AnimalPlanet.tr" tvg-name="ANIMAL PLANET (7)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="Turkey",ANIMAL PLANET (7)
 https://vavoo.to/live2/play3/2110161355.m3u8
 #EXTINF:-1 tvg-id="ArtiTv.tr" tvg-name="ARTI TV (7)" tvg-logo="" group-title="Turkey",ARTI TV (7)
@@ -61,8 +59,6 @@ https://vavoo.to/live2/play3/650851542.m3u8
 https://vavoo.to/live2/play3/1322228068.m3u8
 #EXTINF:-1 tvg-id="beINMoviesPremiere.tr" tvg-name="BEIN MOVIES PREMIERE (7)" tvg-logo="https://i.imgur.com/SVwK50e.png" group-title="Turkey",BEIN MOVIES PREMIERE (7)
 https://vavoo.to/live2/play3/2197747964.m3u8
-#EXTINF:-1 tvg-id="beINMoviesPremiere2.tr" tvg-name="BEIN MOVIES PREMIERE 2 (7)" tvg-logo="https://i.imgur.com/4Uuxk4T.png" group-title="Turkey",BEIN MOVIES PREMIERE 2 (7)
-https://vavoo.to/live2/play3/2120218356.m3u8
 #EXTINF:-1 tvg-id="beINMoviesStars.tr" tvg-name="BEIN MOVIES STARS (7)" tvg-logo="https://i.imgur.com/eryPkrT.png" group-title="Turkey",BEIN MOVIES STARS (7)
 https://vavoo.to/live2/play3/1963748784.m3u8
 #EXTINF:-1 tvg-id="beINMoviesTurk.tr" tvg-name="BEIN MOVIES TURK (7)" tvg-logo="https://i.imgur.com/nw8Sa2z.png" group-title="Turkey",BEIN MOVIES TURK (7)
@@ -131,10 +127,6 @@ https://vavoo.to/live2/play3/1161899432.m3u8
 https://vavoo.to/live2/play3/3963678097.m3u8
 #EXTINF:-1 tvg-id="DiziSmartMax.tr" tvg-name="DIZI SMART MAX (7)" tvg-logo="https://i.imgur.com/mb3jM28.png" group-title="Turkey",DIZI SMART MAX (7)
 https://vavoo.to/live2/play3/4079530614.m3u8
-#EXTINF:-1 tvg-id="DiziSmartPremium.tr" tvg-name="DIZI SMART PREMIUM (7)" tvg-logo="https://i.imgur.com/geku2QD.png" group-title="Turkey",DIZI SMART PREMIUM (7)
-https://vavoo.to/live2/play3/791616758.m3u8
-#EXTINF:-1 tvg-id="DMAX.tr" tvg-name="DMAX (7)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/DMAX_BLACK.svg/960px-DMAX_BLACK.svg.png" group-title="Turkey",DMAX (7)
-https://vavoo.to/live2/play3/3239529951.m3u8
 #EXTINF:-1 tvg-id="DostTV.tr" tvg-name="DOST TV (7)" tvg-logo="/live2/logo/799884057.png" group-title="Turkey",DOST TV (7)
 https://vavoo.to/live2/play3/799884057.m3u8
 #EXTINF:-1 tvg-id="DreamTurk.tr" tvg-name="DREAM TURK (7)" tvg-logo="https://i.imgur.com/vJ8VaZi.png" group-title="Turkey",DREAM TURK (7)
@@ -143,8 +135,6 @@ https://vavoo.to/live2/play3/712098411.m3u8
 https://vavoo.to/live2/play3/2625879722.m3u8
 #EXTINF:-1 tvg-id="ElifinDusleri.tr" tvg-name="ELIFIN DUSLERI (7)" tvg-logo="" group-title="Turkey",ELIFIN DUSLERI (7)
 https://vavoo.to/live2/play3/2406323623.m3u8
-#EXTINF:-1 tvg-id="EnoAksiyon1.tr" tvg-name="ENO AKSIYON 1 (7)" tvg-logo="" group-title="Turkey",ENO AKSIYON 1 (7)
-https://vavoo.to/live2/play3/633768195.m3u8
 #EXTINF:-1 tvg-id="EnoVizyon11.tr" tvg-name="ENO VIZYON 11 (7)" tvg-logo="" group-title="Turkey",ENO VIZYON 11 (7)
 https://vavoo.to/live2/play3/1545196944.m3u8
 #EXTINF:-1 tvg-id="EnoVizyon12.tr" tvg-name="ENO VIZYON 12 (7)" tvg-logo="" group-title="Turkey",ENO VIZYON 12 (7)
@@ -153,16 +143,10 @@ https://vavoo.to/live2/play3/465153856.m3u8
 https://vavoo.to/live2/play3/2499369696.m3u8
 #EXTINF:-1 tvg-id="EnoVizyon15.tr" tvg-name="ENO VIZYON 15 (7)" tvg-logo="" group-title="Turkey",ENO VIZYON 15 (7)
 https://vavoo.to/live2/play3/2845406032.m3u8
-#EXTINF:-1 tvg-id="EnoVizyon3.tr" tvg-name="ENO VIZYON 3 (7)" tvg-logo="" group-title="Turkey",ENO VIZYON 3 (7)
-https://vavoo.to/live2/play3/251061611.m3u8
 #EXTINF:-1 tvg-id="EnoVizyon5.tr" tvg-name="ENO VIZYON 5 (7)" tvg-logo="" group-title="Turkey",ENO VIZYON 5 (7)
 https://vavoo.to/live2/play3/2176192715.m3u8
-#EXTINF:-1 tvg-id="EnoVizyon7.tr" tvg-name="ENO VIZYON 7 (7)" tvg-logo="" group-title="Turkey",ENO VIZYON 7 (7)
-https://vavoo.to/live2/play3/4218831787.m3u8
 #EXTINF:-1 tvg-id="EnoWestern.tr" tvg-name="ENO WESTERN (7)" tvg-logo="" group-title="Turkey",ENO WESTERN (7)
 https://vavoo.to/live2/play3/1134525301.m3u8
-#EXTINF:-1 tvg-id="ESTV.tr" tvg-name="ES TV (ESKISEHIR) (7)" tvg-logo="https://i.imgur.com/epAEBrp.png" group-title="Turkey",ES TV (ESKISEHIR) (7)
-https://vavoo.to/live2/play3/2207104549.m3u8
 #EXTINF:-1 tvg-id="EuroD.tr" tvg-name="EURO D (7)" tvg-logo="https://i.imgur.com/x9kHsXo.png" group-title="Turkey",EURO D (7)
 https://vavoo.to/live2/play3/2784530383.m3u8
 #EXTINF:-1 tvg-id="EuroStar.tr" tvg-name="EURO STAR (7)" tvg-logo="https://i.imgur.com/kb165Ot.png" group-title="Turkey",EURO STAR (7)
@@ -189,6 +173,8 @@ https://vavoo.to/live2/play3/3800695404.m3u8
 https://vavoo.to/live2/play3/1540748539.m3u8
 #EXTINF:-1 tvg-id="FilmboxAksiyon.tr" tvg-name="FILMBOX AKSIYON (7)" tvg-logo="" group-title="Turkey",FILMBOX AKSIYON (7)
 https://vavoo.to/live2/play3/1130352730.m3u8
+#EXTINF:-1 tvg-id="FilmboxFantastic.tr" tvg-name="FILMBOX FANTASTIC (7)" tvg-logo="" group-title="Turkey",FILMBOX FANTASTIC (7)
+https://vavoo.to/live2/play3/2267707661.m3u8
 #EXTINF:-1 tvg-id="FilmboxKadirInanir.tr" tvg-name="FILMBOX KADIR INANIR (7)" tvg-logo="" group-title="Turkey",FILMBOX KADIR INANIR (7)
 https://vavoo.to/live2/play3/3268085547.m3u8
 #EXTINF:-1 tvg-id="Filmbox.tr" tvg-name="FILMBOX+ (7)" tvg-logo="" group-title="Turkey",FILMBOX+ (7)
@@ -199,8 +185,6 @@ https://vavoo.to/live2/play3/1498459094.m3u8
 https://vavoo.to/live2/play3/2851147991.m3u8
 #EXTINF:-1 tvg-id="GalatasarayTV.tr" tvg-name="GALATASARAY TV (7)" tvg-logo="/live2/logo/338831283.png" group-title="Turkey",GALATASARAY TV (7)
 https://vavoo.to/live2/play3/338831283.m3u8
-#EXTINF:-1 tvg-id="GSTV.tr" tvg-name="GS TV (7)" tvg-logo="https://i.imgur.com/fC3KuwT.jpg" group-title="Turkey",GS TV (7)
-https://vavoo.to/live2/play3/4240429325.m3u8
 #EXTINF:-1 tvg-id="Guneydogu.tr" tvg-name="GUNEYDOGU (7)" tvg-logo="" group-title="Turkey",GUNEYDOGU (7)
 https://vavoo.to/live2/play3/454047044.m3u8
 #EXTINF:-1 tvg-id="HaberGlobal.tr" tvg-name="HABER GLOBAL (7)" tvg-logo="https://i.imgur.com/fu6XeGS.png" group-title="Turkey",HABER GLOBAL (7)
@@ -243,18 +227,22 @@ https://vavoo.to/live2/play3/1831675683.m3u8
 https://vavoo.to/live2/play3/813831557.m3u8
 #EXTINF:-1 tvg-id="KanalV.tr" tvg-name="KANAL V (7)" tvg-logo="https://i.imgur.com/7RNjTno.png" group-title="Turkey",KANAL V (7)
 https://vavoo.to/live2/play3/401437763.m3u8
-#EXTINF:-1 tvg-id="KardelenTV.tr" tvg-name="KARDELEN TV (7)" tvg-logo="https://i.imgur.com/0RATxcN.png" group-title="Turkey",KARDELEN TV (7)
-https://vavoo.to/live2/play3/1198414561.m3u8
 #EXTINF:-1 tvg-id="Keloglan.tr" tvg-name="KELOGLAN (7)" tvg-logo="" group-title="Turkey",KELOGLAN (7)
 https://vavoo.to/live2/play3/750698535.m3u8
+#EXTINF:-1 tvg-id="KentTurk.tr" tvg-name="KENT TURK (7)" tvg-logo="https://i.imgur.com/FQKPjsm.png" group-title="Turkey",KENT TURK (7)
+https://vavoo.to/live2/play3/704689787.m3u8
+#EXTINF:-1 tvg-id="KonTV.tr" tvg-name="KON TV (7)" tvg-logo="https://i.imgur.com/ex67TP8.png" group-title="Turkey",KON TV (7)
+https://vavoo.to/live2/play3/1587995854.m3u8
 #EXTINF:-1 tvg-id="KoyTV.tr" tvg-name="KOY TV (7)" tvg-logo="https://i.imgur.com/RcjEHAG.png" group-title="Turkey",KOY TV (7)
 https://vavoo.to/live2/play3/685300988.m3u8
-#EXTINF:-1 tvg-id="KralPop.tr" tvg-name="KRAL POP (7)" tvg-logo="" group-title="Turkey",KRAL POP (7)
-https://vavoo.to/live2/play3/4169838993.m3u8
 #EXTINF:-1 tvg-id="KralSakir.tr" tvg-name="KRAL SAKIR (7)" tvg-logo="" group-title="Turkey",KRAL SAKIR (7)
 https://vavoo.to/live2/play3/1578872642.m3u8
+#EXTINF:-1 tvg-id="KralTV.tr" tvg-name="KRAL TV (7)" tvg-logo="https://i.imgur.com/GeEDOPN.png" group-title="Turkey",KRAL TV (7)
+https://vavoo.to/live2/play3/1131281902.m3u8
 #EXTINF:-1 tvg-id="KrtTv.tr" tvg-name="KRT TV (7)" tvg-logo="" group-title="Turkey",KRT TV (7)
 https://vavoo.to/live2/play3/3998379019.m3u8
+#EXTINF:-1 tvg-id="KudusTV.tr" tvg-name="KUDUS TV (7)" tvg-logo="https://i.imgur.com/lwRA84B.png" group-title="Turkey",KUDUS TV (7)
+https://vavoo.to/live2/play3/522050268.m3u8
 #EXTINF:-1 tvg-id="KukuliTv.tr" tvg-name="KUKULI TV (7)" tvg-logo="" group-title="Turkey",KUKULI TV (7)
 https://vavoo.to/live2/play3/354256147.m3u8
 #EXTINF:-1 tvg-id="LalegulTV.tr" tvg-name="LALEGUL TV (7)" tvg-logo="https://i.imgur.com/wwCysFs.png" group-title="Turkey",LALEGUL TV (7)
@@ -311,6 +299,8 @@ https://vavoo.to/live2/play3/1647886571.m3u8
 https://vavoo.to/live2/play3/2939972073.m3u8
 #EXTINF:-1 tvg-id="Pisi.tr" tvg-name="PISI (7)" tvg-logo="" group-title="Turkey",PISI (7)
 https://vavoo.to/live2/play3/3728165823.m3u8
+#EXTINF:-1 tvg-id="Power.tr" tvg-name="POWER (7)" tvg-logo="" group-title="Turkey",POWER (7)
+https://vavoo.to/live2/play3/198132618.m3u8
 #EXTINF:-1 tvg-id="PowerTurk.tr" tvg-name="POWER TURK (7)" tvg-logo="" group-title="Turkey",POWER TURK (7)
 https://vavoo.to/live2/play3/538668348.m3u8
 #EXTINF:-1 tvg-id="Rehber.tr" tvg-name="REHBER (7)" tvg-logo="" group-title="Turkey",REHBER (7)
@@ -365,36 +355,32 @@ https://vavoo.to/live2/play3/257449668.m3u8
 https://vavoo.to/live2/play3/1617719941.m3u8
 #EXTINF:-1 tvg-id="SinemaYerli1.tr" tvg-name="SINEMA YERLI 1 (7)" tvg-logo="" group-title="Turkey",SINEMA YERLI 1 (7)
 https://vavoo.to/live2/play3/2484805699.m3u8
+#EXTINF:-1 tvg-id="SinemaxComedi.tr" tvg-name="SINEMAX COMEDI (7)" tvg-logo="" group-title="Turkey",SINEMAX COMEDI (7)
+https://vavoo.to/live2/play3/846127862.m3u8
 #EXTINF:-1 tvg-id="SinemaxDrama.tr" tvg-name="SINEMAX DRAMA (7)" tvg-logo="" group-title="Turkey",SINEMAX DRAMA (7)
 https://vavoo.to/live2/play3/2789249461.m3u8
-#EXTINF:-1 tvg-id="SinemaxFamily.tr" tvg-name="SINEMAX FAMILY (7)" tvg-logo="" group-title="Turkey",SINEMAX FAMILY (7)
-https://vavoo.to/live2/play3/1469484475.m3u8
 #EXTINF:-1 tvg-id="SinemaxTurk.tr" tvg-name="SINEMAX TURK (7)" tvg-logo="" group-title="Turkey",SINEMAX TURK (7)
 https://vavoo.to/live2/play3/4201568953.m3u8
-#EXTINF:-1 tvg-id="Sinevizyon1.tr" tvg-name="SINEVIZYON 1 (7)" tvg-logo="" group-title="Turkey",SINEVIZYON 1 (7)
-https://vavoo.to/live2/play3/3562169936.m3u8
 #EXTINF:-1 tvg-id="Sinevizyon5.tr" tvg-name="SINEVIZYON 5 (7)" tvg-logo="" group-title="Turkey",SINEVIZYON 5 (7)
 https://vavoo.to/live2/play3/567459984.m3u8
+#EXTINF:-1 tvg-id="SinevizyonTurk2.tr" tvg-name="SINEVIZYON TURK 2 (7)" tvg-logo="" group-title="Turkey",SINEVIZYON TURK 2 (7)
+https://vavoo.to/live2/play3/1233464949.m3u8
 #EXTINF:-1 tvg-id="SinevizyonTurk5.tr" tvg-name="SINEVIZYON TURK 5 (7)" tvg-logo="" group-title="Turkey",SINEVIZYON TURK 5 (7)
 https://vavoo.to/live2/play3/4221956709.m3u8
 #EXTINF:-1 tvg-id="SinevizyonTurk7.tr" tvg-name="SINEVIZYON TURK 7 (7)" tvg-logo="" group-title="Turkey",SINEVIZYON TURK 7 (7)
 https://vavoo.to/live2/play3/2170921221.m3u8
+#EXTINF:-1 tvg-id="SinevizyonTurk9.tr" tvg-name="SINEVIZYON TURK 9 (7)" tvg-logo="" group-title="Turkey",SINEVIZYON TURK 9 (7)
+https://vavoo.to/live2/play3/1045765988.m3u8
 #EXTINF:-1 tvg-id="SirinlerTv.tr" tvg-name="SIRINLER TV (7)" tvg-logo="" group-title="Turkey",SIRINLER TV (7)
 https://vavoo.to/live2/play3/1766241745.m3u8
 #EXTINF:-1 tvg-id="SmartCocuk.tr" tvg-name="SMART COCUK (7)" tvg-logo="" group-title="Turkey",SMART COCUK (7)
 https://vavoo.to/live2/play3/4277750275.m3u8
 #EXTINF:-1 tvg-id="SmartSpor1.tr" tvg-name="SMART SPOR 1 (7)" tvg-logo="" group-title="Turkey",SMART SPOR 1 (7)
 https://vavoo.to/live2/play3/4137962062.m3u8
-#EXTINF:-1 tvg-id="SporSmart1.tr" tvg-name="SPOR SMART 1 (7)" tvg-logo="" group-title="Turkey",SPOR SMART 1 (7)
-https://vavoo.to/live2/play3/3278735965.m3u8
 #EXTINF:-1 tvg-id="SporSmart2.tr" tvg-name="SPOR SMART 2 (7)" tvg-logo="https://i.imgur.com/qyUKCUa.png" group-title="Turkey",SPOR SMART 2 (7)
 https://vavoo.to/live2/play3/2228088973.m3u8
 #EXTINF:-1 tvg-id="StarTV.tr" tvg-name="STAR TV (7)" tvg-logo="https://i.imgur.com/9O3DHRB.png" group-title="Turkey",STAR TV (7)
 https://vavoo.to/live2/play3/863472446.m3u8
-#EXTINF:-1 tvg-id="Tay.tr" tvg-name="TAY (7)" tvg-logo="" group-title="Turkey",TAY (7)
-https://vavoo.to/live2/play3/2927324913.m3u8
-#EXTINF:-1 tvg-id="Tele1.tr" tvg-name="TELE 1 (7)" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/4/43/Tele1_logosu.png" group-title="Turkey",TELE 1 (7)
-https://vavoo.to/live2/play3/1025979520.m3u8
 #EXTINF:-1 tvg-id="Tempo.tr" tvg-name="TEMPO (7)" tvg-logo="" group-title="Turkey",TEMPO (7)
 https://vavoo.to/live2/play3/3475377621.m3u8
 #EXTINF:-1 tvg-id="tv2.tr" tvg-name="TEVE 2 (7)" tvg-logo="https://i.imgur.com/rsoSLih.png" group-title="Turkey",TEVE 2 (7)
@@ -427,8 +413,6 @@ https://vavoo.to/live2/play3/3465087001.m3u8
 https://vavoo.to/live2/play3/115261333.m3u8
 #EXTINF:-1 tvg-id="TRT2.tr" tvg-name="TRT 2 (7)" tvg-logo="https://i.imgur.com/iOCQdyD.png" group-title="Turkey",TRT 2 (7)
 https://vavoo.to/live2/play3/1098827077.m3u8
-#EXTINF:-1 tvg-id="TRTAvaz.tr" tvg-name="TRT AVAZ (7)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TRT_Avaz_logo.svg/960px-TRT_Avaz_logo.svg.png" group-title="Turkey",TRT AVAZ (7)
-https://vavoo.to/live2/play3/4076672974.m3u8
 #EXTINF:-1 tvg-id="TRTBelgesel.tr" tvg-name="TRT BELGESEL (7)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/TRT_Belgesel_logo_%282019-%29.svg/960px-TRT_Belgesel_logo_%282019-%29.svg.png" group-title="Turkey",TRT BELGESEL (7)
 https://vavoo.to/live2/play3/2439012215.m3u8
 #EXTINF:-1 tvg-id="TRTCocuk.tr" tvg-name="TRT COCUK (7)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/TRT_%C3%87ocuk_logo_%282021%29.svg/960px-TRT_%C3%87ocuk_logo_%282021%29.svg.png" group-title="Turkey",TRT COCUK (7)
@@ -441,8 +425,6 @@ https://vavoo.to/live2/play3/2287658033.m3u8
 https://vavoo.to/live2/play3/17020398.m3u8
 #EXTINF:-1 tvg-id="TRTHaber.tr" tvg-name="TRT HABER (7)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/TRT_Haber_Eyl%C3%BCl_2020_Logo.svg/960px-TRT_Haber_Eyl%C3%BCl_2020_Logo.svg.png" group-title="Turkey",TRT HABER (7)
 https://vavoo.to/live2/play3/1890976041.m3u8
-#EXTINF:-1 tvg-id="TRTKurdi.tr" tvg-name="TRT KURDI (7)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/TRT_Kurd%C3%AE_logo.svg/960px-TRT_Kurd%C3%AE_logo.svg.png" group-title="Turkey",TRT KURDI (7)
-https://vavoo.to/live2/play3/175696837.m3u8
 #EXTINF:-1 tvg-id="TRTMuzik.tr" tvg-name="TRT MUZIK (7)" tvg-logo="https://i.imgur.com/JgUzRH8.png" group-title="Turkey",TRT MUZIK (7)
 https://vavoo.to/live2/play3/2362678422.m3u8
 #EXTINF:-1 tvg-id="TRTSpor.tr" tvg-name="TRT SPOR (7)" tvg-logo="https://i.imgur.com/6tv0zxh.png" group-title="Turkey",TRT SPOR (7)
@@ -489,8 +471,6 @@ https://vavoo.to/live2/play3/1785479914.m3u8
 https://vavoo.to/live2/play3/1515686371.m3u8
 #EXTINF:-1 tvg-id="Vizyon58.tr" tvg-name="VIZYON 58 (7)" tvg-logo="" group-title="Turkey",VIZYON 58 (7)
 https://vavoo.to/live2/play3/1283602496.m3u8
-#EXTINF:-1 tvg-id="Vizyon58TvSivas.tr" tvg-name="VIZYON 58 TV SIVAS (7)" tvg-logo="" group-title="Turkey",VIZYON 58 TV SIVAS (7)
-https://vavoo.to/live2/play3/2278118654.m3u8
 #EXTINF:-1 tvg-id="VuslatTV.tr" tvg-name="VUSLAT TV (7)" tvg-logo="https://i.imgur.com/5AiUlIJ.png" group-title="Turkey",VUSLAT TV (7)
 https://vavoo.to/live2/play3/1061752758.m3u8
 #EXTINF:-1 tvg-id="YabanTV.tr" tvg-name="YABAN TV (7)" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/thumb/3/38/Yabantv_logo.png/960px-Yabantv_logo.png" group-title="Turkey",YABAN TV (7)
@@ -525,36 +505,26 @@ https://vavoo.to/live2/play3/511738384.m3u8
 https://vavoo.to/live2/play3/2853730703.m3u8
 #EXTINF:-1 tvg-id="Arkadag.tr" tvg-name="ARKADAG (6)" tvg-logo="/live2/logo/3293739828.png" group-title="Turkey",ARKADAG (6)
 https://vavoo.to/live2/play3/3293739828.m3u8
-#EXTINF:-1 tvg-id="beINBoxOffice1.tr" tvg-name="BEIN BOX OFFICE 1 (6)" tvg-logo="/live2/logo/2930746102.png" group-title="Turkey",BEIN BOX OFFICE 1 (6)
-https://vavoo.to/live2/play3/2930746102.m3u8
-#EXTINF:-1 tvg-id="beINMoviesAction2.tr" tvg-name="BEIN MOVIES ACTION 2 (6)" tvg-logo="/live2/logo/2617318386.png" group-title="Turkey",BEIN MOVIES ACTION 2 (6)
-https://vavoo.to/live2/play3/2617318386.m3u8
-#EXTINF:-1 tvg-id="BeinSeries2.tr" tvg-name="BEIN SERIES 2 (6)" tvg-logo="/live2/logo/3308693738.png" group-title="Turkey",BEIN SERIES 2 (6)
-https://vavoo.to/live2/play3/3308693738.m3u8
+#EXTINF:-1 tvg-id="BabyTv.tr" tvg-name="BABY TV (6)" tvg-logo="/live2/logo/3820420855.png" group-title="Turkey",BABY TV (6)
+https://vavoo.to/live2/play3/3820420855.m3u8
+#EXTINF:-1 tvg-id="beINBoxOffice2.tr" tvg-name="BEIN BOX OFFICE 2 (6)" tvg-logo="/live2/logo/3910129702.png" group-title="Turkey",BEIN BOX OFFICE 2 (6)
+https://vavoo.to/live2/play3/3910129702.m3u8
+#EXTINF:-1 tvg-id="beINBoxOffice3.tr" tvg-name="BEIN BOX OFFICE 3 (6)" tvg-logo="/live2/logo/3564106134.png" group-title="Turkey",BEIN BOX OFFICE 3 (6)
+https://vavoo.to/live2/play3/3564106134.m3u8
+#EXTINF:-1 tvg-id="beINMoviesPremiere2.tr" tvg-name="BEIN MOVIES PREMIERE 2 (6)" tvg-logo="/live2/logo/2244069093.png" group-title="Turkey",BEIN MOVIES PREMIERE 2 (6)
+https://vavoo.to/live2/play3/2244069093.m3u8
 #EXTINF:-1 tvg-id="BeinSports1.tr" tvg-name="BEIN SPORTS 1 (6)" tvg-logo="/live2/logo/300113394.png" group-title="Turkey",BEIN SPORTS 1 (6)
 https://vavoo.to/live2/play3/300113394.m3u8
-#EXTINF:-1 tvg-id="BeinSports3.tr" tvg-name="BEIN SPORTS 3 (6)" tvg-logo="/live2/logo/1797459602.png" group-title="Turkey",BEIN SPORTS 3 (6)
-https://vavoo.to/live2/play3/1797459602.m3u8
-#EXTINF:-1 tvg-id="BeinSports4.tr" tvg-name="BEIN SPORTS 4 (6)" tvg-logo="/live2/logo/3640906370.png" group-title="Turkey",BEIN SPORTS 4 (6)
-https://vavoo.to/live2/play3/3640906370.m3u8
-#EXTINF:-1 tvg-id="BeyazTV.tr" tvg-name="BEYAZ TV (6)" tvg-logo="/live2/logo/3418237531.png" group-title="Turkey",BEYAZ TV (6)
-https://vavoo.to/live2/play3/3418237531.m3u8
 #EXTINF:-1 tvg-id="BiKanal.tr" tvg-name="BI KANAL (6)" tvg-logo="https://www.bikanal.com/frontend/img/logo.webp" group-title="Turkey",BI KANAL (6)
 https://vavoo.to/live2/play3/3720714910.m3u8
 #EXTINF:-1 tvg-id="BirTV.tr" tvg-name="BIR TV (6)" tvg-logo="/live2/logo/2540770089.png" group-title="Turkey",BIR TV (6)
 https://vavoo.to/live2/play3/2540770089.m3u8
-#EXTINF:-1 tvg-id="Brt1.tr" tvg-name="BRT 1 (6)" tvg-logo="/live2/logo/2793254316.png" group-title="Turkey",BRT 1 (6)
-https://vavoo.to/live2/play3/2793254316.m3u8
 #EXTINF:-1 tvg-id="BRTV.tr" tvg-name="BRTV (6)" tvg-logo="/live2/logo/134086061.png" group-title="Turkey",BRTV (6)
 https://vavoo.to/live2/play3/134086061.m3u8
 #EXTINF:-1 tvg-id="Caillou.tr" tvg-name="CAILLOU (6)" tvg-logo="/live2/logo/4136709820.png" group-title="Turkey",CAILLOU (6)
 https://vavoo.to/live2/play3/4136709820.m3u8
-#EXTINF:-1 tvg-id="CanTV.tr" tvg-name="CAN TV (6)" tvg-logo="/live2/logo/3900702315.png" group-title="Turkey",CAN TV (6)
-https://vavoo.to/live2/play3/3900702315.m3u8
 #EXTINF:-1 tvg-id="Cartoonito.tr" tvg-name="CARTOONITO (6)" tvg-logo="" group-title="Turkey",CARTOONITO (6)
 https://vavoo.to/live2/play3/178755989.m3u8
-#EXTINF:-1 tvg-id="CiftciTV.tr" tvg-name="CIFTCI TV (6)" tvg-logo="/live2/logo/3124431103.png" group-title="Turkey",CIFTCI TV (6)
-https://vavoo.to/live2/play3/3124431103.m3u8
 #EXTINF:-1 tvg-id="Cine1.tr" tvg-name="CINE 1 (6)" tvg-logo="https://www.cine1.com.tr/img/cine1loogo.png" group-title="Turkey",CINE 1 (6)
 https://vavoo.to/live2/play3/831052731.m3u8
 #EXTINF:-1 tvg-id="Cosmosports.tr" tvg-name="COSMOSPORTS (6)" tvg-logo="" group-title="Turkey",COSMOSPORTS (6)
@@ -569,6 +539,10 @@ https://vavoo.to/live2/play3/4022359276.m3u8
 https://vavoo.to/live2/play3/1072972009.m3u8
 #EXTINF:-1 tvg-id="DiyarTV.tr" tvg-name="DIYAR TV (6)" tvg-logo="https://i.imgur.com/qWkHjRA.png" group-title="Turkey",DIYAR TV (6)
 https://vavoo.to/live2/play3/4252763849.m3u8
+#EXTINF:-1 tvg-id="DiziSmartMax.tr" tvg-name="DIZISMART MAX (6)" tvg-logo="/live2/logo/1165201807.png" group-title="Turkey",DIZISMART MAX (6)
+https://vavoo.to/live2/play3/1165201807.m3u8
+#EXTINF:-1 tvg-id="DiziSmartPremium.tr" tvg-name="DIZISMART PREMIUM (6)" tvg-logo="/live2/logo/1195429280.png" group-title="Turkey",DIZISMART PREMIUM (6)
+https://vavoo.to/live2/play3/1195429280.m3u8
 #EXTINF:-1 tvg-id="DMAX.tr" tvg-name="DMAX (6)" tvg-logo="/live2/logo/3157210436.png" group-title="Turkey",DMAX (6)
 https://vavoo.to/live2/play3/3157210436.m3u8
 #EXTINF:-1 tvg-id="Docuscreen.tr" tvg-name="DOCUSCREEN (6)" tvg-logo="" group-title="Turkey",DOCUSCREEN (6)
@@ -585,32 +559,30 @@ https://vavoo.to/live2/play3/3751527622.m3u8
 https://vavoo.to/live2/play3/2154492528.m3u8
 #EXTINF:-1 tvg-id="EkinTurk.tr" tvg-name="EKIN TURK (6)" tvg-logo="/live2/logo/666401379.png" group-title="Turkey",EKIN TURK (6)
 https://vavoo.to/live2/play3/666401379.m3u8
+#EXTINF:-1 tvg-id="EkolTv.tr" tvg-name="EKOL TV (6)" tvg-logo="/live2/logo/414950309.png" group-title="Turkey",EKOL TV (6)
+https://vavoo.to/live2/play3/414950309.m3u8
 #EXTINF:-1 tvg-id="EnoAnimasyon.tr" tvg-name="ENO ANIMASYON (6)" tvg-logo="" group-title="Turkey",ENO ANIMASYON (6)
 https://vavoo.to/live2/play3/659694487.m3u8
-#EXTINF:-1 tvg-id="EnoWestern.tr" tvg-name="ENO WESTERN (6)" tvg-logo="" group-title="Turkey",ENO WESTERN (6)
-https://vavoo.to/live2/play3/1329952795.m3u8
 #EXTINF:-1 tvg-id="ErcisTv.tr" tvg-name="ERCIS TV (6)" tvg-logo="/live2/logo/2901457550.png" group-title="Turkey",ERCIS TV (6)
 https://vavoo.to/live2/play3/2901457550.m3u8
-#EXTINF:-1 tvg-id="ERTV.tr" tvg-name="ERTV (6)" tvg-logo="/live2/logo/221836468.png" group-title="Turkey",ERTV (6)
-https://vavoo.to/live2/play3/221836468.m3u8
-#EXTINF:-1 tvg-id="ErzurumWebTV.tr" tvg-name="ERZURUM WEB TV (6)" tvg-logo="https://i.imgur.com/HF7N4Li.png" group-title="Turkey",ERZURUM WEB TV (6)
-https://vavoo.to/live2/play3/1736962708.m3u8
+#EXTINF:-1 tvg-id="ESTV.tr" tvg-name="ES TV (ESKISEHIR) (6)" tvg-logo="/live2/logo/1670462361.png" group-title="Turkey",ES TV (ESKISEHIR) (6)
+https://vavoo.to/live2/play3/1670462361.m3u8
 #EXTINF:-1 tvg-id="ETVKayseri.tr" tvg-name="ETV KAYSERI (6)" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_msPtG6zfPKIJIIdvG4dehXLoVoXcHM2-2HL9YxsNYzGQ=s512-c-k-c0x00ffffff-no-rj" group-title="Turkey",ETV KAYSERI (6)
 https://vavoo.to/live2/play3/1218353983.m3u8
 #EXTINF:-1 tvg-id="ETVManisa.tr" tvg-name="ETV MANISA (6)" tvg-logo="https://i.ibb.co/QKXtdkz/sOd3INg.png" group-title="Turkey",ETV MANISA (6)
 https://vavoo.to/live2/play3/2024954002.m3u8
-#EXTINF:-1 tvg-id="EuroD.tr" tvg-name="EURO D (6)" tvg-logo="/live2/logo/3358854668.png" group-title="Turkey",EURO D (6)
-https://vavoo.to/live2/play3/3358854668.m3u8
+#EXTINF:-1 tvg-id="ExxenSports1.tr" tvg-name="EXXEN SPORTS 1 (6)" tvg-logo="" group-title="Turkey",EXXEN SPORTS 1 (6)
+https://vavoo.to/live2/play3/1188258066.m3u8
+#EXTINF:-1 tvg-id="FBTV.tr" tvg-name="FB TV (6)" tvg-logo="/live2/logo/615308601.png" group-title="Turkey",FB TV (6)
+https://vavoo.to/live2/play3/615308601.m3u8
 #EXTINF:-1 tvg-id="FinestTv.tr" tvg-name="FINEST TV (6)" tvg-logo="" group-title="Turkey",FINEST TV (6)
 https://vavoo.to/live2/play3/2663765748.m3u8
-#EXTINF:-1 tvg-id="FlashHaberTV.tr" tvg-name="FLASH HABER TV (6)" tvg-logo="/live2/logo/3806979011.png" group-title="Turkey",FLASH HABER TV (6)
-https://vavoo.to/live2/play3/3806979011.m3u8
+#EXTINF:-1 tvg-id="FlashTV.tr" tvg-name="FLASH TV (6)" tvg-logo="https://i.imgur.com/L0NHKBM.png" group-title="Turkey",FLASH TV (6)
+https://vavoo.to/live2/play3/992260636.m3u8
 #EXTINF:-1 tvg-id="FMTV.tr" tvg-name="FM TV (6)" tvg-logo="/live2/logo/4253863829.png" group-title="Turkey",FM TV (6)
 https://vavoo.to/live2/play3/4253863829.m3u8
 #EXTINF:-1 tvg-id="FortunaTV.tr" tvg-name="FORTUNA TV (6)" tvg-logo="https://i.imgur.com/ZbUSlOC.png" group-title="Turkey",FORTUNA TV (6)
 https://vavoo.to/live2/play3/4192931907.m3u8
-#EXTINF:-1 tvg-id="FX.tr" tvg-name="FX (6)" tvg-logo="/live2/logo/3821433649.png" group-title="Turkey",FX (6)
-https://vavoo.to/live2/play3/3821433649.m3u8
 #EXTINF:-1 tvg-id="GrtTv.tr" tvg-name="GRT TV (6)" tvg-logo="/live2/logo/2577534278.png" group-title="Turkey",GRT TV (6)
 https://vavoo.to/live2/play3/2577534278.m3u8
 #EXTINF:-1 tvg-id="GuneydoguTV.tr" tvg-name="GUNEYDOGU TV (6)" tvg-logo="/live2/logo/3302625312.png" group-title="Turkey",GUNEYDOGU TV (6)
@@ -623,26 +595,22 @@ https://vavoo.to/live2/play3/2923004946.m3u8
 https://vavoo.to/live2/play3/1602719314.m3u8
 #EXTINF:-1 tvg-id="IcelTV.tr" tvg-name="ICEL TV (6)" tvg-logo="/live2/logo/2488859400.png" group-title="Turkey",ICEL TV (6)
 https://vavoo.to/live2/play3/2488859400.m3u8
-#EXTINF:-1 tvg-id="InvestigationDiscovery.tr" tvg-name="INVESTIGATION DISCOVERY (6)" tvg-logo="/live2/logo/1372455233.png" group-title="Turkey",INVESTIGATION DISCOVERY (6)
-https://vavoo.to/live2/play3/1372455233.m3u8
 #EXTINF:-1 tvg-id="KadirgaTV.tr" tvg-name="KADIRGA TV (6)" tvg-logo="/live2/logo/2093940826.png" group-title="Turkey",KADIRGA TV (6)
 https://vavoo.to/live2/play3/2093940826.m3u8
-#EXTINF:-1 tvg-id="Kanal12.tr" tvg-name="KANAL 12 (6)" tvg-logo="/live2/logo/2917371409.png" group-title="Turkey",KANAL 12 (6)
-https://vavoo.to/live2/play3/2917371409.m3u8
 #EXTINF:-1 tvg-id="Kanal23.tr" tvg-name="KANAL 23 (6)" tvg-logo="/live2/logo/370660623.png" group-title="Turkey",KANAL 23 (6)
 https://vavoo.to/live2/play3/370660623.m3u8
+#EXTINF:-1 tvg-id="Kanal3.tr" tvg-name="KANAL 3 (6)" tvg-logo="/live2/logo/1558612099.png" group-title="Turkey",KANAL 3 (6)
+https://vavoo.to/live2/play3/1558612099.m3u8
 #EXTINF:-1 tvg-id="Kanal32.tr" tvg-name="KANAL 32 (6)" tvg-logo="/live2/logo/3760926490.png" group-title="Turkey",KANAL 32 (6)
 https://vavoo.to/live2/play3/3760926490.m3u8
-#EXTINF:-1 tvg-id="Kanal33.tr" tvg-name="KANAL 33 (6)" tvg-logo="/live2/logo/3712681642.png" group-title="Turkey",KANAL 33 (6)
-https://vavoo.to/live2/play3/3712681642.m3u8
-#EXTINF:-1 tvg-id="Kanal34.tr" tvg-name="KANAL 34 (6)" tvg-logo="/live2/logo/1869339322.png" group-title="Turkey",KANAL 34 (6)
-https://vavoo.to/live2/play3/1869339322.m3u8
-#EXTINF:-1 tvg-id="Kanal7Avrupa.tr" tvg-name="KANAL 7 AVRUPA (6)" tvg-logo="/live2/logo/916532487.png" group-title="Turkey",KANAL 7 AVRUPA (6)
-https://vavoo.to/live2/play3/916532487.m3u8
+#EXTINF:-1 tvg-id="Kanal7.tr" tvg-name="KANAL 7 (6)" tvg-logo="/live2/logo/2842046019.png" group-title="Turkey",KANAL 7 (6)
+https://vavoo.to/live2/play3/2842046019.m3u8
 #EXTINF:-1 tvg-id="KanalAvrupa.tr" tvg-name="KANAL AVRUPA (6)" tvg-logo="/live2/logo/1096791444.png" group-title="Turkey",KANAL AVRUPA (6)
 https://vavoo.to/live2/play3/1096791444.m3u8
 #EXTINF:-1 tvg-id="KanalB.tr" tvg-name="KANAL B (6)" tvg-logo="/live2/logo/2555658748.png" group-title="Turkey",KANAL B (6)
 https://vavoo.to/live2/play3/2555658748.m3u8
+#EXTINF:-1 tvg-id="KanalD.tr" tvg-name="KANAL D (6)" tvg-logo="/live2/logo/387232860.png" group-title="Turkey",KANAL D (6)
+https://vavoo.to/live2/play3/387232860.m3u8
 #EXTINF:-1 tvg-id="KanalFirat.tr" tvg-name="KANAL FIRAT (6)" tvg-logo="/live2/logo/744021843.png" group-title="Turkey",KANAL FIRAT (6)
 https://vavoo.to/live2/play3/744021843.m3u8
 #EXTINF:-1 tvg-id="KanalHayat.tr" tvg-name="KANAL HAYAT (6)" tvg-logo="/live2/logo/897076110.png" group-title="Turkey",KANAL HAYAT (6)
@@ -655,38 +623,22 @@ https://vavoo.to/live2/play3/2379646637.m3u8
 https://vavoo.to/live2/play3/3962582829.m3u8
 #EXTINF:-1 tvg-id="KibrisGenTv.tr" tvg-name="KIBRIS GENÇ TV (6)" tvg-logo="/live2/logo/3115477419.png" group-title="Turkey",KIBRIS GENÇ TV (6)
 https://vavoo.to/live2/play3/3115477419.m3u8
-#EXTINF:-1 tvg-id="KibrisKanalT.tr" tvg-name="KIBRIS KANAL T (6)" tvg-logo="/live2/logo/506213824.png" group-title="Turkey",KIBRIS KANAL T (6)
-https://vavoo.to/live2/play3/506213824.m3u8
 #EXTINF:-1 tvg-id="KibrisTv.tr" tvg-name="KIBRIS TV (6)" tvg-logo="/live2/logo/631930666.png" group-title="Turkey",KIBRIS TV (6)
 https://vavoo.to/live2/play3/631930666.m3u8
-#EXTINF:-1 tvg-id="KocaeliTV.tr" tvg-name="KOCAELI TV (6)" tvg-logo="/live2/logo/3702528985.png" group-title="Turkey",KOCAELI TV (6)
-https://vavoo.to/live2/play3/3702528985.m3u8
-#EXTINF:-1 tvg-id="KonTV.tr" tvg-name="KON TV (6)" tvg-logo="/live2/logo/862610701.png" group-title="Turkey",KON TV (6)
-https://vavoo.to/live2/play3/862610701.m3u8
 #EXTINF:-1 tvg-id="KonyaOlayTV.tr" tvg-name="KONYA OLAY TV (6)" tvg-logo="https://www.konyaolaytv.com/upload/tema/20230307__5154687762.jpg" group-title="Turkey",KONYA OLAY TV (6)
 https://vavoo.to/live2/play3/578380861.m3u8
-#EXTINF:-1 tvg-id="KralTV.tr" tvg-name="KRAL TV (6)" tvg-logo="/live2/logo/1505032467.png" group-title="Turkey",KRAL TV (6)
-https://vavoo.to/live2/play3/1505032467.m3u8
-#EXTINF:-1 tvg-id="KudusTV.tr" tvg-name="KUDÜS TV (6)" tvg-logo="/live2/logo/3035951797.png" group-title="Turkey",KUDÜS TV (6)
-https://vavoo.to/live2/play3/3035951797.m3u8
 #EXTINF:-1 tvg-id="KoyTV.tr" tvg-name="KÖY TV (6)" tvg-logo="/live2/logo/870320507.png" group-title="Turkey",KÖY TV (6)
 https://vavoo.to/live2/play3/870320507.m3u8
-#EXTINF:-1 tvg-id="LiderHaber.tr" tvg-name="LIDER HABER (6)" tvg-logo="/live2/logo/703698868.png" group-title="Turkey",LIDER HABER (6)
-https://vavoo.to/live2/play3/703698868.m3u8
+#EXTINF:-1 tvg-id="LifeTV.tr" tvg-name="LIFE TV (6)" tvg-logo="/live2/logo/3572490349.png" group-title="Turkey",LIFE TV (6)
+https://vavoo.to/live2/play3/3572490349.m3u8
 #EXTINF:-1 tvg-id="LineTV.tr" tvg-name="LINE TV (6)" tvg-logo="/live2/logo/1865892469.png" group-title="Turkey",LINE TV (6)
 https://vavoo.to/live2/play3/1865892469.m3u8
-#EXTINF:-1 tvg-id="LoveNature.tr" tvg-name="LOVE NATURE (6)" tvg-logo="/live2/logo/2593800839.png" group-title="Turkey",LOVE NATURE (6)
-https://vavoo.to/live2/play3/2593800839.m3u8
 #EXTINF:-1 tvg-id="LuysTV.tr" tvg-name="LUYS TV (6)" tvg-logo="/live2/logo/550515719.png" group-title="Turkey",LUYS TV (6)
 https://vavoo.to/live2/play3/550515719.m3u8
 #EXTINF:-1 tvg-id="LalegulTV.tr" tvg-name="LÂLEGÜL TV (6)" tvg-logo="/live2/logo/1088149850.png" group-title="Turkey",LÂLEGÜL TV (6)
 https://vavoo.to/live2/play3/1088149850.m3u8
 #EXTINF:-1 tvg-id="MTurkTV.tr" tvg-name="M TÜRK TV (6)" tvg-logo="/live2/logo/3755994420.png" group-title="Turkey",M TÜRK TV (6)
 https://vavoo.to/live2/play3/3755994420.m3u8
-#EXTINF:-1 tvg-id="MaviKaradenizTV.tr" tvg-name="MAVI KARADENIZ TV (6)" tvg-logo="/live2/logo/3598877177.png" group-title="Turkey",MAVI KARADENIZ TV (6)
-https://vavoo.to/live2/play3/3598877177.m3u8
-#EXTINF:-1 tvg-id="Max.tr" tvg-name="MAX (6)" tvg-logo="" group-title="Turkey",MAX (6)
-https://vavoo.to/live2/play3/816297220.m3u8
 #EXTINF:-1 tvg-id="Max007.tr" tvg-name="MAX 007 (6)" tvg-logo="" group-title="Turkey",MAX 007 (6)
 https://vavoo.to/live2/play3/2857813786.m3u8
 #EXTINF:-1 tvg-id="MaxAksiyon.tr" tvg-name="MAX AKSIYON (6)" tvg-logo="" group-title="Turkey",MAX AKSIYON (6)
@@ -703,6 +655,12 @@ https://vavoo.to/live2/play3/3268174995.m3u8
 https://vavoo.to/live2/play3/3560159368.m3u8
 #EXTINF:-1 tvg-id="MaxPremier.tr" tvg-name="MAX PREMIER (6)" tvg-logo="" group-title="Turkey",MAX PREMIER (6)
 https://vavoo.to/live2/play3/858266837.m3u8
+#EXTINF:-1 tvg-id="MaxStarWars.tr" tvg-name="MAX STAR WARS (6)" tvg-logo="" group-title="Turkey",MAX STAR WARS (6)
+https://vavoo.to/live2/play3/1921170824.m3u8
+#EXTINF:-1 tvg-id="MaxTurk.tr" tvg-name="MAX TURK (6)" tvg-logo="" group-title="Turkey",MAX TURK (6)
+https://vavoo.to/live2/play3/1222272481.m3u8
+#EXTINF:-1 tvg-id="MaxVizyon.tr" tvg-name="MAX VIZYON (6)" tvg-logo="" group-title="Turkey",MAX VIZYON (6)
+https://vavoo.to/live2/play3/101690970.m3u8
 #EXTINF:-1 tvg-id="MaxVizyon1.tr" tvg-name="MAX VIZYON 1 (6)" tvg-logo="" group-title="Turkey",MAX VIZYON 1 (6)
 https://vavoo.to/live2/play3/3792548191.m3u8
 #EXTINF:-1 tvg-id="MaxVizyon2.tr" tvg-name="MAX VIZYON 2 (6)" tvg-logo="" group-title="Turkey",MAX VIZYON 2 (6)
@@ -713,26 +671,18 @@ https://vavoo.to/live2/play3/720191023.m3u8
 https://vavoo.to/live2/play3/523018472.m3u8
 #EXTINF:-1 tvg-id="McEu.tr" tvg-name="MC EU (6)" tvg-logo="/live2/logo/3849971860.png" group-title="Turkey",MC EU (6)
 https://vavoo.to/live2/play3/3849971860.m3u8
+#EXTINF:-1 tvg-id="MedMuzik.tr" tvg-name="MED MUZIK (6)" tvg-logo="/live2/logo/1861216008.png" group-title="Turkey",MED MUZIK (6)
+https://vavoo.to/live2/play3/1861216008.m3u8
 #EXTINF:-1 tvg-id="MedineTv.tr" tvg-name="MEDINE TV (6)" tvg-logo="/live2/logo/1762330703.png" group-title="Turkey",MEDINE TV (6)
 https://vavoo.to/live2/play3/1762330703.m3u8
-#EXTINF:-1 tvg-id="MinikaCocuk.tr" tvg-name="MINIKA COCUK (6)" tvg-logo="/live2/logo/1127812993.png" group-title="Turkey",MINIKA COCUK (6)
-https://vavoo.to/live2/play3/1127812993.m3u8
-#EXTINF:-1 tvg-id="MinikaGo.tr" tvg-name="MINIKA GO (6)" tvg-logo="/live2/logo/2831274809.png" group-title="Turkey",MINIKA GO (6)
-https://vavoo.to/live2/play3/2831274809.m3u8
+#EXTINF:-1 tvg-id="MedyaHaber.tr" tvg-name="MEDYA HABER (6)" tvg-logo="/live2/logo/2230968262.png" group-title="Turkey",MEDYA HABER (6)
+https://vavoo.to/live2/play3/2230968262.m3u8
 #EXTINF:-1 tvg-id="MoviesmartFest.tr" tvg-name="MOVIESMART FEST (6)" tvg-logo="" group-title="Turkey",MOVIESMART FEST (6)
 https://vavoo.to/live2/play3/2904422908.m3u8
-#EXTINF:-1 tvg-id="MovieSmartTurk.tr" tvg-name="MOVIESMART TURK (6)" tvg-logo="/live2/logo/3719397522.png" group-title="Turkey",MOVIESMART TURK (6)
-https://vavoo.to/live2/play3/3719397522.m3u8
-#EXTINF:-1 tvg-id="NatGeo.tr" tvg-name="NAT GEO (6)" tvg-logo="/live2/logo/1845660630.png" group-title="Turkey",NAT GEO (6)
-https://vavoo.to/live2/play3/1845660630.m3u8
-#EXTINF:-1 tvg-id="NickJunior.tr" tvg-name="NICK JUNIOR (6)" tvg-logo="/live2/logo/1384991998.png" group-title="Turkey",NICK JUNIOR (6)
-https://vavoo.to/live2/play3/1384991998.m3u8
 #EXTINF:-1 tvg-id="Nickelodeon.tr" tvg-name="NICKELODEON (6)" tvg-logo="/live2/logo/3029254675.png" group-title="Turkey",NICKELODEON (6)
 https://vavoo.to/live2/play3/3029254675.m3u8
 #EXTINF:-1 tvg-id="Number1.tr" tvg-name="NUMBER 1 (6)" tvg-logo="/live2/logo/306690121.png" group-title="Turkey",NUMBER 1 (6)
 https://vavoo.to/live2/play3/306690121.m3u8
-#EXTINF:-1 tvg-id="Number1Ask.tr" tvg-name="NUMBER 1 ASK (6)" tvg-logo="https://i.imgur.com/slwbux7.png" group-title="Turkey",NUMBER 1 ASK (6)
-https://vavoo.to/live2/play3/3098791172.m3u8
 #EXTINF:-1 tvg-id="Number1Damar.tr" tvg-name="NUMBER 1 DAMAR (6)" tvg-logo="https://i.imgur.com/rYtbAGZ.png" group-title="Turkey",NUMBER 1 DAMAR (6)
 https://vavoo.to/live2/play3/409852058.m3u8
 #EXTINF:-1 tvg-id="Number1Dance.tr" tvg-name="NUMBER 1 DANCE (6)" tvg-logo="https://i.imgur.com/ZM4PSyq.png" group-title="Turkey",NUMBER 1 DANCE (6)
@@ -775,8 +725,6 @@ https://vavoo.to/live2/play3/1308003818.m3u8
 https://vavoo.to/live2/play3/4028396893.m3u8
 #EXTINF:-1 tvg-id="ProturkGerilim.tr" tvg-name="PROTURK GERILIM (6)" tvg-logo="" group-title="Turkey",PROTURK GERILIM (6)
 https://vavoo.to/live2/play3/1293208483.m3u8
-#EXTINF:-1 tvg-id="ProturkKemalSunal.tr" tvg-name="PROTURK KEMAL SUNAL (6)" tvg-logo="" group-title="Turkey",PROTURK KEMAL SUNAL (6)
-https://vavoo.to/live2/play3/1245475474.m3u8
 #EXTINF:-1 tvg-id="ProturkKorku.tr" tvg-name="PROTURK KORKU (6)" tvg-logo="" group-title="Turkey",PROTURK KORKU (6)
 https://vavoo.to/live2/play3/1194247131.m3u8
 #EXTINF:-1 tvg-id="ProturkLoca1.tr" tvg-name="PROTURK LOCA 1 (6)" tvg-logo="" group-title="Turkey",PROTURK LOCA 1 (6)
@@ -797,44 +745,44 @@ https://vavoo.to/live2/play3/2819551882.m3u8
 https://vavoo.to/live2/play3/3972923359.m3u8
 #EXTINF:-1 tvg-id="RealBoxAction.tr" tvg-name="REAL BOX ACTION (6)" tvg-logo="" group-title="Turkey",REAL BOX ACTION (6)
 https://vavoo.to/live2/play3/2087444701.m3u8
-#EXTINF:-1 tvg-id="RumeliTV.tr" tvg-name="RUMELI TV (6)" tvg-logo="/live2/logo/3997988254.png" group-title="Turkey",RUMELI TV (6)
-https://vavoo.to/live2/play3/3997988254.m3u8
-#EXTINF:-1 tvg-id="SSport2.tr" tvg-name="S SPORT 2 (6)" tvg-logo="/live2/logo/1313768516.png" group-title="Turkey",S SPORT 2 (6)
-https://vavoo.to/live2/play3/1313768516.m3u8
+#EXTINF:-1 tvg-id="Salon1.tr" tvg-name="SALON 1 (6)" tvg-logo="" group-title="Turkey",SALON 1 (6)
+https://vavoo.to/live2/play3/2666583536.m3u8
 #EXTINF:-1 tvg-id="Salon3.tr" tvg-name="SALON 3 (6)" tvg-logo="" group-title="Turkey",SALON 3 (6)
 https://vavoo.to/live2/play3/3828385424.m3u8
 #EXTINF:-1 tvg-id="Sat7Trk.tr" tvg-name="SAT 7 TÜRK (6)" tvg-logo="/live2/logo/4228046562.png" group-title="Turkey",SAT 7 TÜRK (6)
 https://vavoo.to/live2/play3/4228046562.m3u8
 #EXTINF:-1 tvg-id="SatranTv.tr" tvg-name="SATRANÇ TV (6)" tvg-logo="" group-title="Turkey",SATRANÇ TV (6)
 https://vavoo.to/live2/play3/1192565728.m3u8
-#EXTINF:-1 tvg-id="ShowTV.tr" tvg-name="SHOW TV (6)" tvg-logo="/live2/logo/2485009235.png" group-title="Turkey",SHOW TV (6)
-https://vavoo.to/live2/play3/2485009235.m3u8
+#EXTINF:-1 tvg-id="SifirTv.tr" tvg-name="SIFIR TV (6)" tvg-logo="" group-title="Turkey",SIFIR TV (6)
+https://vavoo.to/live2/play3/3900799687.m3u8
 #EXTINF:-1 tvg-id="SlNiloya.tr" tvg-name="SL NILOYA (6)" tvg-logo="/live2/logo/3491525845.png" group-title="Turkey",SL NILOYA (6)
 https://vavoo.to/live2/play3/3491525845.m3u8
 #EXTINF:-1 tvg-id="SmartBoxAction.tr" tvg-name="SMART BOX ACTION (6)" tvg-logo="" group-title="Turkey",SMART BOX ACTION (6)
 https://vavoo.to/live2/play3/3310537792.m3u8
-#EXTINF:-1 tvg-id="SporSmart.tr" tvg-name="SPOR SMART (6)" tvg-logo="/live2/logo/1771511397.png" group-title="Turkey",SPOR SMART (6)
-https://vavoo.to/live2/play3/1771511397.m3u8
 #EXTINF:-1 tvg-id="SportsTV.tr" tvg-name="SPORTS TV (6)" tvg-logo="/live2/logo/3422827985.png" group-title="Turkey",SPORTS TV (6)
 https://vavoo.to/live2/play3/3422827985.m3u8
+#EXTINF:-1 tvg-id="StarTV.tr" tvg-name="STAR TV (6)" tvg-logo="/live2/logo/699305923.png" group-title="Turkey",STAR TV (6)
+https://vavoo.to/live2/play3/699305923.m3u8
 #EXTINF:-1 tvg-id="SunRTV.tr" tvg-name="SUN RTV (6)" tvg-logo="/live2/logo/2354543811.png" group-title="Turkey",SUN RTV (6)
 https://vavoo.to/live2/play3/2354543811.m3u8
 #EXTINF:-1 tvg-id="Szc.tr" tvg-name="SZC (6)" tvg-logo="/live2/logo/2036794972.png" group-title="Turkey",SZC (6)
 https://vavoo.to/live2/play3/2036794972.m3u8
 #EXTINF:-1 tvg-id="SngerBob.tr" tvg-name="SÜNGER BOB (6)" tvg-logo="/live2/logo/3868582025.png" group-title="Turkey",SÜNGER BOB (6)
 https://vavoo.to/live2/play3/3868582025.m3u8
+#EXTINF:-1 tvg-id="TabiiSpor1.tr" tvg-name="TABII SPOR 1 (6)" tvg-logo="" group-title="Turkey",TABII SPOR 1 (6)
+https://vavoo.to/live2/play3/1097795141.m3u8
 #EXTINF:-1 tvg-id="TabiiSpor4.tr" tvg-name="TABII SPOR 4 (6)" tvg-logo="" group-title="Turkey",TABII SPOR 4 (6)
 https://vavoo.to/live2/play3/2307885365.m3u8
+#EXTINF:-1 tvg-id="TabiiSpor5.tr" tvg-name="TABII SPOR 5 (6)" tvg-logo="" group-title="Turkey",TABII SPOR 5 (6)
+https://vavoo.to/live2/play3/3035603077.m3u8
 #EXTINF:-1 tvg-id="TarihTV.tr" tvg-name="TARIH TV (6)" tvg-logo="/live2/logo/3856957052.png" group-title="Turkey",TARIH TV (6)
 https://vavoo.to/live2/play3/3856957052.m3u8
 #EXTINF:-1 tvg-id="TatlisesTV.tr" tvg-name="TATLISES TV (6)" tvg-logo="/live2/logo/3333865510.png" group-title="Turkey",TATLISES TV (6)
 https://vavoo.to/live2/play3/3333865510.m3u8
-#EXTINF:-1 tvg-id="TAYTV.tr" tvg-name="TAY TV (6)" tvg-logo="/live2/logo/1534287048.png" group-title="Turkey",TAY TV (6)
-https://vavoo.to/live2/play3/1534287048.m3u8
 #EXTINF:-1 tvg-id="TBMMTV.tr" tvg-name="TBMM TV (6)" tvg-logo="/live2/logo/1770699644.png" group-title="Turkey",TBMM TV (6)
 https://vavoo.to/live2/play3/1770699644.m3u8
-#EXTINF:-1 tvg-id="TGRTBelgesel.tr" tvg-name="TGRT BELGESEL (6)" tvg-logo="/live2/logo/2753787815.png" group-title="Turkey",TGRT BELGESEL (6)
-https://vavoo.to/live2/play3/2753787815.m3u8
+#EXTINF:-1 tvg-id="Tele1.tr" tvg-name="TELE 1 (6)" tvg-logo="/live2/logo/1357624643.png" group-title="Turkey",TELE 1 (6)
+https://vavoo.to/live2/play3/1357624643.m3u8
 #EXTINF:-1 tvg-id="ThaqalaynTV.tr" tvg-name="THAQALAYN TV (6)" tvg-logo="/live2/logo/2059334111.png" group-title="Turkey",THAQALAYN TV (6)
 https://vavoo.to/live2/play3/2059334111.m3u8
 #EXTINF:-1 tvg-id="Tivi6.tr" tvg-name="TIVI 6 (6)" tvg-logo="/live2/logo/774168016.png" group-title="Turkey",TIVI 6 (6)
@@ -847,26 +795,38 @@ https://vavoo.to/live2/play3/1159899920.m3u8
 https://vavoo.to/live2/play3/1343303170.m3u8
 #EXTINF:-1 tvg-id="TonTV.tr" tvg-name="TON TV (6)" tvg-logo="/live2/logo/3855597416.png" group-title="Turkey",TON TV (6)
 https://vavoo.to/live2/play3/3855597416.m3u8
+#EXTINF:-1 tvg-id="TRT2.tr" tvg-name="TRT 2 (6)" tvg-logo="/live2/logo/1040706695.png" group-title="Turkey",TRT 2 (6)
+https://vavoo.to/live2/play3/1040706695.m3u8
 #EXTINF:-1 tvg-id="TRT4K.tr" tvg-name="TRT 4K (6)" tvg-logo="/live2/logo/3317656516.png" group-title="Turkey",TRT 4K (6)
 https://vavoo.to/live2/play3/3317656516.m3u8
-#EXTINF:-1 tvg-id="TRTAvaz.tr" tvg-name="TRT AVAZ (6)" tvg-logo="/live2/logo/691149597.png" group-title="Turkey",TRT AVAZ (6)
-https://vavoo.to/live2/play3/691149597.m3u8
-#EXTINF:-1 tvg-id="TRTBelgesel.tr" tvg-name="TRT BELGESEL (6)" tvg-logo="/live2/logo/599757405.png" group-title="Turkey",TRT BELGESEL (6)
-https://vavoo.to/live2/play3/599757405.m3u8
+#EXTINF:-1 tvg-id="TRTCocuk.tr" tvg-name="TRT COCUK (6)" tvg-logo="/live2/logo/685794830.png" group-title="Turkey",TRT COCUK (6)
+https://vavoo.to/live2/play3/685794830.m3u8
 #EXTINF:-1 tvg-id="TRTDiyanetCocuk.tr" tvg-name="TRT DIYANET COCUK (6)" tvg-logo="/live2/logo/1101849390.png" group-title="Turkey",TRT DIYANET COCUK (6)
 https://vavoo.to/live2/play3/1101849390.m3u8
 #EXTINF:-1 tvg-id="TRTEBA.tr" tvg-name="TRT EBA (6)" tvg-logo="/live2/logo/3681071746.png" group-title="Turkey",TRT EBA (6)
 https://vavoo.to/live2/play3/3681071746.m3u8
+#EXTINF:-1 tvg-id="TRTGenc.tr" tvg-name="TRT GENÇ (6)" tvg-logo="https://i.imgur.com/fCHQYWS.png" group-title="Turkey",TRT GENÇ (6)
+https://vavoo.to/live2/play3/1656863374.m3u8
+#EXTINF:-1 tvg-id="TRTHaber.tr" tvg-name="TRT HABER (6)" tvg-logo="/live2/logo/2003703357.png" group-title="Turkey",TRT HABER (6)
+https://vavoo.to/live2/play3/2003703357.m3u8
+#EXTINF:-1 tvg-id="TRTSporYildiz.tr" tvg-name="TRT SPOR YILDIZ (6)" tvg-logo="/live2/logo/93054202.png" group-title="Turkey",TRT SPOR YILDIZ (6)
+https://vavoo.to/live2/play3/93054202.m3u8
+#EXTINF:-1 tvg-id="TRTTurk.tr" tvg-name="TRT TURK (6)" tvg-logo="/live2/logo/4098093256.png" group-title="Turkey",TRT TURK (6)
+https://vavoo.to/live2/play3/4098093256.m3u8
 #EXTINF:-1 tvg-id="TurkmenliTv.tr" tvg-name="TURKMENLI TV (6)" tvg-logo="/live2/logo/898098041.png" group-title="Turkey",TURKMENLI TV (6)
 https://vavoo.to/live2/play3/898098041.m3u8
+#EXTINF:-1 tvg-id="TV1.tr" tvg-name="TV 1 (6)" tvg-logo="/live2/logo/4073129368.png" group-title="Turkey",TV 1 (6)
+https://vavoo.to/live2/play3/4073129368.m3u8
+#EXTINF:-1 tvg-id="TV264.tr" tvg-name="TV 264 (6)" tvg-logo="/live2/logo/1984101968.png" group-title="Turkey",TV 264 (6)
+https://vavoo.to/live2/play3/1984101968.m3u8
 #EXTINF:-1 tvg-id="TV42.tr" tvg-name="TV 42 (6)" tvg-logo="/live2/logo/976049864.png" group-title="Turkey",TV 42 (6)
 https://vavoo.to/live2/play3/976049864.m3u8
-#EXTINF:-1 tvg-id="TV52.tr" tvg-name="TV 52 (6)" tvg-logo="/live2/logo/4050748781.png" group-title="Turkey",TV 52 (6)
-https://vavoo.to/live2/play3/4050748781.m3u8
-#EXTINF:-1 tvg-id="TV8int.tr" tvg-name="TV 8 INTERNATIONAL (6)" tvg-logo="/live2/logo/3546432682.png" group-title="Turkey",TV 8 INTERNATIONAL (6)
-https://vavoo.to/live2/play3/3546432682.m3u8
+#EXTINF:-1 tvg-id="TVDen.tr" tvg-name="TV DEN (6)" tvg-logo="/live2/logo/3341720640.png" group-title="Turkey",TV DEN (6)
+https://vavoo.to/live2/play3/3341720640.m3u8
 #EXTINF:-1 tvg-id="TVKayseri.tr" tvg-name="TV KAYSERI (6)" tvg-logo="/live2/logo/2378683302.png" group-title="Turkey",TV KAYSERI (6)
 https://vavoo.to/live2/play3/2378683302.m3u8
+#EXTINF:-1 tvg-id="TurkHaberTV.tr" tvg-name="TÜRKHABER TV (6)" tvg-logo="/live2/logo/2012038243.png" group-title="Turkey",TÜRKHABER TV (6)
+https://vavoo.to/live2/play3/2012038243.m3u8
 #EXTINF:-1 tvg-id="UrfaNatikTV.tr" tvg-name="UR FANATIK TV (6)" tvg-logo="/live2/logo/639659359.png" group-title="Turkey",UR FANATIK TV (6)
 https://vavoo.to/live2/play3/639659359.m3u8
 #EXTINF:-1 tvg-id="ViasatHistory.tr" tvg-name="VIASAT HISTORY (6)" tvg-logo="/live2/logo/1900945213.png" group-title="Turkey",VIASAT HISTORY (6)
@@ -877,10 +837,14 @@ https://vavoo.to/live2/play3/3440401226.m3u8
 https://vavoo.to/live2/play3/3442514805.m3u8
 #EXTINF:-1 tvg-id="Yaban.tr" tvg-name="YABAN (6)" tvg-logo="/live2/logo/3338159581.png" group-title="Turkey",YABAN (6)
 https://vavoo.to/live2/play3/3338159581.m3u8
+#EXTINF:-1 tvg-id="Yesilcam.tr" tvg-name="YESILCAM (6)" tvg-logo="" group-title="Turkey",YESILCAM (6)
+https://vavoo.to/live2/play3/1584335383.m3u8
 #EXTINF:-1 tvg-id="YildizTVEn.tr" tvg-name="YILDIZ TV EN (6)" tvg-logo="/live2/logo/1824316016.png" group-title="Turkey",YILDIZ TV EN (6)
 https://vavoo.to/live2/play3/1824316016.m3u8
 #EXTINF:-1 tvg-id="CocukSmart.tr" tvg-name="ÇOCUK SMART (6)" tvg-logo="/live2/logo/1884291733.png" group-title="Turkey",ÇOCUK SMART (6)
 https://vavoo.to/live2/play3/1884291733.m3u8
+#EXTINF:-1 tvg-id="UlkeTV.tr" tvg-name="ÜLKE TV (6)" tvg-logo="/live2/logo/3053206623.png" group-title="Turkey",ÜLKE TV (6)
+https://vavoo.to/live2/play3/3053206623.m3u8
 #EXTINF:-1 tvg-id="24Kitchen.tr" tvg-name="24 KITCHEN HD (1)" tvg-logo="" group-title="Turkey",24 KITCHEN HD (1)
 https://vavoo.to/live2/play3/4285350247.m3u8
 #EXTINF:-1 tvg-id="24.tr" tvg-name="24 RAW (1)" tvg-logo="" group-title="Turkey",24 RAW (1)
@@ -925,6 +889,8 @@ https://vavoo.to/live2/play3/649228722.m3u8
 https://vavoo.to/live2/play3/869937351.m3u8
 #EXTINF:-1 tvg-id="dreamturk.tr" tvg-name="4K TR: DREAM T RK (1)" tvg-logo="" group-title="Turkey",4K TR: DREAM T RK (1)
 https://vavoo.to/live2/play3/4266683025.m3u8
+#EXTINF:-1 tvg-id="TrDuckTv.tr" tvg-name="4K TR: DUCK TV HD (1)" tvg-logo="" group-title="Turkey",4K TR: DUCK TV HD (1)
+https://vavoo.to/live2/play3/1709129189.m3u8
 #EXTINF:-1 tvg-id="24.tr" tvg-name="4K TR: EKOL TV (1)" tvg-logo="" group-title="Turkey",4K TR: EKOL TV (1)
 https://vavoo.to/live2/play3/2706210049.m3u8
 #EXTINF:-1 tvg-id="TrEpicDrama.tr" tvg-name="4K TR: EPIC DRAMA (1)" tvg-logo="" group-title="Turkey",4K TR: EPIC DRAMA (1)
@@ -979,8 +945,6 @@ https://vavoo.to/live2/play3/2073292907.m3u8
 https://vavoo.to/live2/play3/4042887584.m3u8
 #EXTINF:-1 tvg-id="TrNumber1Tv.tr" tvg-name="4K TR: NUMBER1 TV HD (1)" tvg-logo="" group-title="Turkey",4K TR: NUMBER1 TV HD (1)
 https://vavoo.to/live2/play3/1526602599.m3u8
-#EXTINF:-1 tvg-id="powerturk.tr" tvg-name="4K TR: POWER TURK HD (1)" tvg-logo="" group-title="Turkey",4K TR: POWER TURK HD (1)
-https://vavoo.to/live2/play3/4244447384.m3u8
 #EXTINF:-1 tvg-id="powerturk.tr" tvg-name="4K TR: POWER TV HD (1)" tvg-logo="" group-title="Turkey",4K TR: POWER TV HD (1)
 https://vavoo.to/live2/play3/1307965662.m3u8
 #EXTINF:-1 tvg-id="sinematvhd.tr" tvg-name="4K TR: S NEMA 1002 HD (1)" tvg-logo="" group-title="Turkey",4K TR: S NEMA 1002 HD (1)
@@ -1095,10 +1059,10 @@ https://vavoo.to/live2/play3/1905749779.m3u8
 https://vavoo.to/live2/play3/1835847966.m3u8
 #EXTINF:-1 tvg-id="AdaTv.tr" tvg-name="ADA TV (1)" tvg-logo="" group-title="Turkey",ADA TV (1)
 https://vavoo.to/live2/play3/4225961715.m3u8
+#EXTINF:-1 tvg-id="AdanaTv.tr" tvg-name="ADANA TV (1)" tvg-logo="" group-title="Turkey",ADANA TV (1)
+https://vavoo.to/live2/play3/225124967.m3u8
 #EXTINF:-1 tvg-id="AdiyamanMercanTv.tr" tvg-name="ADIYAMAN MERCAN TV (1)" tvg-logo="" group-title="Turkey",ADIYAMAN MERCAN TV (1)
 https://vavoo.to/live2/play3/3055235391.m3u8
-#EXTINF:-1 tvg-id="AfyonTRkTv.tr" tvg-name="AFYON T RK TV (1)" tvg-logo="" group-title="Turkey",AFYON T RK TV (1)
-https://vavoo.to/live2/play3/145755891.m3u8
 #EXTINF:-1 tvg-id="AhmetKaya.tr" tvg-name="AHMET KAYA (1)" tvg-logo="" group-title="Turkey",AHMET KAYA (1)
 https://vavoo.to/live2/play3/292984675.m3u8
 #EXTINF:-1 tvg-id="AkitTV.tr" tvg-name="AKIT TV (1)" tvg-logo="https://i.imgur.com/oGto929.png" group-title="Turkey",AKIT TV (1)
@@ -1107,10 +1071,10 @@ https://vavoo.to/live2/play3/2702391715.m3u8
 https://vavoo.to/live2/play3/955806672.m3u8
 #EXTINF:-1 tvg-id="Akustik.tr" tvg-name="AKUSTIK (1)" tvg-logo="" group-title="Turkey",AKUSTIK (1)
 https://vavoo.to/live2/play3/3728553873.m3u8
-#EXTINF:-1 tvg-id="AlemRadyo.tr" tvg-name="ALEM RADYO (1)" tvg-logo="" group-title="Turkey",ALEM RADYO (1)
-https://vavoo.to/live2/play3/809445873.m3u8
 #EXTINF:-1 tvg-id="AnadoluDernekTV.tr" tvg-name="ANADOLU DERNEK TV (1)" tvg-logo="https://i.imgur.com/taaRzdO.png" group-title="Turkey",ANADOLU DERNEK TV (1)
 https://vavoo.to/live2/play3/4274827801.m3u8
+#EXTINF:-1 tvg-id="AnakkaleBoazTv.tr" tvg-name="ANAKKALE BOĞAZ TV (1)" tvg-logo="" group-title="Turkey",ANAKKALE BOĞAZ TV (1)
+https://vavoo.to/live2/play3/1943578223.m3u8
 #EXTINF:-1 tvg-id="AnakkaleTonTv.tr" tvg-name="ANAKKALE TON TV (1)" tvg-logo="" group-title="Turkey",ANAKKALE TON TV (1)
 https://vavoo.to/live2/play3/4250561695.m3u8
 #EXTINF:-1 tvg-id="AnimalPlanet.tr" tvg-name="ANIMAL PLANET HD (1)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="Turkey",ANIMAL PLANET HD (1)
@@ -1125,6 +1089,8 @@ https://vavoo.to/live2/play3/754868351.m3u8
 https://vavoo.to/live2/play3/1940767005.m3u8
 #EXTINF:-1 tvg-id="APara.tr" tvg-name="APARA HD (1)" tvg-logo="/live2/logo/931406409.png" group-title="Turkey",APARA HD (1)
 https://vavoo.to/live2/play3/931406409.m3u8
+#EXTINF:-1 tvg-id="AshabiKehf.tr" tvg-name="ASHABI KEHF (1)" tvg-logo="" group-title="Turkey",ASHABI KEHF (1)
+https://vavoo.to/live2/play3/2460324140.m3u8
 #EXTINF:-1 tvg-id="atv.tr" tvg-name="ATV EUROPA (1)" tvg-logo="/live2/logo/90085139.png" group-title="Turkey",ATV EUROPA (1)
 https://vavoo.to/live2/play3/90085139.m3u8
 #EXTINF:-1 tvg-id="ATV.tr" tvg-name="ATV FHD (1)" tvg-logo="/live2/logo/2861010641.png" group-title="Turkey",ATV FHD (1)
@@ -1215,8 +1181,6 @@ https://vavoo.to/live2/play3/3407936242.m3u8
 https://vavoo.to/live2/play3/2212659820.m3u8
 #EXTINF:-1 tvg-id="BeinSpots1.tr" tvg-name="BEIN SPOTS1 SD (1)" tvg-logo="" group-title="Turkey",BEIN SPOTS1 SD (1)
 https://vavoo.to/live2/play3/143239535.m3u8
-#EXTINF:-1 tvg-id="BestFmTRkEPop.tr" tvg-name="BEST FM T RK E POP (1)" tvg-logo="" group-title="Turkey",BEST FM T RK E POP (1)
-https://vavoo.to/live2/play3/2591986518.m3u8
 #EXTINF:-1 tvg-id="beyaztv.tr" tvg-name="BEYAZ HD+ SD (1)" tvg-logo="/live2/logo/1020985035.png" group-title="Turkey",BEYAZ HD+ SD (1)
 https://vavoo.to/live2/play3/1020985035.m3u8
 #EXTINF:-1 tvg-id="BeyazTV.tr" tvg-name="BEYAZ TV FHD (1)" tvg-logo="/live2/logo/1600348811.png" group-title="Turkey",BEYAZ TV FHD (1)
@@ -1227,10 +1191,10 @@ https://vavoo.to/live2/play3/2755756005.m3u8
 https://vavoo.to/live2/play3/1510783901.m3u8
 #EXTINF:-1 tvg-id="BeyazTV.tr" tvg-name="BEYAZ TV RAW (1)" tvg-logo="/live2/logo/3434964684.png" group-title="Turkey",BEYAZ TV RAW (1)
 https://vavoo.to/live2/play3/3434964684.m3u8
+#EXTINF:-1 tvg-id="Bilgilendirme.tr" tvg-name="BILGILENDIRME (1)" tvg-logo="/live2/logo/2224047651.png" group-title="Turkey",BILGILENDIRME (1)
+https://vavoo.to/live2/play3/2224047651.m3u8
 #EXTINF:-1 tvg-id="BloombergHT.tr" tvg-name="BLOOMBERGHT RAW (1)" tvg-logo="https://i.imgur.com/bmkXfIE.png" group-title="Turkey",BLOOMBERGHT RAW (1)
 https://vavoo.to/live2/play3/3578150260.m3u8
-#EXTINF:-1 tvg-id="BonusMasalDiyari.tr" tvg-name="BONUS MASAL DIYARI (1)" tvg-logo="" group-title="Turkey",BONUS MASAL DIYARI (1)
-https://vavoo.to/live2/play3/1753590086.m3u8
 #EXTINF:-1 tvg-id="Boomerang.tr" tvg-name="BOOMERANG HD (1)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png" group-title="Turkey",BOOMERANG HD (1)
 https://vavoo.to/live2/play3/11743931.m3u8
 #EXTINF:-1 tvg-id="brt1.tr" tvg-name="BRT 1 RAW (1)" tvg-logo="" group-title="Turkey",BRT 1 RAW (1)
@@ -1243,8 +1207,6 @@ https://vavoo.to/live2/play3/1822525741.m3u8
 https://vavoo.to/live2/play3/1313600851.m3u8
 #EXTINF:-1 tvg-id="CBeebies.tr" tvg-name="CBEEBIES HD (1)" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/1/16/CBeebies.svg/960px-CBeebies.svg.png" group-title="Turkey",CBEEBIES HD (1)
 https://vavoo.to/live2/play3/2672851185.m3u8
-#EXTINF:-1 tvg-id="CengizKurtoglu.tr" tvg-name="CENGIZ KURTOGLU (1)" tvg-logo="" group-title="Turkey",CENGIZ KURTOGLU (1)
-https://vavoo.to/live2/play3/1871521087.m3u8
 #EXTINF:-1 tvg-id="Cinemaximum1.tr" tvg-name="CINEMAXIMUM 1 ʜᴅ (1)" tvg-logo="" group-title="Turkey",CINEMAXIMUM 1 ʜᴅ (1)
 https://vavoo.to/live2/play3/2323247791.m3u8
 #EXTINF:-1 tvg-id="Cinemaximum10.tr" tvg-name="CINEMAXIMUM 10 ʜᴅ (1)" tvg-logo="" group-title="Turkey",CINEMAXIMUM 10 ʜᴅ (1)
@@ -1299,44 +1261,10 @@ https://vavoo.to/live2/play3/1187648481.m3u8
 https://vavoo.to/live2/play3/2269432865.m3u8
 #EXTINF:-1 tvg-id="CinemaximumYerli5.tr" tvg-name="CINEMAXIMUM YERLI 5 ʜᴅ (1)" tvg-logo="" group-title="Turkey",CINEMAXIMUM YERLI 5 ʜᴅ (1)
 https://vavoo.to/live2/play3/1878066786.m3u8
-#EXTINF:-1 tvg-id="CineverseAksYon7.tr" tvg-name="CINEVERSE AKS YON 7 (1)" tvg-logo="" group-title="Turkey",CINEVERSE AKS YON 7 (1)
-https://vavoo.to/live2/play3/1422013037.m3u8
-#EXTINF:-1 tvg-id="CineverseBLMkurgu1.tr" tvg-name="CINEVERSE B L MKURGU 1 (1)" tvg-logo="" group-title="Turkey",CINEVERSE B L MKURGU 1 (1)
-https://vavoo.to/live2/play3/759608989.m3u8
-#EXTINF:-1 tvg-id="CineverseBLMkurgu2.tr" tvg-name="CINEVERSE B L MKURGU 2 (1)" tvg-logo="" group-title="Turkey",CINEVERSE B L MKURGU 2 (1)
-https://vavoo.to/live2/play3/1793510477.m3u8
-#EXTINF:-1 tvg-id="CineverseBLMkurgu6.tr" tvg-name="CINEVERSE B L MKURGU 6 (1)" tvg-logo="" group-title="Turkey",CINEVERSE B L MKURGU 6 (1)
-https://vavoo.to/live2/play3/2674289293.m3u8
 #EXTINF:-1 tvg-id="CineverseFantasy1.tr" tvg-name="CINEVERSE FANTASY 1 (1)" tvg-logo="" group-title="Turkey",CINEVERSE FANTASY 1 (1)
 https://vavoo.to/live2/play3/1215554455.m3u8
-#EXTINF:-1 tvg-id="CineverseFantasy3.tr" tvg-name="CINEVERSE FANTASY 3 (1)" tvg-logo="" group-title="Turkey",CINEVERSE FANTASY 3 (1)
-https://vavoo.to/live2/play3/850637047.m3u8
-#EXTINF:-1 tvg-id="CineverseFantasy4.tr" tvg-name="CINEVERSE FANTASY 4 (1)" tvg-logo="" group-title="Turkey",CINEVERSE FANTASY 4 (1)
-https://vavoo.to/live2/play3/2157145319.m3u8
-#EXTINF:-1 tvg-id="CineverseFantasy5.tr" tvg-name="CINEVERSE FANTASY 5 (1)" tvg-logo="" group-title="Turkey",CINEVERSE FANTASY 5 (1)
-https://vavoo.to/live2/play3/3186836823.m3u8
-#EXTINF:-1 tvg-id="CineverseFantasy7.tr" tvg-name="CINEVERSE FANTASY 7 (1)" tvg-logo="" group-title="Turkey",CINEVERSE FANTASY 7 (1)
-https://vavoo.to/live2/play3/3342014007.m3u8
-#EXTINF:-1 tvg-id="CineverseKorku1.tr" tvg-name="CINEVERSE KORKU 1 (1)" tvg-logo="" group-title="Turkey",CINEVERSE KORKU 1 (1)
-https://vavoo.to/live2/play3/1801246833.m3u8
-#EXTINF:-1 tvg-id="CineverseKorku4.tr" tvg-name="CINEVERSE KORKU 4 (1)" tvg-logo="" group-title="Turkey",CINEVERSE KORKU 4 (1)
-https://vavoo.to/live2/play3/2747029249.m3u8
-#EXTINF:-1 tvg-id="CineverseKorku5.tr" tvg-name="CINEVERSE KORKU 5 (1)" tvg-logo="" group-title="Turkey",CINEVERSE KORKU 5 (1)
-https://vavoo.to/live2/play3/2665250481.m3u8
-#EXTINF:-1 tvg-id="CineverseKorku7.tr" tvg-name="CINEVERSE KORKU 7 (1)" tvg-logo="" group-title="Turkey",CINEVERSE KORKU 7 (1)
-https://vavoo.to/live2/play3/3827051985.m3u8
-#EXTINF:-1 tvg-id="CineverseKorku8.tr" tvg-name="CINEVERSE KORKU 8 (1)" tvg-logo="" group-title="Turkey",CINEVERSE KORKU 8 (1)
-https://vavoo.to/live2/play3/1716304384.m3u8
-#EXTINF:-1 tvg-id="CineverseMarvel2.tr" tvg-name="CINEVERSE MARVEL 2 (1)" tvg-logo="" group-title="Turkey",CINEVERSE MARVEL 2 (1)
-https://vavoo.to/live2/play3/3779226492.m3u8
-#EXTINF:-1 tvg-id="CineverseMarvel3.tr" tvg-name="CINEVERSE MARVEL 3 (1)" tvg-logo="" group-title="Turkey",CINEVERSE MARVEL 3 (1)
-https://vavoo.to/live2/play3/3693232844.m3u8
-#EXTINF:-1 tvg-id="CineverseMarvel5.tr" tvg-name="CINEVERSE MARVEL 5 (1)" tvg-logo="" group-title="Turkey",CINEVERSE MARVEL 5 (1)
-https://vavoo.to/live2/play3/1398978412.m3u8
-#EXTINF:-1 tvg-id="CineverseVZyon2.tr" tvg-name="CINEVERSE V ZYON 2 (1)" tvg-logo="" group-title="Turkey",CINEVERSE V ZYON 2 (1)
-https://vavoo.to/live2/play3/3349408178.m3u8
-#EXTINF:-1 tvg-id="CineverseVZyon3.tr" tvg-name="CINEVERSE V ZYON 3 (1)" tvg-logo="" group-title="Turkey",CINEVERSE V ZYON 3 (1)
-https://vavoo.to/live2/play3/4207132674.m3u8
+#EXTINF:-1 tvg-id="CineverseFantasy8.tr" tvg-name="CINEVERSE FANTASY 8 (1)" tvg-logo="" group-title="Turkey",CINEVERSE FANTASY 8 (1)
+https://vavoo.to/live2/play3/1164149222.m3u8
 #EXTINF:-1 tvg-id="CineverseVZyon4.tr" tvg-name="CINEVERSE V ZYON 4 (1)" tvg-logo="" group-title="Turkey",CINEVERSE V ZYON 4 (1)
 https://vavoo.to/live2/play3/1222843410.m3u8
 #EXTINF:-1 tvg-id="cnnturk.tr" tvg-name="CNN T RK HD+ SD (1)" tvg-logo="" group-title="Turkey",CNN T RK HD+ SD (1)
@@ -1391,6 +1319,8 @@ https://vavoo.to/live2/play3/110752573.m3u8
 https://vavoo.to/live2/play3/658726604.m3u8
 #EXTINF:-1 tvg-id="EfkarFmCanliRadyo.tr" tvg-name="EFKAR FM CANLI RADYO (1)" tvg-logo="" group-title="Turkey",EFKAR FM CANLI RADYO (1)
 https://vavoo.to/live2/play3/2156922182.m3u8
+#EXTINF:-1 tvg-id="EgeTurkTV.tr" tvg-name="EGE TURK TV (1)" tvg-logo="https://i.imgur.com/TLUKrMb.png" group-title="Turkey",EGE TURK TV (1)
+https://vavoo.to/live2/play3/4225938876.m3u8
 #EXTINF:-1 tvg-id="EkinTRkTv.tr" tvg-name="EKIN T RK TV (1)" tvg-logo="" group-title="Turkey",EKIN T RK TV (1)
 https://vavoo.to/live2/play3/657495272.m3u8
 #EXTINF:-1 tvg-id="GS TV HD-TR" tvg-name="EKOL SPOR HD (1)" tvg-logo="/live2/logo/814969642.png" group-title="Turkey",EKOL SPOR HD (1)
@@ -1417,14 +1347,18 @@ https://vavoo.to/live2/play3/1827094680.m3u8
 https://vavoo.to/live2/play3/3793200644.m3u8
 #EXTINF:-1 tvg-id="eurosport2.tr" tvg-name="EUROSPORT2 HD (1)" tvg-logo="/live2/logo/1821942247.png" group-title="Turkey",EUROSPORT2 HD (1)
 https://vavoo.to/live2/play3/1821942247.m3u8
-#EXTINF:-1 tvg-id="ExxenTvSpor1.tr" tvg-name="EXXEN TV SPOR 1 (1)" tvg-logo="" group-title="Turkey",EXXEN TV SPOR 1 (1)
-https://vavoo.to/live2/play3/1208369995.m3u8
+#EXTINF:-1 tvg-id="ExxenSpor1.tr" tvg-name="EXXEN SPOR 1 SD (1)" tvg-logo="" group-title="Turkey",EXXEN SPOR 1 SD (1)
+https://vavoo.to/live2/play3/2024568982.m3u8
 #EXTINF:-1 tvg-id="ExxenTvSpor1720P.tr" tvg-name="EXXEN TV SPOR 1 720P (1)" tvg-logo="" group-title="Turkey",EXXEN TV SPOR 1 720P (1)
 https://vavoo.to/live2/play3/3333902867.m3u8
 #EXTINF:-1 tvg-id="24.tr" tvg-name="EXXEN TV SPOR 1 FEED (1)" tvg-logo="" group-title="Turkey",EXXEN TV SPOR 1 FEED (1)
 https://vavoo.to/live2/play3/1091403912.m3u8
+#EXTINF:-1 tvg-id="ExxenTvSpor1.tr" tvg-name="EXXEN TV SPOR 1 HD (1)" tvg-logo="" group-title="Turkey",EXXEN TV SPOR 1 HD (1)
+https://vavoo.to/live2/play3/1204200801.m3u8
 #EXTINF:-1 tvg-id="ExxenTvSpor1.tr" tvg-name="EXXEN TV SPOR 1 UHD (1)" tvg-logo="" group-title="Turkey",EXXEN TV SPOR 1 UHD (1)
 https://vavoo.to/live2/play3/3814925371.m3u8
+#EXTINF:-1 tvg-id="ExxenTvSpor2.tr" tvg-name="EXXEN TV SPOR 2 HD (1)" tvg-logo="" group-title="Turkey",EXXEN TV SPOR 2 HD (1)
+https://vavoo.to/live2/play3/3377046146.m3u8
 #EXTINF:-1 tvg-id="ExxenTvSpor2.tr" tvg-name="EXXEN TV SPOR 2 UHD (1)" tvg-logo="" group-title="Turkey",EXXEN TV SPOR 2 UHD (1)
 https://vavoo.to/live2/play3/3673037054.m3u8
 #EXTINF:-1 tvg-id="ExxenTvSpor3.tr" tvg-name="EXXEN TV SPOR 3 (1)" tvg-logo="" group-title="Turkey",EXXEN TV SPOR 3 (1)
@@ -1437,6 +1371,8 @@ https://vavoo.to/live2/play3/3179734411.m3u8
 https://vavoo.to/live2/play3/4196835163.m3u8
 #EXTINF:-1 tvg-id="ExxenTvSpor7.tr" tvg-name="EXXEN TV SPOR 7 (1)" tvg-logo="" group-title="Turkey",EXXEN TV SPOR 7 (1)
 https://vavoo.to/live2/play3/3343300331.m3u8
+#EXTINF:-1 tvg-id="ExxenTvSpor8.tr" tvg-name="EXXEN TV SPOR 8 (1)" tvg-logo="" group-title="Turkey",EXXEN TV SPOR 8 (1)
+https://vavoo.to/live2/play3/1159078202.m3u8
 #EXTINF:-1 tvg-id="FasilNevizadeGeceleri.tr" tvg-name="FASIL NEVIZADE GECELERI (1)" tvg-logo="" group-title="Turkey",FASIL NEVIZADE GECELERI (1)
 https://vavoo.to/live2/play3/3597878428.m3u8
 #EXTINF:-1 tvg-id="FBTV.tr" tvg-name="FB TV (1)" tvg-logo="/live2/logo/2512340558.png" group-title="Turkey",FB TV (1)
@@ -1467,6 +1403,8 @@ https://vavoo.to/live2/play3/239201347.m3u8
 https://vavoo.to/live2/play3/4110861662.m3u8
 #EXTINF:-1 tvg-id="FlashTV.tr" tvg-name="FLASH TV HD (1)" tvg-logo="https://i.imgur.com/L0NHKBM.png" group-title="Turkey",FLASH TV HD (1)
 https://vavoo.to/live2/play3/2027331096.m3u8
+#EXTINF:-1 tvg-id="FMTV.tr" tvg-name="FMTV (1)" tvg-logo="https://i.imgur.com/nCzpHWM.png" group-title="Turkey",FMTV (1)
+https://vavoo.to/live2/play3/3681963823.m3u8
 #EXTINF:-1 tvg-id="FoxCrime.tr" tvg-name="FOX CRIME HEVC (1)" tvg-logo="https://i.imgur.com/htrPojY.png" group-title="Turkey",FOX CRIME HEVC (1)
 https://vavoo.to/live2/play3/3150381038.m3u8
 #EXTINF:-1 tvg-id="GaziantepGrtTv.tr" tvg-name="GAZIANTEP GRT TV (1)" tvg-logo="" group-title="Turkey",GAZIANTEP GRT TV (1)
@@ -1511,8 +1449,6 @@ https://vavoo.to/live2/play3/2129890787.m3u8
 https://vavoo.to/live2/play3/1771999100.m3u8
 #EXTINF:-1 tvg-id="HalkTV.tr" tvg-name="HALK TV SD (1)" tvg-logo="https://i.imgur.com/xM0HA30.png" group-title="Turkey",HALK TV SD (1)
 https://vavoo.to/live2/play3/9403684.m3u8
-#EXTINF:-1 tvg-id="HasanVeHuseyin.tr" tvg-name="HASAN VE HUSEYIN (1)" tvg-logo="" group-title="Turkey",HASAN VE HUSEYIN (1)
-https://vavoo.to/live2/play3/3614828917.m3u8
 #EXTINF:-1 tvg-id="History.tr" tvg-name="HISTORY HD (1)" tvg-logo="" group-title="Turkey",HISTORY HD (1)
 https://vavoo.to/live2/play3/4207487562.m3u8
 #EXTINF:-1 tvg-id="Horror1.tr" tvg-name="HORROR 1 HD (1)" tvg-logo="" group-title="Turkey",HORROR 1 HD (1)
@@ -1529,6 +1465,8 @@ https://vavoo.to/live2/play3/1392529514.m3u8
 https://vavoo.to/live2/play3/2826493312.m3u8
 #EXTINF:-1 tvg-id="HTSporTV.tr" tvg-name="HT SPOR HD (1)" tvg-logo="https://www.htspor.com/images/manifest/social-share-logo.png" group-title="Turkey",HT SPOR HD (1)
 https://vavoo.to/live2/play3/2773338492.m3u8
+#EXTINF:-1 tvg-id="HzOmer.tr" tvg-name="HZ OMER (1)" tvg-logo="" group-title="Turkey",HZ OMER (1)
+https://vavoo.to/live2/play3/340307369.m3u8
 #EXTINF:-1 tvg-id="HzYusuf.tr" tvg-name="HZ YUSUF (1)" tvg-logo="" group-title="Turkey",HZ YUSUF (1)
 https://vavoo.to/live2/play3/336266893.m3u8
 #EXTINF:-1 tvg-id="IbrahimErkal.tr" tvg-name="IBRAHIM ERKAL (1)" tvg-logo="" group-title="Turkey",IBRAHIM ERKAL (1)
@@ -1539,8 +1477,6 @@ https://vavoo.to/live2/play3/2135559174.m3u8
 https://vavoo.to/live2/play3/2368422760.m3u8
 #EXTINF:-1 tvg-id="IlkeTV.tr" tvg-name="ILKE TV (1)" tvg-logo="/live2/logo/1743510188.png" group-title="Turkey",ILKE TV (1)
 https://vavoo.to/live2/play3/1743510188.m3u8
-#EXTINF:-1 tvg-id="IsviReVizyonTv.tr" tvg-name="ISVI RE VIZYON TV (1)" tvg-logo="" group-title="Turkey",ISVI RE VIZYON TV (1)
-https://vavoo.to/live2/play3/1676737490.m3u8
 #EXTINF:-1 tvg-id="24.tr" tvg-name="IZ TV (1)" tvg-logo="" group-title="Turkey",IZ TV (1)
 https://vavoo.to/live2/play3/3847791361.m3u8
 #EXTINF:-1 tvg-id="KahramanmaraAksuTv.tr" tvg-name="KAHRAMANMARA AKSU TV (1)" tvg-logo="" group-title="Turkey",KAHRAMANMARA AKSU TV (1)
@@ -1587,14 +1523,8 @@ https://vavoo.to/live2/play3/3186688793.m3u8
 https://vavoo.to/live2/play3/3946938534.m3u8
 #EXTINF:-1 tvg-id="KozaTV.tr" tvg-name="KOZA TV HD (1)" tvg-logo="https://i.imgur.com/jeFTUGp.png" group-title="Turkey",KOZA TV HD (1)
 https://vavoo.to/live2/play3/4002657935.m3u8
-#EXTINF:-1 tvg-id="KralFm.tr" tvg-name="KRAL FM (1)" tvg-logo="" group-title="Turkey",KRAL FM (1)
-https://vavoo.to/live2/play3/3585033856.m3u8
-#EXTINF:-1 tvg-id="KralFmArabesk.tr" tvg-name="KRAL FM ARABESK (1)" tvg-logo="" group-title="Turkey",KRAL FM ARABESK (1)
-https://vavoo.to/live2/play3/2220807783.m3u8
 #EXTINF:-1 tvg-id="24.tr" tvg-name="KRAL POP HD+ (1)" tvg-logo="" group-title="Turkey",KRAL POP HD+ (1)
 https://vavoo.to/live2/play3/4012432749.m3u8
-#EXTINF:-1 tvg-id="KralPopRadyoTRkEPop.tr" tvg-name="KRAL POP RADYO T RK E POP (1)" tvg-logo="" group-title="Turkey",KRAL POP RADYO T RK E POP (1)
-https://vavoo.to/live2/play3/3295096268.m3u8
 #EXTINF:-1 tvg-id="KralTV.tr" tvg-name="KRAL TV HD (1)" tvg-logo="https://i.imgur.com/GeEDOPN.png" group-title="Turkey",KRAL TV HD (1)
 https://vavoo.to/live2/play3/2879812830.m3u8
 #EXTINF:-1 tvg-id="KRT.tr" tvg-name="KRT HD+ SD (1)" tvg-logo="https://i.imgur.com/9ZKqdQJ.png" group-title="Turkey",KRT HD+ SD (1)
@@ -1603,6 +1533,8 @@ https://vavoo.to/live2/play3/1432853025.m3u8
 https://vavoo.to/live2/play3/535260022.m3u8
 #EXTINF:-1 tvg-id="KudusTV.tr" tvg-name="KUDUS TV (1)" tvg-logo="https://i.imgur.com/lwRA84B.png" group-title="Turkey",KUDUS TV (1)
 https://vavoo.to/live2/play3/2114384051.m3u8
+#EXTINF:-1 tvg-id="KukuliTv.tr" tvg-name="KUKULI TV (1)" tvg-logo="" group-title="Turkey",KUKULI TV (1)
+https://vavoo.to/live2/play3/2594585028.m3u8
 #EXTINF:-1 tvg-id="LalegulTV.tr" tvg-name="LALEGUL TV (1)" tvg-logo="https://i.imgur.com/wwCysFs.png" group-title="Turkey",LALEGUL TV (1)
 https://vavoo.to/live2/play3/2236287946.m3u8
 #EXTINF:-1 tvg-id="LoveNature.tr" tvg-name="LOVE NATURE HD (1)" tvg-logo="/live2/logo/3309481234.png" group-title="Turkey",LOVE NATURE HD (1)
@@ -1671,6 +1603,8 @@ https://vavoo.to/live2/play3/3194104127.m3u8
 https://vavoo.to/live2/play3/2862710352.m3u8
 #EXTINF:-1 tvg-id="NTV.tr" tvg-name="NTV SD (1)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/NTV_%28Turkey%29_logo.svg/960px-NTV_%28Turkey%29_logo.svg.png" group-title="Turkey",NTV SD (1)
 https://vavoo.to/live2/play3/3614694247.m3u8
+#EXTINF:-1 tvg-id="NumberOneFmYabanciMZikBurda.tr" tvg-name="NUMBER ONE FM YABANCI M ZIK BURDA (1)" tvg-logo="" group-title="Turkey",NUMBER ONE FM YABANCI M ZIK BURDA (1)
+https://vavoo.to/live2/play3/3916966300.m3u8
 #EXTINF:-1 tvg-id="On4.tr" tvg-name="ON 4 (1)" tvg-logo="" group-title="Turkey",ON 4 (1)
 https://vavoo.to/live2/play3/2257593699.m3u8
 #EXTINF:-1 tvg-id="Outdoor.tr" tvg-name="OUTDOOR (1)" tvg-logo="" group-title="Turkey",OUTDOOR (1)
@@ -1689,8 +1623,6 @@ https://vavoo.to/live2/play3/349052544.m3u8
 https://vavoo.to/live2/play3/1169103597.m3u8
 #EXTINF:-1 tvg-id="powerturk.tr" tvg-name="POWER HD (1)" tvg-logo="" group-title="Turkey",POWER HD (1)
 https://vavoo.to/live2/play3/2366790408.m3u8
-#EXTINF:-1 tvg-id="RadioRock.tr" tvg-name="RADIO ROCK (1)" tvg-logo="" group-title="Turkey",RADIO ROCK (1)
-https://vavoo.to/live2/play3/536559220.m3u8
 #EXTINF:-1 tvg-id="RedboxArabeskTv.tr" tvg-name="REDBOX ARABESK TV (1)" tvg-logo="" group-title="Turkey",REDBOX ARABESK TV (1)
 https://vavoo.to/live2/play3/1149613711.m3u8
 #EXTINF:-1 tvg-id="RedboxTurkcePop.tr" tvg-name="REDBOX TURKCE POP (1)" tvg-logo="" group-title="Turkey",REDBOX TURKCE POP (1)
@@ -1699,6 +1631,8 @@ https://vavoo.to/live2/play3/2387657693.m3u8
 https://vavoo.to/live2/play3/3839151666.m3u8
 #EXTINF:-1 tvg-id="RehberTV.tr" tvg-name="REHBER TV (1)" tvg-logo="https://i.imgur.com/fpkaw78.png" group-title="Turkey",REHBER TV (1)
 https://vavoo.to/live2/play3/1959665596.m3u8
+#EXTINF:-1 tvg-id="RetroTRkTRkEKlasik.tr" tvg-name="RETRO T RK T RK E KLASIK (1)" tvg-logo="" group-title="Turkey",RETRO T RK T RK E KLASIK (1)
+https://vavoo.to/live2/play3/3415299258.m3u8
 #EXTINF:-1 tvg-id="SSport10MacSaati.tr" tvg-name="S SPORT+10 MAC SAATI (1)" tvg-logo="" group-title="Turkey",S SPORT+10 MAC SAATI (1)
 https://vavoo.to/live2/play3/1024063139.m3u8
 #EXTINF:-1 tvg-id="SSport3MacSaati.tr" tvg-name="S SPORT+3 MAC SAATI (1)" tvg-logo="/live2/logo/3269372326.png" group-title="Turkey",S SPORT+3 MAC SAATI (1)
@@ -1707,26 +1641,20 @@ https://vavoo.to/live2/play3/3269372326.m3u8
 https://vavoo.to/live2/play3/1507829436.m3u8
 #EXTINF:-1 tvg-id="SSport6MacSaati.tr" tvg-name="S SPORT+6 MAC SAATI (1)" tvg-logo="" group-title="Turkey",S SPORT+6 MAC SAATI (1)
 https://vavoo.to/live2/play3/4049147693.m3u8
-#EXTINF:-1 tvg-id="SSport7MacSaati.tr" tvg-name="S SPORT+7 MAC SAATI (1)" tvg-logo="" group-title="Turkey",S SPORT+7 MAC SAATI (1)
-https://vavoo.to/live2/play3/1218628805.m3u8
 #EXTINF:-1 tvg-id="SSport8MacSaati.tr" tvg-name="S SPORT+8 MAC SAATI (1)" tvg-logo="" group-title="Turkey",S SPORT+8 MAC SAATI (1)
 https://vavoo.to/live2/play3/472518488.m3u8
-#EXTINF:-1 tvg-id="SSport9MacSaati.tr" tvg-name="S SPORT+9 MAC SAATI (1)" tvg-logo="" group-title="Turkey",S SPORT+9 MAC SAATI (1)
-https://vavoo.to/live2/play3/2781992112.m3u8
 #EXTINF:-1 tvg-id="SZcSzcTv.tr" tvg-name="S ZC SZC TV (1)" tvg-logo="" group-title="Turkey",S ZC SZC TV (1)
 https://vavoo.to/live2/play3/2466905700.m3u8
 #EXTINF:-1 tvg-id="ssport.tr" tvg-name="S-SPORT 1 UHD (1)" tvg-logo="/live2/logo/3531762195.png" group-title="Turkey",S-SPORT 1 UHD (1)
 https://vavoo.to/live2/play3/3531762195.m3u8
-#EXTINF:-1 tvg-id="SSport2.tr" tvg-name="S-SPORT 2 HD (1)" tvg-logo="/live2/logo/1183409452.png" group-title="Turkey",S-SPORT 2 HD (1)
-https://vavoo.to/live2/play3/1183409452.m3u8
-#EXTINF:-1 tvg-id="SSport2.tr" tvg-name="S-SPORT 2 UHD (1)" tvg-logo="/live2/logo/3943651030.png" group-title="Turkey",S-SPORT 2 UHD (1)
-https://vavoo.to/live2/play3/3943651030.m3u8
 #EXTINF:-1 tvg-id="SSport.tr" tvg-name="S-SPORT HD (1)" tvg-logo="/live2/logo/919993168.png" group-title="Turkey",S-SPORT HD (1)
 https://vavoo.to/live2/play3/919993168.m3u8
 #EXTINF:-1 tvg-id="SsportPlus1Maczamani.tr" tvg-name="S-SPORT PLUS 1 MACZAMANI (1)" tvg-logo="" group-title="Turkey",S-SPORT PLUS 1 MACZAMANI (1)
 https://vavoo.to/live2/play3/3526620942.m3u8
 #EXTINF:-1 tvg-id="SsportPlus2Maczamani.tr" tvg-name="S-SPORT PLUS 2 MACZAMANI (1)" tvg-logo="" group-title="Turkey",S-SPORT PLUS 2 MACZAMANI (1)
 https://vavoo.to/live2/play3/3276709239.m3u8
+#EXTINF:-1 tvg-id="SsportPlus3Maczamani.tr" tvg-name="S-SPORT PLUS 3 MACZAMANI (1)" tvg-logo="" group-title="Turkey",S-SPORT PLUS 3 MACZAMANI (1)
+https://vavoo.to/live2/play3/2058700447.m3u8
 #EXTINF:-1 tvg-id="SsportPlus.tr" tvg-name="S-SPORT PLUS FHD (1)" tvg-logo="" group-title="Turkey",S-SPORT PLUS FHD (1)
 https://vavoo.to/live2/play3/4036046219.m3u8
 #EXTINF:-1 tvg-id="ssport.tr" tvg-name="S-SPORT+1 MAC SAATI (1)" tvg-logo="/live2/logo/2559756791.png" group-title="Turkey",S-SPORT+1 MAC SAATI (1)
@@ -1741,6 +1669,8 @@ https://vavoo.to/live2/play3/2643999032.m3u8
 https://vavoo.to/live2/play3/2376090646.m3u8
 #EXTINF:-1 tvg-id="SeldaBagcan.tr" tvg-name="SELDA BAGCAN (1)" tvg-logo="" group-title="Turkey",SELDA BAGCAN (1)
 https://vavoo.to/live2/play3/2451600415.m3u8
+#EXTINF:-1 tvg-id="SemerkandRaw.tr" tvg-name="SEMERKAND RAW (1)" tvg-logo="" group-title="Turkey",SEMERKAND RAW (1)
+https://vavoo.to/live2/play3/3726238957.m3u8
 #EXTINF:-1 tvg-id="SemerkandTV.tr" tvg-name="SEMERKAND TV HD (1)" tvg-logo="https://i.imgur.com/UVGGrQd.png" group-title="Turkey",SEMERKAND TV HD (1)
 https://vavoo.to/live2/play3/4096268883.m3u8
 #EXTINF:-1 tvg-id="SezenAksu.tr" tvg-name="SEZEN AKSU (1)" tvg-logo="" group-title="Turkey",SEZEN AKSU (1)
@@ -1767,8 +1697,6 @@ https://vavoo.to/live2/play3/383348303.m3u8
 https://vavoo.to/live2/play3/985769071.m3u8
 #EXTINF:-1 tvg-id="SivasVizyon58Tv.tr" tvg-name="SIVAS VIZYON 58 TV (1)" tvg-logo="" group-title="Turkey",SIVAS VIZYON 58 TV (1)
 https://vavoo.to/live2/play3/716793106.m3u8
-#EXTINF:-1 tvg-id="SlowKaradeniz.tr" tvg-name="SLOW KARADENIZ (1)" tvg-logo="" group-title="Turkey",SLOW KARADENIZ (1)
-https://vavoo.to/live2/play3/1388101311.m3u8
 #EXTINF:-1 tvg-id="360.tr" tvg-name="SMART COCUK HD (1)" tvg-logo="https://i.imgur.com/agn47sQ.png" group-title="Turkey",SMART COCUK HD (1)
 https://vavoo.to/live2/play3/813574895.m3u8
 #EXTINF:-1 tvg-id="SozcuSzcTv.tr" tvg-name="SOZCU SZC TV SD (1)" tvg-logo="" group-title="Turkey",SOZCU SZC TV SD (1)
@@ -1797,14 +1725,14 @@ https://vavoo.to/live2/play3/138632579.m3u8
 https://vavoo.to/live2/play3/3954790015.m3u8
 #EXTINF:-1 tvg-id="SunTv.tr" tvg-name="SUN TV (1)" tvg-logo="" group-title="Turkey",SUN TV (1)
 https://vavoo.to/live2/play3/3122863032.m3u8
+#EXTINF:-1 tvg-id="SurelerVeTRkceMeali.tr" tvg-name="SURELER VE T RKCE MEALI (1)" tvg-logo="" group-title="Turkey",SURELER VE T RKCE MEALI (1)
+https://vavoo.to/live2/play3/3430890461.m3u8
 #EXTINF:-1 tvg-id="TRkEPop.tr" tvg-name="T RK E POP (1)" tvg-logo="" group-title="Turkey",T RK E POP (1)
 https://vavoo.to/live2/play3/2786853104.m3u8
 #EXTINF:-1 tvg-id="TabiiSpor1.tr" tvg-name="TABII SPOR 1 4K (1)" tvg-logo="/live2/logo/3830691316.png" group-title="Turkey",TABII SPOR 1 4K (1)
 https://vavoo.to/live2/play3/3830691316.m3u8
 #EXTINF:-1 tvg-id="TabiiSpor1720P.tr" tvg-name="TABII SPOR 1 720P (1)" tvg-logo="/live2/logo/3665914763.png" group-title="Turkey",TABII SPOR 1 720P (1)
 https://vavoo.to/live2/play3/3665914763.m3u8
-#EXTINF:-1 tvg-id="TabiiSpor1.tr" tvg-name="TABII SPOR 1 UHD (1)" tvg-logo="/live2/logo/3107708522.png" group-title="Turkey",TABII SPOR 1 UHD (1)
-https://vavoo.to/live2/play3/3107708522.m3u8
 #EXTINF:-1 tvg-id="TabiiSpor2.tr" tvg-name="TABII SPOR 2 HD (1)" tvg-logo="/live2/logo/2490165372.png" group-title="Turkey",TABII SPOR 2 HD (1)
 https://vavoo.to/live2/play3/2490165372.m3u8
 #EXTINF:-1 tvg-id="TabiiSpor2.tr" tvg-name="TABII SPOR 2 UHD (1)" tvg-logo="/live2/logo/2159469231.png" group-title="Turkey",TABII SPOR 2 UHD (1)
@@ -1905,6 +1833,8 @@ https://vavoo.to/live2/play3/2579401878.m3u8
 https://vavoo.to/live2/play3/2057965553.m3u8
 #EXTINF:-1 tvg-id="TRTHaber.tr" tvg-name="TRT HABER RAW (1)" tvg-logo="/live2/logo/93108665.png" group-title="Turkey",TRT HABER RAW (1)
 https://vavoo.to/live2/play3/93108665.m3u8
+#EXTINF:-1 tvg-id="TRTKurdi.tr" tvg-name="TRT KURDI RAW (1)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/TRT_Kurd%C3%AE_logo.svg/960px-TRT_Kurd%C3%AE_logo.svg.png" group-title="Turkey",TRT KURDI RAW (1)
+https://vavoo.to/live2/play3/3640225965.m3u8
 #EXTINF:-1 tvg-id="TRTMuzik.tr" tvg-name="TRT MUZIK HD+ (1)" tvg-logo="https://i.imgur.com/JgUzRH8.png" group-title="Turkey",TRT MUZIK HD+ (1)
 https://vavoo.to/live2/play3/3063329534.m3u8
 #EXTINF:-1 tvg-id="TRTMuzik.tr" tvg-name="TRT MUZIK RAW (1)" tvg-logo="https://i.imgur.com/JgUzRH8.png" group-title="Turkey",TRT MUZIK RAW (1)
@@ -1989,6 +1919,8 @@ https://vavoo.to/live2/play3/3480468962.m3u8
 https://vavoo.to/live2/play3/1165670263.m3u8
 #EXTINF:-1 tvg-id="Vizyon58.tr" tvg-name="VIZYON 58 (1)" tvg-logo="" group-title="Turkey",VIZYON 58 (1)
 https://vavoo.to/live2/play3/3275326615.m3u8
+#EXTINF:-1 tvg-id="XNostaljiTRkEKlasik.tr" tvg-name="X NOSTALJI T RK E KLASIK (1)" tvg-logo="" group-title="Turkey",X NOSTALJI T RK E KLASIK (1)
+https://vavoo.to/live2/play3/1767757052.m3u8
 #EXTINF:-1 tvg-id="YabanTV.tr" tvg-name="YABAN TV HD (1)" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/thumb/3/38/Yabantv_logo.png/960px-Yabantv_logo.png" group-title="Turkey",YABAN TV HD (1)
 https://vavoo.to/live2/play3/1788503935.m3u8
 #EXTINF:-1 tvg-id="YeniKocaeliTv.tr" tvg-name="YENI KOCAELI TV (1)" tvg-logo="" group-title="Turkey",YENI KOCAELI TV (1)
