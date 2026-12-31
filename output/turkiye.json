@@ -1,24 +1,5 @@
 [
   {
-    "name": "24 (7)",
-    "url": "https://vavoo.to/live2/play3/1702937932.m3u8",
-    "group": "Turkey",
-    "tvg_id": "24.tr",
-    "logo": "",
-    "country": "TR",
-    "headers": {},
-    "probe": "not_checked",
-    "url_status": "new",
-    "previous_url": "",
-    "sources": [
-      {
-        "url": "https://vavoo.to/live2/play3/1702937932.m3u8",
-        "headers": {},
-        "probe": "not_checked"
-      }
-    ]
-  },
-  {
     "name": "24 KITCHEN (7)",
     "url": "https://vavoo.to/live2/play3/3329504843.m3u8",
     "group": "Turkey",
@@ -179,7 +160,7 @@
     "country": "TR",
     "headers": {},
     "probe": "not_checked",
-    "url_status": "new",
+    "url_status": "unchanged",
     "previous_url": "",
     "sources": [
       {
@@ -570,6 +551,25 @@
     ]
   },
   {
+    "name": "BEIN MOVIES STARS (7)",
+    "url": "https://vavoo.to/live2/play3/1963748784.m3u8",
+    "group": "Turkey",
+    "tvg_id": "beINMoviesStars.tr",
+    "logo": "https://i.imgur.com/eryPkrT.png",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/1963748784.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
     "name": "BEIN MOVIES TURK (7)",
     "url": "https://vavoo.to/live2/play3/1835579025.m3u8",
     "group": "Turkey",
@@ -806,7 +806,7 @@
     "country": "TR",
     "headers": {},
     "probe": "not_checked",
-    "url_status": "new",
+    "url_status": "unchanged",
     "previous_url": "",
     "sources": [
       {
@@ -1159,6 +1159,25 @@
     ]
   },
   {
+    "name": "DISNEY CHANNEL (7)",
+    "url": "https://vavoo.to/live2/play3/1161899432.m3u8",
+    "group": "Turkey",
+    "tvg_id": "DisneyChannel.tr",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/1161899432.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
     "name": "DISNEY JR (7)",
     "url": "https://vavoo.to/live2/play3/3963678097.m3u8",
     "group": "Turkey",
@@ -1262,7 +1281,7 @@
     "country": "TR",
     "headers": {},
     "probe": "not_checked",
-    "url_status": "new",
+    "url_status": "unchanged",
     "previous_url": "",
     "sources": [
       {
@@ -1286,25 +1305,6 @@
     "sources": [
       {
         "url": "https://vavoo.to/live2/play3/2625879722.m3u8",
-        "headers": {},
-        "probe": "not_checked"
-      }
-    ]
-  },
-  {
-    "name": "EKO TURK (7)",
-    "url": "https://vavoo.to/live2/play3/2999246297.m3u8",
-    "group": "Turkey",
-    "tvg_id": "Ekoturk.tr",
-    "logo": "/live2/logo/2999246297.png",
-    "country": "TR",
-    "headers": {},
-    "probe": "not_checked",
-    "url_status": "new",
-    "previous_url": "",
-    "sources": [
-      {
-        "url": "https://vavoo.to/live2/play3/2999246297.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
@@ -1444,6 +1444,25 @@
     ]
   },
   {
+    "name": "ES TV (ESKISEHIR) (7)",
+    "url": "https://vavoo.to/live2/play3/2207104549.m3u8",
+    "group": "Turkey",
+    "tvg_id": "ESTV.tr",
+    "logo": "https://i.imgur.com/epAEBrp.png",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/2207104549.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
     "name": "EURO D (7)",
     "url": "https://vavoo.to/live2/play3/2784530383.m3u8",
     "group": "Turkey",
@@ -1490,7 +1509,7 @@
     "country": "TR",
     "headers": {},
     "probe": "not_checked",
-    "url_status": "new",
+    "url_status": "unchanged",
     "previous_url": "",
     "sources": [
       {
@@ -1528,7 +1547,7 @@
     "country": "TR",
     "headers": {},
     "probe": "not_checked",
-    "url_status": "new",
+    "url_status": "unchanged",
     "previous_url": "",
     "sources": [
       {
@@ -1710,6 +1729,25 @@
     ]
   },
   {
+    "name": "FILMBOX FANTASTIC (7)",
+    "url": "https://vavoo.to/live2/play3/2267707661.m3u8",
+    "group": "Turkey",
+    "tvg_id": "FilmboxFantastic.tr",
+    "logo": "",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/2267707661.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
     "name": "FILMBOX KADIR INANIR (7)",
     "url": "https://vavoo.to/live2/play3/3268085547.m3u8",
     "group": "Turkey",
@@ -1794,7 +1832,7 @@
     "country": "TR",
     "headers": {},
     "probe": "not_checked",
-    "url_status": "new",
+    "url_status": "unchanged",
     "previous_url": "",
     "sources": [
       {
@@ -1818,6 +1856,25 @@
     "sources": [
       {
         "url": "https://vavoo.to/live2/play3/4240429325.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
+    "name": "GUNEYDOGU (7)",
+    "url": "https://vavoo.to/live2/play3/454047044.m3u8",
+    "group": "Turkey",
+    "tvg_id": "Guneydogu.tr",
+    "logo": "",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/454047044.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
@@ -2250,7 +2307,7 @@
     "country": "TR",
     "headers": {},
     "probe": "not_checked",
-    "url_status": "new",
+    "url_status": "unchanged",
     "previous_url": "",
     "sources": [
       {
@@ -2888,25 +2945,6 @@
     ]
   },
   {
-    "name": "POWER (7)",
-    "url": "https://vavoo.to/live2/play3/198132618.m3u8",
-    "group": "Turkey",
-    "tvg_id": "Power.tr",
-    "logo": "",
-    "country": "TR",
-    "headers": {},
-    "probe": "not_checked",
-    "url_status": "new",
-    "previous_url": "",
-    "sources": [
-      {
-        "url": "https://vavoo.to/live2/play3/198132618.m3u8",
-        "headers": {},
-        "probe": "not_checked"
-      }
-    ]
-  },
-  {
     "name": "POWER TURK (7)",
     "url": "https://vavoo.to/live2/play3/538668348.m3u8",
     "group": "Turkey",
@@ -3072,25 +3110,6 @@
     "sources": [
       {
         "url": "https://vavoo.to/live2/play3/3280579549.m3u8",
-        "headers": {},
-        "probe": "not_checked"
-      }
-    ]
-  },
-  {
-    "name": "SALON 3 SINEMAX (7)",
-    "url": "https://vavoo.to/live2/play3/915717266.m3u8",
-    "group": "Turkey",
-    "tvg_id": "Salon3Sinemax.tr",
-    "logo": "",
-    "country": "TR",
-    "headers": {},
-    "probe": "not_checked",
-    "url_status": "unchanged",
-    "previous_url": "",
-    "sources": [
-      {
-        "url": "https://vavoo.to/live2/play3/915717266.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
@@ -3401,6 +3420,25 @@
     ]
   },
   {
+    "name": "SINEMA YERLI 1 (7)",
+    "url": "https://vavoo.to/live2/play3/2484805699.m3u8",
+    "group": "Turkey",
+    "tvg_id": "SinemaYerli1.tr",
+    "logo": "",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/2484805699.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
     "name": "SINEMAX COMEDI (7)",
     "url": "https://vavoo.to/live2/play3/846127862.m3u8",
     "group": "Turkey",
@@ -3466,7 +3504,7 @@
     "country": "TR",
     "headers": {},
     "probe": "not_checked",
-    "url_status": "new",
+    "url_status": "unchanged",
     "previous_url": "",
     "sources": [
       {
@@ -3485,7 +3523,7 @@
     "country": "TR",
     "headers": {},
     "probe": "not_checked",
-    "url_status": "new",
+    "url_status": "unchanged",
     "previous_url": "",
     "sources": [
       {
@@ -3504,49 +3542,11 @@
     "country": "TR",
     "headers": {},
     "probe": "not_checked",
-    "url_status": "new",
-    "previous_url": "",
-    "sources": [
-      {
-        "url": "https://vavoo.to/live2/play3/3154479285.m3u8",
-        "headers": {},
-        "probe": "not_checked"
-      }
-    ]
-  },
-  {
-    "name": "SINEVIZYON TURK 7 (7)",
-    "url": "https://vavoo.to/live2/play3/2170921221.m3u8",
-    "group": "Turkey",
-    "tvg_id": "SinevizyonTurk7.tr",
-    "logo": "",
-    "country": "TR",
-    "headers": {},
-    "probe": "not_checked",
     "url_status": "unchanged",
     "previous_url": "",
     "sources": [
       {
-        "url": "https://vavoo.to/live2/play3/2170921221.m3u8",
-        "headers": {},
-        "probe": "not_checked"
-      }
-    ]
-  },
-  {
-    "name": "SINEVIZYON TURK 9 (7)",
-    "url": "https://vavoo.to/live2/play3/1045765988.m3u8",
-    "group": "Turkey",
-    "tvg_id": "SinevizyonTurk9.tr",
-    "logo": "",
-    "country": "TR",
-    "headers": {},
-    "probe": "not_checked",
-    "url_status": "new",
-    "previous_url": "",
-    "sources": [
-      {
-        "url": "https://vavoo.to/live2/play3/1045765988.m3u8",
+        "url": "https://vavoo.to/live2/play3/3154479285.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
@@ -3610,25 +3610,6 @@
     ]
   },
   {
-    "name": "SPOR SMART 1 (7)",
-    "url": "https://vavoo.to/live2/play3/3278735965.m3u8",
-    "group": "Turkey",
-    "tvg_id": "SporSmart1.tr",
-    "logo": "",
-    "country": "TR",
-    "headers": {},
-    "probe": "not_checked",
-    "url_status": "new",
-    "previous_url": "",
-    "sources": [
-      {
-        "url": "https://vavoo.to/live2/play3/3278735965.m3u8",
-        "headers": {},
-        "probe": "not_checked"
-      }
-    ]
-  },
-  {
     "name": "SPOR SMART 2 (7)",
     "url": "https://vavoo.to/live2/play3/2228088973.m3u8",
     "group": "Turkey",
@@ -3661,6 +3642,25 @@
     "sources": [
       {
         "url": "https://vavoo.to/live2/play3/863472446.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
+    "name": "TAY (7)",
+    "url": "https://vavoo.to/live2/play3/2927324913.m3u8",
+    "group": "Turkey",
+    "tvg_id": "Tay.tr",
+    "logo": "",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/2927324913.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
@@ -3756,6 +3756,25 @@
     "sources": [
       {
         "url": "https://vavoo.to/live2/play3/182286475.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
+    "name": "TGRT HABER (7)",
+    "url": "https://vavoo.to/live2/play3/1684631959.m3u8",
+    "group": "Turkey",
+    "tvg_id": "TGRTHaber.tr",
+    "logo": "https://i.imgur.com/PrxwKDw.png",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/1684631959.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
@@ -3933,6 +3952,25 @@
     ]
   },
   {
+    "name": "TRT 1 (7)",
+    "url": "https://vavoo.to/live2/play3/115261333.m3u8",
+    "group": "Turkey",
+    "tvg_id": "TRT1.tr",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/TRT_1_logo_%282021-%29.svg/960px-TRT_1_logo_%282021-%29.svg.png",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/115261333.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
     "name": "TRT 2 (7)",
     "url": "https://vavoo.to/live2/play3/1098827077.m3u8",
     "group": "Turkey",
@@ -3946,6 +3984,25 @@
     "sources": [
       {
         "url": "https://vavoo.to/live2/play3/1098827077.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
+    "name": "TRT AVAZ (7)",
+    "url": "https://vavoo.to/live2/play3/4076672974.m3u8",
+    "group": "Turkey",
+    "tvg_id": "TRTAvaz.tr",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TRT_Avaz_logo.svg/960px-TRT_Avaz_logo.svg.png",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/4076672974.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
@@ -3979,7 +4036,7 @@
     "country": "TR",
     "headers": {},
     "probe": "not_checked",
-    "url_status": "new",
+    "url_status": "unchanged",
     "previous_url": "",
     "sources": [
       {
@@ -4047,19 +4104,19 @@
     ]
   },
   {
-    "name": "TRT HABER (7)",
-    "url": "https://vavoo.to/live2/play3/1890976041.m3u8",
+    "name": "TRT KURDI (7)",
+    "url": "https://vavoo.to/live2/play3/175696837.m3u8",
     "group": "Turkey",
-    "tvg_id": "TRTHaber.tr",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/TRT_Haber_Eyl%C3%BCl_2020_Logo.svg/960px-TRT_Haber_Eyl%C3%BCl_2020_Logo.svg.png",
+    "tvg_id": "TRTKurdi.tr",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/TRT_Kurd%C3%AE_logo.svg/960px-TRT_Kurd%C3%AE_logo.svg.png",
     "country": "TR",
     "headers": {},
     "probe": "not_checked",
-    "url_status": "unchanged",
+    "url_status": "new",
     "previous_url": "",
     "sources": [
       {
-        "url": "https://vavoo.to/live2/play3/1890976041.m3u8",
+        "url": "https://vavoo.to/live2/play3/175696837.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
@@ -4207,11 +4264,30 @@
     "country": "TR",
     "headers": {},
     "probe": "not_checked",
-    "url_status": "new",
+    "url_status": "unchanged",
     "previous_url": "",
     "sources": [
       {
         "url": "https://vavoo.to/live2/play3/1193276019.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
+    "name": "TV 41 (7)",
+    "url": "https://vavoo.to/live2/play3/49546714.m3u8",
+    "group": "Turkey",
+    "tvg_id": "TV41.tr",
+    "logo": "https://i.imgur.com/6T472LM.png",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/49546714.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
@@ -4484,6 +4560,25 @@
     ]
   },
   {
+    "name": "VIZYON 58 TV SIVAS (7)",
+    "url": "https://vavoo.to/live2/play3/2278118654.m3u8",
+    "group": "Turkey",
+    "tvg_id": "Vizyon58TvSivas.tr",
+    "logo": "",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/2278118654.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
     "name": "VUSLAT TV (7)",
     "url": "https://vavoo.to/live2/play3/1061752758.m3u8",
     "group": "Turkey",
@@ -4516,6 +4611,25 @@
     "sources": [
       {
         "url": "https://vavoo.to/live2/play3/4204615990.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
+    "name": "YESILCAM 1 (7)",
+    "url": "https://vavoo.to/live2/play3/1952835738.m3u8",
+    "group": "Turkey",
+    "tvg_id": "Yesilcam1.tr",
+    "logo": "",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/1952835738.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
@@ -4750,6 +4864,25 @@
     ]
   },
   {
+    "name": "AFROTURK TV (6)",
+    "url": "https://vavoo.to/live2/play3/208059042.m3u8",
+    "group": "Turkey",
+    "tvg_id": "AfroturkTV.tr",
+    "logo": "/live2/logo/208059042.png",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/208059042.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
     "name": "AGRO TV (6)",
     "url": "https://vavoo.to/live2/play3/1633587820.m3u8",
     "group": "Turkey",
@@ -4910,7 +5043,7 @@
     "country": "TR",
     "headers": {},
     "probe": "not_checked",
-    "url_status": "new",
+    "url_status": "unchanged",
     "previous_url": "",
     "sources": [
       {
@@ -4934,6 +5067,25 @@
     "sources": [
       {
         "url": "https://vavoo.to/live2/play3/2853730703.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
+    "name": "ARKADAG (6)",
+    "url": "https://vavoo.to/live2/play3/3293739828.m3u8",
+    "group": "Turkey",
+    "tvg_id": "Arkadag.tr",
+    "logo": "/live2/logo/3293739828.png",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/3293739828.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
@@ -5029,6 +5181,25 @@
     "sources": [
       {
         "url": "https://vavoo.to/live2/play3/2618455562.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
+    "name": "BEIN BOX OFFICE 1 (6)",
+    "url": "https://vavoo.to/live2/play3/2930746102.m3u8",
+    "group": "Turkey",
+    "tvg_id": "beINBoxOffice1.tr",
+    "logo": "/live2/logo/2930746102.png",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/2930746102.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
@@ -5157,7 +5328,7 @@
     "country": "TR",
     "headers": {},
     "probe": "not_checked",
-    "url_status": "new",
+    "url_status": "unchanged",
     "previous_url": "",
     "sources": [
       {
@@ -5214,7 +5385,7 @@
     "country": "TR",
     "headers": {},
     "probe": "not_checked",
-    "url_status": "new",
+    "url_status": "unchanged",
     "previous_url": "",
     "sources": [
       {
@@ -5238,25 +5409,6 @@
     "sources": [
       {
         "url": "https://vavoo.to/live2/play3/3390575948.m3u8",
-        "headers": {},
-        "probe": "not_checked"
-      }
-    ]
-  },
-  {
-    "name": "BEIN SERIES 1 (6)",
-    "url": "https://vavoo.to/live2/play3/2190922298.m3u8",
-    "group": "Turkey",
-    "tvg_id": "BeinSeries1.tr",
-    "logo": "/live2/logo/2190922298.png",
-    "country": "TR",
-    "headers": {},
-    "probe": "not_checked",
-    "url_status": "unchanged",
-    "previous_url": "",
-    "sources": [
-      {
-        "url": "https://vavoo.to/live2/play3/2190922298.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
@@ -5423,11 +5575,30 @@
     "country": "TR",
     "headers": {},
     "probe": "not_checked",
-    "url_status": "new",
+    "url_status": "unchanged",
     "previous_url": "",
     "sources": [
       {
         "url": "https://vavoo.to/live2/play3/1197336000.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
+    "name": "BEIN SPORTS MAX 1 (6)",
+    "url": "https://vavoo.to/live2/play3/1221587067.m3u8",
+    "group": "Turkey",
+    "tvg_id": "BeinSportsMax1.tr",
+    "logo": "/live2/logo/1221587067.png",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/1221587067.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
@@ -5605,6 +5776,25 @@
     ]
   },
   {
+    "name": "CAILLOU (6)",
+    "url": "https://vavoo.to/live2/play3/4136709820.m3u8",
+    "group": "Turkey",
+    "tvg_id": "Caillou.tr",
+    "logo": "/live2/logo/4136709820.png",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/4136709820.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
     "name": "CAN TV (6)",
     "url": "https://vavoo.to/live2/play3/3900702315.m3u8",
     "group": "Turkey",
@@ -5643,6 +5833,25 @@
     ]
   },
   {
+    "name": "CARTOONITO (6)",
+    "url": "https://vavoo.to/live2/play3/178755989.m3u8",
+    "group": "Turkey",
+    "tvg_id": "Cartoonito.tr",
+    "logo": "",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/178755989.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
     "name": "CAY TV (6)",
     "url": "https://vavoo.to/live2/play3/2650916441.m3u8",
     "group": "Turkey",
@@ -5675,6 +5884,25 @@
     "sources": [
       {
         "url": "https://vavoo.to/live2/play3/3124431103.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
+    "name": "CINE 1 (6)",
+    "url": "https://vavoo.to/live2/play3/831052731.m3u8",
+    "group": "Turkey",
+    "tvg_id": "Cine1.tr",
+    "logo": "https://www.cine1.com.tr/img/cine1loogo.png",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/831052731.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
@@ -5770,6 +5998,25 @@
     "sources": [
       {
         "url": "https://vavoo.to/live2/play3/4022359276.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
+    "name": "DIM TV (6)",
+    "url": "https://vavoo.to/live2/play3/1072972009.m3u8",
+    "group": "Turkey",
+    "tvg_id": "DimTV.tr",
+    "logo": "/live2/logo/1072972009.png",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/1072972009.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
@@ -5884,6 +6131,25 @@
     "sources": [
       {
         "url": "https://vavoo.to/live2/play3/1195429280.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
+    "name": "DOCUBOX (6)",
+    "url": "https://vavoo.to/live2/play3/2669024510.m3u8",
+    "group": "Turkey",
+    "tvg_id": "Docubox.tr",
+    "logo": "/live2/logo/2669024510.png",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/2669024510.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
@@ -6099,6 +6365,44 @@
     ]
   },
   {
+    "name": "ENO ANIMASYON (6)",
+    "url": "https://vavoo.to/live2/play3/659694487.m3u8",
+    "group": "Turkey",
+    "tvg_id": "EnoAnimasyon.tr",
+    "logo": "",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/659694487.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
+    "name": "ENO WESTERN (6)",
+    "url": "https://vavoo.to/live2/play3/1329952795.m3u8",
+    "group": "Turkey",
+    "tvg_id": "EnoWestern.tr",
+    "logo": "",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/1329952795.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
     "name": "ERCIS TV (6)",
     "url": "https://vavoo.to/live2/play3/2901457550.m3u8",
     "group": "Turkey",
@@ -6245,25 +6549,6 @@
     "sources": [
       {
         "url": "https://vavoo.to/live2/play3/3458631461.m3u8",
-        "headers": {},
-        "probe": "not_checked"
-      }
-    ]
-  },
-  {
-    "name": "EUROSPORT 2 (6)",
-    "url": "https://vavoo.to/live2/play3/2307325429.m3u8",
-    "group": "Turkey",
-    "tvg_id": "Eurosport2.tr",
-    "logo": "/live2/logo/2307325429.png",
-    "country": "TR",
-    "headers": {},
-    "probe": "not_checked",
-    "url_status": "unchanged",
-    "previous_url": "",
-    "sources": [
-      {
-        "url": "https://vavoo.to/live2/play3/2307325429.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
@@ -6631,25 +6916,6 @@
     ]
   },
   {
-    "name": "KADIRGA TV (6)",
-    "url": "https://vavoo.to/live2/play3/2093940826.m3u8",
-    "group": "Turkey",
-    "tvg_id": "KadirgaTV.tr",
-    "logo": "/live2/logo/2093940826.png",
-    "country": "TR",
-    "headers": {},
-    "probe": "not_checked",
-    "url_status": "unchanged",
-    "previous_url": "",
-    "sources": [
-      {
-        "url": "https://vavoo.to/live2/play3/2093940826.m3u8",
-        "headers": {},
-        "probe": "not_checked"
-      }
-    ]
-  },
-  {
     "name": "KANAL 12 (6)",
     "url": "https://vavoo.to/live2/play3/2917371409.m3u8",
     "group": "Turkey",
@@ -6916,25 +7182,6 @@
     ]
   },
   {
-    "name": "KANAL HAYAT (6)",
-    "url": "https://vavoo.to/live2/play3/897076110.m3u8",
-    "group": "Turkey",
-    "tvg_id": "KanalHayat.tr",
-    "logo": "/live2/logo/897076110.png",
-    "country": "TR",
-    "headers": {},
-    "probe": "not_checked",
-    "url_status": "unchanged",
-    "previous_url": "",
-    "sources": [
-      {
-        "url": "https://vavoo.to/live2/play3/897076110.m3u8",
-        "headers": {},
-        "probe": "not_checked"
-      }
-    ]
-  },
-  {
     "name": "KANAL URFA (6)",
     "url": "https://vavoo.to/live2/play3/847659673.m3u8",
     "group": "Turkey",
@@ -7000,7 +7247,7 @@
     "country": "TR",
     "headers": {},
     "probe": "not_checked",
-    "url_status": "new",
+    "url_status": "unchanged",
     "previous_url": "",
     "sources": [
       {
@@ -7024,6 +7271,25 @@
     "sources": [
       {
         "url": "https://vavoo.to/live2/play3/3962582829.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
+    "name": "KIBRIS GENÇ TV (6)",
+    "url": "https://vavoo.to/live2/play3/3115477419.m3u8",
+    "group": "Turkey",
+    "tvg_id": "KibrisGenTv.tr",
+    "logo": "/live2/logo/3115477419.png",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/3115477419.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
@@ -7076,7 +7342,7 @@
     "country": "TR",
     "headers": {},
     "probe": "not_checked",
-    "url_status": "new",
+    "url_status": "unchanged",
     "previous_url": "",
     "sources": [
       {
@@ -7195,6 +7461,25 @@
     "sources": [
       {
         "url": "https://vavoo.to/live2/play3/3035951797.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
+    "name": "KÖY TV (6)",
+    "url": "https://vavoo.to/live2/play3/870320507.m3u8",
+    "group": "Turkey",
+    "tvg_id": "KoyTV.tr",
+    "logo": "/live2/logo/870320507.png",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/870320507.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
@@ -7361,7 +7646,7 @@
     "country": "TR",
     "headers": {},
     "probe": "not_checked",
-    "url_status": "new",
+    "url_status": "unchanged",
     "previous_url": "",
     "sources": [
       {
@@ -7429,6 +7714,25 @@
     ]
   },
   {
+    "name": "MAX ANIMASYON 1 (6)",
+    "url": "https://vavoo.to/live2/play3/3343751751.m3u8",
+    "group": "Turkey",
+    "tvg_id": "MaxAnimasyon1.tr",
+    "logo": "",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/3343751751.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
     "name": "MAX ANIMASYON 2 (6)",
     "url": "https://vavoo.to/live2/play3/2163073175.m3u8",
     "group": "Turkey",
@@ -7456,7 +7760,7 @@
     "country": "TR",
     "headers": {},
     "probe": "not_checked",
-    "url_status": "new",
+    "url_status": "unchanged",
     "previous_url": "",
     "sources": [
       {
@@ -7486,10 +7790,10 @@
     ]
   },
   {
-    "name": "MAX STAR WARS (6)",
-    "url": "https://vavoo.to/live2/play3/1921170824.m3u8",
+    "name": "MAX PREMIER (6)",
+    "url": "https://vavoo.to/live2/play3/858266837.m3u8",
     "group": "Turkey",
-    "tvg_id": "MaxStarWars.tr",
+    "tvg_id": "MaxPremier.tr",
     "logo": "",
     "country": "TR",
     "headers": {},
@@ -7498,17 +7802,17 @@
     "previous_url": "",
     "sources": [
       {
-        "url": "https://vavoo.to/live2/play3/1921170824.m3u8",
+        "url": "https://vavoo.to/live2/play3/858266837.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
     ]
   },
   {
-    "name": "MAX TURK (6)",
-    "url": "https://vavoo.to/live2/play3/1222272481.m3u8",
+    "name": "MAX STAR WARS (6)",
+    "url": "https://vavoo.to/live2/play3/1921170824.m3u8",
     "group": "Turkey",
-    "tvg_id": "MaxTurk.tr",
+    "tvg_id": "MaxStarWars.tr",
     "logo": "",
     "country": "TR",
     "headers": {},
@@ -7517,7 +7821,7 @@
     "previous_url": "",
     "sources": [
       {
-        "url": "https://vavoo.to/live2/play3/1222272481.m3u8",
+        "url": "https://vavoo.to/live2/play3/1921170824.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
@@ -7570,7 +7874,7 @@
     "country": "TR",
     "headers": {},
     "probe": "not_checked",
-    "url_status": "new",
+    "url_status": "unchanged",
     "previous_url": "",
     "sources": [
       {
@@ -7627,7 +7931,7 @@
     "country": "TR",
     "headers": {},
     "probe": "not_checked",
-    "url_status": "new",
+    "url_status": "unchanged",
     "previous_url": "",
     "sources": [
       {
@@ -7657,19 +7961,19 @@
     ]
   },
   {
-    "name": "MEDINE TV (6)",
-    "url": "https://vavoo.to/live2/play3/1762330703.m3u8",
+    "name": "MED MUZIK (6)",
+    "url": "https://vavoo.to/live2/play3/1861216008.m3u8",
     "group": "Turkey",
-    "tvg_id": "MedineTv.tr",
-    "logo": "/live2/logo/1762330703.png",
+    "tvg_id": "MedMuzik.tr",
+    "logo": "/live2/logo/1861216008.png",
     "country": "TR",
     "headers": {},
     "probe": "not_checked",
-    "url_status": "unchanged",
+    "url_status": "new",
     "previous_url": "",
     "sources": [
       {
-        "url": "https://vavoo.to/live2/play3/1762330703.m3u8",
+        "url": "https://vavoo.to/live2/play3/1861216008.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
@@ -8083,7 +8387,7 @@
     "country": "TR",
     "headers": {},
     "probe": "not_checked",
-    "url_status": "new",
+    "url_status": "unchanged",
     "previous_url": "",
     "sources": [
       {
@@ -8221,6 +8525,25 @@
     "sources": [
       {
         "url": "https://vavoo.to/live2/play3/398846182.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
+    "name": "POWERTURK TAPTAZE (6)",
+    "url": "https://vavoo.to/live2/play3/1528106739.m3u8",
+    "group": "Turkey",
+    "tvg_id": "PowerTurkTaptaze.tr",
+    "logo": "/live2/logo/1528106739.png",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/1528106739.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
@@ -8596,7 +8919,7 @@
     "country": "TR",
     "headers": {},
     "probe": "not_checked",
-    "url_status": "new",
+    "url_status": "unchanged",
     "previous_url": "",
     "sources": [
       {
@@ -8672,7 +8995,7 @@
     "country": "TR",
     "headers": {},
     "probe": "not_checked",
-    "url_status": "new",
+    "url_status": "unchanged",
     "previous_url": "",
     "sources": [
       {
@@ -9052,7 +9375,7 @@
     "country": "TR",
     "headers": {},
     "probe": "not_checked",
-    "url_status": "new",
+    "url_status": "unchanged",
     "previous_url": "",
     "sources": [
       {
@@ -9348,6 +9671,25 @@
     ]
   },
   {
+    "name": "TIVI TÜRK (6)",
+    "url": "https://vavoo.to/live2/play3/702157954.m3u8",
+    "group": "Turkey",
+    "tvg_id": "TiviTrk.tr",
+    "logo": "/live2/logo/702157954.png",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/702157954.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
     "name": "TIVIBU SPOR (6)",
     "url": "https://vavoo.to/live2/play3/1159899920.m3u8",
     "group": "Turkey",
@@ -9470,7 +9812,7 @@
     "country": "TR",
     "headers": {},
     "probe": "not_checked",
-    "url_status": "new",
+    "url_status": "unchanged",
     "previous_url": "",
     "sources": [
       {
@@ -10032,6 +10374,44 @@
     ]
   },
   {
+    "name": "TV KAYSERI (6)",
+    "url": "https://vavoo.to/live2/play3/2378683302.m3u8",
+    "group": "Turkey",
+    "tvg_id": "TVKayseri.tr",
+    "logo": "/live2/logo/2378683302.png",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/2378683302.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
+    "name": "TV NET (6)",
+    "url": "https://vavoo.to/live2/play3/1225673773.m3u8",
+    "group": "Turkey",
+    "tvg_id": "TVNET.tr",
+    "logo": "/live2/logo/1225673773.png",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/1225673773.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
     "name": "TÜRKHABER TV (6)",
     "url": "https://vavoo.to/live2/play3/2012038243.m3u8",
     "group": "Turkey",
@@ -10108,6 +10488,25 @@
     ]
   },
   {
+    "name": "VIASAT HISTORY (6)",
+    "url": "https://vavoo.to/live2/play3/1900945213.m3u8",
+    "group": "Turkey",
+    "tvg_id": "ViasatHistory.tr",
+    "logo": "/live2/logo/1900945213.png",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/1900945213.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
     "name": "VINTAGE MUSIC (6)",
     "url": "https://vavoo.to/live2/play3/3440401226.m3u8",
     "group": "Turkey",
@@ -10121,6 +10520,44 @@
     "sources": [
       {
         "url": "https://vavoo.to/live2/play3/3440401226.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
+    "name": "VIYANA TV (6)",
+    "url": "https://vavoo.to/live2/play3/3442514805.m3u8",
+    "group": "Turkey",
+    "tvg_id": "ViyanaTv.tr",
+    "logo": "/live2/logo/3442514805.png",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/3442514805.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
+    "name": "VIZYON 58 (6)",
+    "url": "https://vavoo.to/live2/play3/1264201556.m3u8",
+    "group": "Turkey",
+    "tvg_id": "Vizyon58.tr",
+    "logo": "/live2/logo/1264201556.png",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/1264201556.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
@@ -10159,6 +10596,25 @@
     "sources": [
       {
         "url": "https://vavoo.to/live2/play3/3338159581.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
+    "name": "YESILCAM (6)",
+    "url": "https://vavoo.to/live2/play3/1584335383.m3u8",
+    "group": "Turkey",
+    "tvg_id": "Yesilcam.tr",
+    "logo": "",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/1584335383.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
@@ -10640,6 +11096,25 @@
     ]
   },
   {
+    "name": "4K TR: DUCK TV HD (1)",
+    "url": "https://vavoo.to/live2/play3/1709129189.m3u8",
+    "group": "Turkey",
+    "tvg_id": "TrDuckTv.tr",
+    "logo": "",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/1709129189.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
     "name": "4K TR: EKOL TV (1)",
     "url": "https://vavoo.to/live2/play3/2706210049.m3u8",
     "group": "Turkey",
@@ -10710,25 +11185,6 @@
     "sources": [
       {
         "url": "https://vavoo.to/live2/play3/4117227962.m3u8",
-        "headers": {},
-        "probe": "not_checked"
-      }
-    ]
-  },
-  {
-    "name": "4K TR: EXXEN TV (1)",
-    "url": "https://vavoo.to/live2/play3/194469526.m3u8",
-    "group": "Turkey",
-    "tvg_id": "TrExxenTv.tr",
-    "logo": "",
-    "country": "TR",
-    "headers": {},
-    "probe": "not_checked",
-    "url_status": "unchanged",
-    "previous_url": "",
-    "sources": [
-      {
-        "url": "https://vavoo.to/live2/play3/194469526.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
@@ -11047,7 +11503,7 @@
     "country": "TR",
     "headers": {},
     "probe": "not_checked",
-    "url_status": "new",
+    "url_status": "unchanged",
     "previous_url": "",
     "sources": [
       {
@@ -11204,25 +11660,6 @@
     "sources": [
       {
         "url": "https://vavoo.to/live2/play3/4244447384.m3u8",
-        "headers": {},
-        "probe": "not_checked"
-      }
-    ]
-  },
-  {
-    "name": "4K TR: POWER TV HD (1)",
-    "url": "https://vavoo.to/live2/play3/1307965662.m3u8",
-    "group": "Turkey",
-    "tvg_id": "powerturk.tr",
-    "logo": "",
-    "country": "TR",
-    "headers": {},
-    "probe": "not_checked",
-    "url_status": "unchanged",
-    "previous_url": "",
-    "sources": [
-      {
-        "url": "https://vavoo.to/live2/play3/1307965662.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
@@ -11446,7 +11883,7 @@
     "country": "TR",
     "headers": {},
     "probe": "not_checked",
-    "url_status": "new",
+    "url_status": "unchanged",
     "previous_url": "",
     "sources": [
       {
@@ -11774,25 +12211,6 @@
     "sources": [
       {
         "url": "https://vavoo.to/live2/play3/970382162.m3u8",
-        "headers": {},
-        "probe": "not_checked"
-      }
-    ]
-  },
-  {
-    "name": "4K TR: TRT OCUK HD (1)",
-    "url": "https://vavoo.to/live2/play3/3029180506.m3u8",
-    "group": "Turkey",
-    "tvg_id": "trtcocuk.tr",
-    "logo": "",
-    "country": "TR",
-    "headers": {},
-    "probe": "not_checked",
-    "url_status": "unchanged",
-    "previous_url": "",
-    "sources": [
-      {
-        "url": "https://vavoo.to/live2/play3/3029180506.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
@@ -12312,25 +12730,6 @@
     ]
   },
   {
-    "name": "AFYON T RK TV (1)",
-    "url": "https://vavoo.to/live2/play3/145755891.m3u8",
-    "group": "Turkey",
-    "tvg_id": "AfyonTRkTv.tr",
-    "logo": "",
-    "country": "TR",
-    "headers": {},
-    "probe": "not_checked",
-    "url_status": "new",
-    "previous_url": "",
-    "sources": [
-      {
-        "url": "https://vavoo.to/live2/play3/145755891.m3u8",
-        "headers": {},
-        "probe": "not_checked"
-      }
-    ]
-  },
-  {
     "name": "AHMET KAYA (1)",
     "url": "https://vavoo.to/live2/play3/292984675.m3u8",
     "group": "Turkey",
@@ -12401,25 +12800,6 @@
     "sources": [
       {
         "url": "https://vavoo.to/live2/play3/3728553873.m3u8",
-        "headers": {},
-        "probe": "not_checked"
-      }
-    ]
-  },
-  {
-    "name": "ALEM FM RADYOLAND (1)",
-    "url": "https://vavoo.to/live2/play3/1908714253.m3u8",
-    "group": "Turkey",
-    "tvg_id": "AlemFmRadyoland.tr",
-    "logo": "",
-    "country": "TR",
-    "headers": {},
-    "probe": "not_checked",
-    "url_status": "unchanged",
-    "previous_url": "",
-    "sources": [
-      {
-        "url": "https://vavoo.to/live2/play3/1908714253.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
@@ -12711,10 +13091,10 @@
     ]
   },
   {
-    "name": "BABA RADYO ARABESK (1)",
-    "url": "https://vavoo.to/live2/play3/4096569454.m3u8",
+    "name": "AV TV (1)",
+    "url": "https://vavoo.to/live2/play3/154080342.m3u8",
     "group": "Turkey",
-    "tvg_id": "BabaRadyoArabesk.tr",
+    "tvg_id": "AvTv.tr",
     "logo": "",
     "country": "TR",
     "headers": {},
@@ -12723,7 +13103,7 @@
     "previous_url": "",
     "sources": [
       {
-        "url": "https://vavoo.to/live2/play3/4096569454.m3u8",
+        "url": "https://vavoo.to/live2/play3/154080342.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
@@ -12762,25 +13142,6 @@
     "sources": [
       {
         "url": "https://vavoo.to/live2/play3/280573123.m3u8",
-        "headers": {},
-        "probe": "not_checked"
-      }
-    ]
-  },
-  {
-    "name": "BARIS MANCO (1)",
-    "url": "https://vavoo.to/live2/play3/2548448596.m3u8",
-    "group": "Turkey",
-    "tvg_id": "BarisManco.tr",
-    "logo": "",
-    "country": "TR",
-    "headers": {},
-    "probe": "not_checked",
-    "url_status": "unchanged",
-    "previous_url": "",
-    "sources": [
-      {
-        "url": "https://vavoo.to/live2/play3/2548448596.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
@@ -13528,25 +13889,6 @@
     ]
   },
   {
-    "name": "BLOOMBERGHT HD (1)",
-    "url": "https://vavoo.to/live2/play3/858568307.m3u8",
-    "group": "Turkey",
-    "tvg_id": "BloombergHT.tr",
-    "logo": "/live2/logo/858568307.png",
-    "country": "TR",
-    "headers": {},
-    "probe": "not_checked",
-    "url_status": "new",
-    "previous_url": "",
-    "sources": [
-      {
-        "url": "https://vavoo.to/live2/play3/858568307.m3u8",
-        "headers": {},
-        "probe": "not_checked"
-      }
-    ]
-  },
-  {
     "name": "BLOOMBERGHT RAW (1)",
     "url": "https://vavoo.to/live2/play3/3578150260.m3u8",
     "group": "Turkey",
@@ -13560,6 +13902,25 @@
     "sources": [
       {
         "url": "https://vavoo.to/live2/play3/3578150260.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
+    "name": "BONUS MASAL DIYARI (1)",
+    "url": "https://vavoo.to/live2/play3/1753590086.m3u8",
+    "group": "Turkey",
+    "tvg_id": "BonusMasalDiyari.tr",
+    "logo": "",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/1753590086.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
@@ -13674,6 +14035,25 @@
     "sources": [
       {
         "url": "https://vavoo.to/live2/play3/2672851185.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
+    "name": "CENGIZ KURTOGLU (1)",
+    "url": "https://vavoo.to/live2/play3/1871521087.m3u8",
+    "group": "Turkey",
+    "tvg_id": "CengizKurtoglu.tr",
+    "logo": "",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/1871521087.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
@@ -14174,10 +14554,10 @@
     ]
   },
   {
-    "name": "CINEVERSE AKS YON 5 (1)",
-    "url": "https://vavoo.to/live2/play3/771907853.m3u8",
+    "name": "CINEVERSE B L MKURGU 1 (1)",
+    "url": "https://vavoo.to/live2/play3/759608989.m3u8",
     "group": "Turkey",
-    "tvg_id": "CineverseAksYon5.tr",
+    "tvg_id": "CineverseBLMkurgu1.tr",
     "logo": "",
     "country": "TR",
     "headers": {},
@@ -14186,7 +14566,7 @@
     "previous_url": "",
     "sources": [
       {
-        "url": "https://vavoo.to/live2/play3/771907853.m3u8",
+        "url": "https://vavoo.to/live2/play3/759608989.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
@@ -14201,7 +14581,7 @@
     "country": "TR",
     "headers": {},
     "probe": "not_checked",
-    "url_status": "new",
+    "url_status": "unchanged",
     "previous_url": "",
     "sources": [
       {
@@ -14212,10 +14592,10 @@
     ]
   },
   {
-    "name": "CINEVERSE B L MKURGU 5 (1)",
-    "url": "https://vavoo.to/live2/play3/3636858973.m3u8",
+    "name": "CINEVERSE B L MKURGU 4 (1)",
+    "url": "https://vavoo.to/live2/play3/3852876269.m3u8",
     "group": "Turkey",
-    "tvg_id": "CineverseBLMkurgu5.tr",
+    "tvg_id": "CineverseBLMkurgu4.tr",
     "logo": "",
     "country": "TR",
     "headers": {},
@@ -14224,17 +14604,17 @@
     "previous_url": "",
     "sources": [
       {
-        "url": "https://vavoo.to/live2/play3/3636858973.m3u8",
+        "url": "https://vavoo.to/live2/play3/3852876269.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
     ]
   },
   {
-    "name": "CINEVERSE B L MKURGU 6 (1)",
-    "url": "https://vavoo.to/live2/play3/2674289293.m3u8",
+    "name": "CINEVERSE FANTASY 2 (1)",
+    "url": "https://vavoo.to/live2/play3/265525575.m3u8",
     "group": "Turkey",
-    "tvg_id": "CineverseBLMkurgu6.tr",
+    "tvg_id": "CineverseFantasy2.tr",
     "logo": "",
     "country": "TR",
     "headers": {},
@@ -14243,17 +14623,17 @@
     "previous_url": "",
     "sources": [
       {
-        "url": "https://vavoo.to/live2/play3/2674289293.m3u8",
+        "url": "https://vavoo.to/live2/play3/265525575.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
     ]
   },
   {
-    "name": "CINEVERSE FANTASY 5 (1)",
-    "url": "https://vavoo.to/live2/play3/3186836823.m3u8",
+    "name": "CINEVERSE FANTASY 3 (1)",
+    "url": "https://vavoo.to/live2/play3/850637047.m3u8",
     "group": "Turkey",
-    "tvg_id": "CineverseFantasy5.tr",
+    "tvg_id": "CineverseFantasy3.tr",
     "logo": "",
     "country": "TR",
     "headers": {},
@@ -14262,7 +14642,64 @@
     "previous_url": "",
     "sources": [
       {
-        "url": "https://vavoo.to/live2/play3/3186836823.m3u8",
+        "url": "https://vavoo.to/live2/play3/850637047.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
+    "name": "CINEVERSE FANTASY 4 (1)",
+    "url": "https://vavoo.to/live2/play3/2157145319.m3u8",
+    "group": "Turkey",
+    "tvg_id": "CineverseFantasy4.tr",
+    "logo": "",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/2157145319.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
+    "name": "CINEVERSE FANTASY 6 (1)",
+    "url": "https://vavoo.to/live2/play3/4199759751.m3u8",
+    "group": "Turkey",
+    "tvg_id": "CineverseFantasy6.tr",
+    "logo": "",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/4199759751.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
+    "name": "CINEVERSE FANTASY 8 (1)",
+    "url": "https://vavoo.to/live2/play3/1164149222.m3u8",
+    "group": "Turkey",
+    "tvg_id": "CineverseFantasy8.tr",
+    "logo": "",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/1164149222.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
@@ -14277,11 +14714,30 @@
     "country": "TR",
     "headers": {},
     "probe": "not_checked",
-    "url_status": "new",
+    "url_status": "unchanged",
     "previous_url": "",
     "sources": [
       {
         "url": "https://vavoo.to/live2/play3/754754209.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
+    "name": "CINEVERSE KORKU 3 (1)",
+    "url": "https://vavoo.to/live2/play3/295471889.m3u8",
+    "group": "Turkey",
+    "tvg_id": "CineverseKorku3.tr",
+    "logo": "",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/295471889.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
@@ -14296,11 +14752,49 @@
     "country": "TR",
     "headers": {},
     "probe": "not_checked",
-    "url_status": "new",
+    "url_status": "unchanged",
     "previous_url": "",
     "sources": [
       {
         "url": "https://vavoo.to/live2/play3/1716304384.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
+    "name": "CINEVERSE MARVEL 5 (1)",
+    "url": "https://vavoo.to/live2/play3/1398978412.m3u8",
+    "group": "Turkey",
+    "tvg_id": "CineverseMarvel5.tr",
+    "logo": "",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/1398978412.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
+    "name": "CINEVERSE V ZYON 3 (1)",
+    "url": "https://vavoo.to/live2/play3/4207132674.m3u8",
+    "group": "Turkey",
+    "tvg_id": "CineverseVZyon3.tr",
+    "logo": "",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/4207132674.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
@@ -14459,6 +14953,25 @@
     ]
   },
   {
+    "name": "DA VINC KIDS HD (1)",
+    "url": "https://vavoo.to/live2/play3/3983067532.m3u8",
+    "group": "Turkey",
+    "tvg_id": "DaVincKids.tr",
+    "logo": "",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/3983067532.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
     "name": "DENIZLI DEHA TV (1)",
     "url": "https://vavoo.to/live2/play3/230189059.m3u8",
     "group": "Turkey",
@@ -14605,6 +15118,25 @@
     "sources": [
       {
         "url": "https://vavoo.to/live2/play3/1772892321.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
+    "name": "DISNEY XD HD (1)",
+    "url": "https://vavoo.to/live2/play3/3422853680.m3u8",
+    "group": "Turkey",
+    "tvg_id": "DisneyXd.tr",
+    "logo": "",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/3422853680.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
@@ -14771,30 +15303,11 @@
     "country": "TR",
     "headers": {},
     "probe": "not_checked",
-    "url_status": "new",
-    "previous_url": "",
-    "sources": [
-      {
-        "url": "https://vavoo.to/live2/play3/657495272.m3u8",
-        "headers": {},
-        "probe": "not_checked"
-      }
-    ]
-  },
-  {
-    "name": "EKOL SPOR HD (1)",
-    "url": "https://vavoo.to/live2/play3/814969642.m3u8",
-    "group": "Turkey",
-    "tvg_id": "GS TV HD-TR",
-    "logo": "/live2/logo/814969642.png",
-    "country": "TR",
-    "headers": {},
-    "probe": "not_checked",
     "url_status": "unchanged",
     "previous_url": "",
     "sources": [
       {
-        "url": "https://vavoo.to/live2/play3/814969642.m3u8",
+        "url": "https://vavoo.to/live2/play3/657495272.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
@@ -14814,6 +15327,25 @@
     "sources": [
       {
         "url": "https://vavoo.to/live2/play3/3448641845.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
+    "name": "EKOL TV SD (1)",
+    "url": "https://vavoo.to/live2/play3/3549408298.m3u8",
+    "group": "Turkey",
+    "tvg_id": "24.tr",
+    "logo": "",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/3549408298.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
@@ -14999,7 +15531,7 @@
     "country": "TR",
     "headers": {},
     "probe": "not_checked",
-    "url_status": "new",
+    "url_status": "unchanged",
     "previous_url": "",
     "sources": [
       {
@@ -15010,8 +15542,27 @@
     ]
   },
   {
-    "name": "EXXEN TV SPOR 1 (1)",
-    "url": "https://vavoo.to/live2/play3/1208369995.m3u8",
+    "name": "EXXEN TV SPOR 1 720P (1)",
+    "url": "https://vavoo.to/live2/play3/3333902867.m3u8",
+    "group": "Turkey",
+    "tvg_id": "ExxenTvSpor1720P.tr",
+    "logo": "",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/3333902867.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
+    "name": "EXXEN TV SPOR 1 UHD (1)",
+    "url": "https://vavoo.to/live2/play3/3814925371.m3u8",
     "group": "Turkey",
     "tvg_id": "ExxenTvSpor1.tr",
     "logo": "",
@@ -15022,26 +15573,26 @@
     "previous_url": "",
     "sources": [
       {
-        "url": "https://vavoo.to/live2/play3/1208369995.m3u8",
+        "url": "https://vavoo.to/live2/play3/3814925371.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
     ]
   },
   {
-    "name": "EXXEN TV SPOR 1 HD (1)",
-    "url": "https://vavoo.to/live2/play3/1204200801.m3u8",
+    "name": "EXXEN TV SPOR 2 HD (1)",
+    "url": "https://vavoo.to/live2/play3/3377046146.m3u8",
     "group": "Turkey",
-    "tvg_id": "ExxenTvSpor1.tr",
+    "tvg_id": "ExxenTvSpor2.tr",
     "logo": "",
     "country": "TR",
     "headers": {},
     "probe": "not_checked",
-    "url_status": "unchanged",
+    "url_status": "new",
     "previous_url": "",
     "sources": [
       {
-        "url": "https://vavoo.to/live2/play3/1204200801.m3u8",
+        "url": "https://vavoo.to/live2/play3/3377046146.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
@@ -15056,7 +15607,7 @@
     "country": "TR",
     "headers": {},
     "probe": "not_checked",
-    "url_status": "new",
+    "url_status": "unchanged",
     "previous_url": "",
     "sources": [
       {
@@ -15080,6 +15631,25 @@
     "sources": [
       {
         "url": "https://vavoo.to/live2/play3/851841067.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
+    "name": "EXXEN TV SPOR 4 (1)",
+    "url": "https://vavoo.to/live2/play3/2162609211.m3u8",
+    "group": "Turkey",
+    "tvg_id": "ExxenTvSpor4.tr",
+    "logo": "",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/2162609211.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
@@ -15118,6 +15688,25 @@
     "sources": [
       {
         "url": "https://vavoo.to/live2/play3/3343300331.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
+    "name": "EXXEN TV SPOR 8 (1)",
+    "url": "https://vavoo.to/live2/play3/1159078202.m3u8",
+    "group": "Turkey",
+    "tvg_id": "ExxenTvSpor8.tr",
+    "logo": "",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/1159078202.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
@@ -15409,25 +15998,6 @@
     ]
   },
   {
-    "name": "FM TV (1)",
-    "url": "https://vavoo.to/live2/play3/1285510370.m3u8",
-    "group": "Turkey",
-    "tvg_id": "FMTV.tr",
-    "logo": "https://i.imgur.com/nCzpHWM.png",
-    "country": "TR",
-    "headers": {},
-    "probe": "not_checked",
-    "url_status": "new",
-    "previous_url": "",
-    "sources": [
-      {
-        "url": "https://vavoo.to/live2/play3/1285510370.m3u8",
-        "headers": {},
-        "probe": "not_checked"
-      }
-    ]
-  },
-  {
     "name": "FOX CRIME HEVC (1)",
     "url": "https://vavoo.to/live2/play3/3150381038.m3u8",
     "group": "Turkey",
@@ -15683,7 +16253,7 @@
     "country": "TR",
     "headers": {},
     "probe": "not_checked",
-    "url_status": "new",
+    "url_status": "unchanged",
     "previous_url": "",
     "sources": [
       {
@@ -15764,6 +16334,25 @@
     "sources": [
       {
         "url": "https://vavoo.to/live2/play3/2360854158.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
+    "name": "HABER TURK HEVC (1)",
+    "url": "https://vavoo.to/live2/play3/1857563183.m3u8",
+    "group": "Turkey",
+    "tvg_id": "haberturk.tr",
+    "logo": "",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/1857563183.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
@@ -15998,6 +16587,44 @@
     ]
   },
   {
+    "name": "HZ MERYEM (1)",
+    "url": "https://vavoo.to/live2/play3/961307496.m3u8",
+    "group": "Turkey",
+    "tvg_id": "HzMeryem.tr",
+    "logo": "",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/961307496.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
+    "name": "HZ OMER (1)",
+    "url": "https://vavoo.to/live2/play3/340307369.m3u8",
+    "group": "Turkey",
+    "tvg_id": "HzOmer.tr",
+    "logo": "",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/340307369.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
     "name": "IBRAHIM ERKAL (1)",
     "url": "https://vavoo.to/live2/play3/3035925554.m3u8",
     "group": "Turkey",
@@ -16068,6 +16695,25 @@
     "sources": [
       {
         "url": "https://vavoo.to/live2/play3/1743510188.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
+    "name": "ISVI RE VIZYON TV (1)",
+    "url": "https://vavoo.to/live2/play3/1676737490.m3u8",
+    "group": "Turkey",
+    "tvg_id": "IsviReVizyonTv.tr",
+    "logo": "",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/1676737490.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
@@ -16397,25 +17043,6 @@
     ]
   },
   {
-    "name": "KARADENIZ BRTV (1)",
-    "url": "https://vavoo.to/live2/play3/1846780399.m3u8",
-    "group": "Turkey",
-    "tvg_id": "KaradenizBrtv.tr",
-    "logo": "",
-    "country": "TR",
-    "headers": {},
-    "probe": "not_checked",
-    "url_status": "unchanged",
-    "previous_url": "",
-    "sources": [
-      {
-        "url": "https://vavoo.to/live2/play3/1846780399.m3u8",
-        "headers": {},
-        "probe": "not_checked"
-      }
-    ]
-  },
-  {
     "name": "KAYSERI KAY TV (1)",
     "url": "https://vavoo.to/live2/play3/168048388.m3u8",
     "group": "Turkey",
@@ -16424,7 +17051,7 @@
     "country": "TR",
     "headers": {},
     "probe": "not_checked",
-    "url_status": "new",
+    "url_status": "unchanged",
     "previous_url": "",
     "sources": [
       {
@@ -16511,6 +17138,25 @@
     ]
   },
   {
+    "name": "KONYA KON TV (1)",
+    "url": "https://vavoo.to/live2/play3/3759364273.m3u8",
+    "group": "Turkey",
+    "tvg_id": "KonyaKonTv.tr",
+    "logo": "",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/3759364273.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
     "name": "KOZA TV (1)",
     "url": "https://vavoo.to/live2/play3/3946938534.m3u8",
     "group": "Turkey",
@@ -16557,11 +17203,30 @@
     "country": "TR",
     "headers": {},
     "probe": "not_checked",
-    "url_status": "new",
+    "url_status": "unchanged",
     "previous_url": "",
     "sources": [
       {
         "url": "https://vavoo.to/live2/play3/3585033856.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
+    "name": "KRAL FM ARABESK (1)",
+    "url": "https://vavoo.to/live2/play3/2220807783.m3u8",
+    "group": "Turkey",
+    "tvg_id": "KralFmArabesk.tr",
+    "logo": "",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/2220807783.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
@@ -16576,7 +17241,7 @@
     "country": "TR",
     "headers": {},
     "probe": "not_checked",
-    "url_status": "new",
+    "url_status": "unchanged",
     "previous_url": "",
     "sources": [
       {
@@ -16587,19 +17252,19 @@
     ]
   },
   {
-    "name": "KRAL TV HD (1)",
-    "url": "https://vavoo.to/live2/play3/2879812830.m3u8",
+    "name": "KRAL POP RADYO T RK E POP (1)",
+    "url": "https://vavoo.to/live2/play3/3295096268.m3u8",
     "group": "Turkey",
-    "tvg_id": "KralTV.tr",
-    "logo": "https://i.imgur.com/GeEDOPN.png",
+    "tvg_id": "KralPopRadyoTRkEPop.tr",
+    "logo": "",
     "country": "TR",
     "headers": {},
     "probe": "not_checked",
-    "url_status": "unchanged",
+    "url_status": "new",
     "previous_url": "",
     "sources": [
       {
-        "url": "https://vavoo.to/live2/play3/2879812830.m3u8",
+        "url": "https://vavoo.to/live2/play3/3295096268.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
@@ -16747,30 +17412,11 @@
     "country": "TR",
     "headers": {},
     "probe": "not_checked",
-    "url_status": "new",
-    "previous_url": "",
-    "sources": [
-      {
-        "url": "https://vavoo.to/live2/play3/4062866760.m3u8",
-        "headers": {},
-        "probe": "not_checked"
-      }
-    ]
-  },
-  {
-    "name": "MAM EBU HANIFE (1)",
-    "url": "https://vavoo.to/live2/play3/1986235183.m3u8",
-    "group": "Turkey",
-    "tvg_id": "MamEbuHanife.tr",
-    "logo": "",
-    "country": "TR",
-    "headers": {},
-    "probe": "not_checked",
     "url_status": "unchanged",
     "previous_url": "",
     "sources": [
       {
-        "url": "https://vavoo.to/live2/play3/1986235183.m3u8",
+        "url": "https://vavoo.to/live2/play3/4062866760.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
@@ -16804,7 +17450,7 @@
     "country": "TR",
     "headers": {},
     "probe": "not_checked",
-    "url_status": "new",
+    "url_status": "unchanged",
     "previous_url": "",
     "sources": [
       {
@@ -16847,6 +17493,25 @@
     "sources": [
       {
         "url": "https://vavoo.to/live2/play3/1480015488.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
+    "name": "MESAJ TV (1)",
+    "url": "https://vavoo.to/live2/play3/1751593588.m3u8",
+    "group": "Turkey",
+    "tvg_id": "MesajTv.tr",
+    "logo": "",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/1751593588.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
@@ -16910,25 +17575,6 @@
     ]
   },
   {
-    "name": "MONTAG & FREITAG BULLI (1)",
-    "url": "https://vavoo.to/live2/play3/2862980701.m3u8",
-    "group": "Turkey",
-    "tvg_id": "MontagFreitagBulli.tr",
-    "logo": "",
-    "country": "TR",
-    "headers": {},
-    "probe": "not_checked",
-    "url_status": "unchanged",
-    "previous_url": "",
-    "sources": [
-      {
-        "url": "https://vavoo.to/live2/play3/2862980701.m3u8",
-        "headers": {},
-        "probe": "not_checked"
-      }
-    ]
-  },
-  {
     "name": "MTV LIVE (1)",
     "url": "https://vavoo.to/live2/play3/417807156.m3u8",
     "group": "Turkey",
@@ -16942,6 +17588,25 @@
     "sources": [
       {
         "url": "https://vavoo.to/live2/play3/417807156.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
+    "name": "MUSLUM GURSES (1)",
+    "url": "https://vavoo.to/live2/play3/195374549.m3u8",
+    "group": "Turkey",
+    "tvg_id": "MuslumGurses.tr",
+    "logo": "",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/195374549.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
@@ -17355,7 +18020,7 @@
     "country": "TR",
     "headers": {},
     "probe": "not_checked",
-    "url_status": "new",
+    "url_status": "unchanged",
     "previous_url": "",
     "sources": [
       {
@@ -17526,7 +18191,7 @@
     "country": "TR",
     "headers": {},
     "probe": "not_checked",
-    "url_status": "new",
+    "url_status": "unchanged",
     "previous_url": "",
     "sources": [
       {
@@ -17556,10 +18221,10 @@
     ]
   },
   {
-    "name": "POWER TURK HD (1)",
-    "url": "https://vavoo.to/live2/play3/714196738.m3u8",
+    "name": "POWER T RK T RK E POP (1)",
+    "url": "https://vavoo.to/live2/play3/2703806315.m3u8",
     "group": "Turkey",
-    "tvg_id": "powerturk.tr",
+    "tvg_id": "PowerTRkTRkEPop.tr",
     "logo": "",
     "country": "TR",
     "headers": {},
@@ -17568,7 +18233,7 @@
     "previous_url": "",
     "sources": [
       {
-        "url": "https://vavoo.to/live2/play3/714196738.m3u8",
+        "url": "https://vavoo.to/live2/play3/2703806315.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
@@ -17651,10 +18316,10 @@
     ]
   },
   {
-    "name": "S PER FM T RK E POP (1)",
-    "url": "https://vavoo.to/live2/play3/460410710.m3u8",
+    "name": "RETRO T RK T RK E KLASIK (1)",
+    "url": "https://vavoo.to/live2/play3/3415299258.m3u8",
     "group": "Turkey",
-    "tvg_id": "SPerFmTRkEPop.tr",
+    "tvg_id": "RetroTRkTRkEKlasik.tr",
     "logo": "",
     "country": "TR",
     "headers": {},
@@ -17663,26 +18328,7 @@
     "previous_url": "",
     "sources": [
       {
-        "url": "https://vavoo.to/live2/play3/460410710.m3u8",
-        "headers": {},
-        "probe": "not_checked"
-      }
-    ]
-  },
-  {
-    "name": "S SPORT+10 MAC SAATI (1)",
-    "url": "https://vavoo.to/live2/play3/1024063139.m3u8",
-    "group": "Turkey",
-    "tvg_id": "SSport10MacSaati.tr",
-    "logo": "",
-    "country": "TR",
-    "headers": {},
-    "probe": "not_checked",
-    "url_status": "unchanged",
-    "previous_url": "",
-    "sources": [
-      {
-        "url": "https://vavoo.to/live2/play3/1024063139.m3u8",
+        "url": "https://vavoo.to/live2/play3/3415299258.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
@@ -17740,25 +18386,6 @@
     "sources": [
       {
         "url": "https://vavoo.to/live2/play3/1218628805.m3u8",
-        "headers": {},
-        "probe": "not_checked"
-      }
-    ]
-  },
-  {
-    "name": "S SPORT+9 MAC SAATI (1)",
-    "url": "https://vavoo.to/live2/play3/2781992112.m3u8",
-    "group": "Turkey",
-    "tvg_id": "SSport9MacSaati.tr",
-    "logo": "",
-    "country": "TR",
-    "headers": {},
-    "probe": "not_checked",
-    "url_status": "unchanged",
-    "previous_url": "",
-    "sources": [
-      {
-        "url": "https://vavoo.to/live2/play3/2781992112.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
@@ -17873,6 +18500,25 @@
     "sources": [
       {
         "url": "https://vavoo.to/live2/play3/3526620942.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
+    "name": "S-SPORT PLUS 3 MACZAMANI (1)",
+    "url": "https://vavoo.to/live2/play3/2058700447.m3u8",
+    "group": "Turkey",
+    "tvg_id": "SsportPlus3Maczamani.tr",
+    "logo": "",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/2058700447.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
@@ -18012,25 +18658,6 @@
     ]
   },
   {
-    "name": "SEMERKAND RAW (1)",
-    "url": "https://vavoo.to/live2/play3/3726238957.m3u8",
-    "group": "Turkey",
-    "tvg_id": "SemerkandRaw.tr",
-    "logo": "",
-    "country": "TR",
-    "headers": {},
-    "probe": "not_checked",
-    "url_status": "unchanged",
-    "previous_url": "",
-    "sources": [
-      {
-        "url": "https://vavoo.to/live2/play3/3726238957.m3u8",
-        "headers": {},
-        "probe": "not_checked"
-      }
-    ]
-  },
-  {
     "name": "SEMERKAND TV HD (1)",
     "url": "https://vavoo.to/live2/play3/4096268883.m3u8",
     "group": "Turkey",
@@ -18082,6 +18709,25 @@
     "sources": [
       {
         "url": "https://vavoo.to/live2/play3/3537232978.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
+    "name": "SHOW RADYO (1)",
+    "url": "https://vavoo.to/live2/play3/3509899144.m3u8",
+    "group": "Turkey",
+    "tvg_id": "ShowRadyo.tr",
+    "logo": "",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/3509899144.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
@@ -18267,7 +18913,7 @@
     "country": "TR",
     "headers": {},
     "probe": "not_checked",
-    "url_status": "new",
+    "url_status": "unchanged",
     "previous_url": "",
     "sources": [
       {
@@ -18449,6 +19095,25 @@
     ]
   },
   {
+    "name": "STANBUL FM T RK E POP (1)",
+    "url": "https://vavoo.to/live2/play3/2411300087.m3u8",
+    "group": "Turkey",
+    "tvg_id": "StanbulFmTRkEPop.tr",
+    "logo": "",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/2411300087.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
     "name": "STAR HD (H265) (1)",
     "url": "https://vavoo.to/live2/play3/1134124382.m3u8",
     "group": "Turkey",
@@ -18582,11 +19247,11 @@
     ]
   },
   {
-    "name": "T.A.Y TV (1)",
-    "url": "https://vavoo.to/live2/play3/3633765645.m3u8",
+    "name": "SURELER VE T RKCE MEALI (1)",
+    "url": "https://vavoo.to/live2/play3/3430890461.m3u8",
     "group": "Turkey",
-    "tvg_id": "TAYTV.tr",
-    "logo": "/live2/logo/3633765645.png",
+    "tvg_id": "SurelerVeTRkceMeali.tr",
+    "logo": "",
     "country": "TR",
     "headers": {},
     "probe": "not_checked",
@@ -18594,7 +19259,26 @@
     "previous_url": "",
     "sources": [
       {
-        "url": "https://vavoo.to/live2/play3/3633765645.m3u8",
+        "url": "https://vavoo.to/live2/play3/3430890461.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
+    "name": "T RK E POP (1)",
+    "url": "https://vavoo.to/live2/play3/2786853104.m3u8",
+    "group": "Turkey",
+    "tvg_id": "TRkEPop.tr",
+    "logo": "",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/2786853104.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
@@ -18609,7 +19293,7 @@
     "country": "TR",
     "headers": {},
     "probe": "not_checked",
-    "url_status": "new",
+    "url_status": "unchanged",
     "previous_url": "",
     "sources": [
       {
@@ -18639,25 +19323,6 @@
     ]
   },
   {
-    "name": "TABII SPOR 1 UHD (1)",
-    "url": "https://vavoo.to/live2/play3/3107708522.m3u8",
-    "group": "Turkey",
-    "tvg_id": "TabiiSpor1.tr",
-    "logo": "/live2/logo/3107708522.png",
-    "country": "TR",
-    "headers": {},
-    "probe": "not_checked",
-    "url_status": "unchanged",
-    "previous_url": "",
-    "sources": [
-      {
-        "url": "https://vavoo.to/live2/play3/3107708522.m3u8",
-        "headers": {},
-        "probe": "not_checked"
-      }
-    ]
-  },
-  {
     "name": "TABII SPOR 2 HD (1)",
     "url": "https://vavoo.to/live2/play3/2490165372.m3u8",
     "group": "Turkey",
@@ -18666,7 +19331,7 @@
     "country": "TR",
     "headers": {},
     "probe": "not_checked",
-    "url_status": "new",
+    "url_status": "unchanged",
     "previous_url": "",
     "sources": [
       {
@@ -18685,7 +19350,7 @@
     "country": "TR",
     "headers": {},
     "probe": "not_checked",
-    "url_status": "new",
+    "url_status": "unchanged",
     "previous_url": "",
     "sources": [
       {
@@ -18766,6 +19431,44 @@
     "sources": [
       {
         "url": "https://vavoo.to/live2/play3/4088175397.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
+    "name": "TABII SPOR 5 HD (1)",
+    "url": "https://vavoo.to/live2/play3/2661933413.m3u8",
+    "group": "Turkey",
+    "tvg_id": "TabiiSpor5.tr",
+    "logo": "/live2/logo/2661933413.png",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/2661933413.m3u8",
+        "headers": {},
+        "probe": "not_checked"
+      }
+    ]
+  },
+  {
+    "name": "TABII SPOR 5 UHD (1)",
+    "url": "https://vavoo.to/live2/play3/3839332198.m3u8",
+    "group": "Turkey",
+    "tvg_id": "TabiiSpor5.tr",
+    "logo": "/live2/logo/3839332198.png",
+    "country": "TR",
+    "headers": {},
+    "probe": "not_checked",
+    "url_status": "new",
+    "previous_url": "",
+    "sources": [
+      {
+        "url": "https://vavoo.to/live2/play3/3839332198.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
@@ -19103,7 +19806,7 @@
     "country": "TR",
     "headers": {},
     "probe": "not_checked",
-    "url_status": "new",
+    "url_status": "unchanged",
     "previous_url": "",
     "sources": [
       {
@@ -19507,25 +20210,6 @@
     "sources": [
       {
         "url": "https://vavoo.to/live2/play3/836826697.m3u8",
-        "headers": {},
-        "probe": "not_checked"
-      }
-    ]
-  },
-  {
-    "name": "TRT COCUK RAW (1)",
-    "url": "https://vavoo.to/live2/play3/3979837190.m3u8",
-    "group": "Turkey",
-    "tvg_id": "TRTCocuk.tr",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/TRT_%C3%87ocuk_logo_%282021%29.svg/960px-TRT_%C3%87ocuk_logo_%282021%29.svg.png",
-    "country": "TR",
-    "headers": {},
-    "probe": "not_checked",
-    "url_status": "unchanged",
-    "previous_url": "",
-    "sources": [
-      {
-        "url": "https://vavoo.to/live2/play3/3979837190.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
@@ -20558,19 +21242,19 @@
     ]
   },
   {
-    "name": "ZERRIN OZER (1)",
-    "url": "https://vavoo.to/live2/play3/2655157451.m3u8",
+    "name": "YUNUS EMRE (1)",
+    "url": "https://vavoo.to/live2/play3/3245297818.m3u8",
     "group": "Turkey",
-    "tvg_id": "ZerrinOzer.tr",
+    "tvg_id": "YunusEmre.tr",
     "logo": "",
     "country": "TR",
     "headers": {},
     "probe": "not_checked",
-    "url_status": "unchanged",
+    "url_status": "new",
     "previous_url": "",
     "sources": [
       {
-        "url": "https://vavoo.to/live2/play3/2655157451.m3u8",
+        "url": "https://vavoo.to/live2/play3/3245297818.m3u8",
         "headers": {},
         "probe": "not_checked"
       }
